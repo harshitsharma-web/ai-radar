@@ -1,0 +1,224 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T01:46:00Z",
+ "stories": [
+  {
+   "lead": "4d9d598d2cc7",
+   "score": 17.76,
+   "count": 11,
+   "sources": [
+    "Al Jazeera",
+    "AppleInsider",
+    "Barron's",
+    "CBS News",
+    "CNBC",
+    "CNN",
+    "Coinpaper",
+    "Financial Times",
+    "Reuters",
+    "The Decoder",
+    "Washington Examiner"
+   ],
+   "related": [
+    "9a1df4893245",
+    "c238d9af1e2b",
+    "a123534054dc",
+    "f7aa066b6eaa",
+    "8f12aaa3a195",
+    "906b138a7074",
+    "9b602f42df80",
+    "8e7c7af39f08"
+   ],
+   "title": "OpenAI Countersues Apple in Trade Secret Dispute",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Xa1djQThQanFGdjZOcDZmbW9YTzRsNjlQRU5hMjlBWUJwWWxqTURNWm91bXlUcWhoMHV6STZhWUhaOERGN2tWLWE0dV8zc05TcGhXcHFiZnZrODNUQ0ZrMjFUZ0YySzVwT0tjMHpUbw?oc=5"
+  },
+  {
+   "lead": "7441c59b5063",
+   "score": 8.5,
+   "count": 5,
+   "sources": [
+    "Mezha.net",
+    "Superpower Daily",
+    "TechCrunch",
+    "Unite.AI"
+   ],
+   "related": [
+    "b1eb5b86a79b",
+    "d43683188248",
+    "ff385ee1f030",
+    "3ffd14357780"
+   ],
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+  },
+  {
+   "lead": "f222dfc6f0d8",
+   "score": 3.96,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Silently degrading the model's capabilities is sabotage",
+   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
+  },
+  {
+   "lead": "00b58e4385b8",
+   "score": 3.57,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+  },
+  {
+   "lead": "a47ff2eccf68",
+   "score": 3.15,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+  },
+  {
+   "lead": "be5385e90aa3",
+   "score": 2.92,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+   "url": "https://github.com/RiccardoSottini/AffrescoUI"
+  },
+  {
+   "lead": "3172dea4443e",
+   "score": 2.82,
+   "count": 2,
+   "sources": [
+    "Business Insider",
+    "Futurism"
+   ],
+   "related": [
+    "eedaedcb2d6e"
+   ],
+   "title": "The US Army is looking to turn its military bases into sites for AI data centers",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMHlpanNpb3N4NEtzcldkMl9IbDNkTTctUjZtMkZySEhnSHQ3SWVGNTAzTTFLOUt1ZGVzX1dRWTZYYWMwV3lmeXd6WW5oWXFwVy1BaFk4dHNwMENCelVYeWJrRmVSSGNsd1lzcHVSaWtzNVFjUkFKaW1yQlBTN3UwamdrQlVTUFVub0tuSWotODdEbjQ?oc=5"
+  },
+  {
+   "lead": "a450298ba5ba",
+   "score": 2.64,
+   "count": 2,
+   "sources": [
+    "Digg",
+    "The Globe and Mail"
+   ],
+   "related": [
+    "dc59f59db448"
+   ],
+   "title": "Meta’s (META) Muse Could Unlock a New Revenue Stream",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRUc1N0ExVm83c3hNYmZRMnZoWUN6Njd4V2llTDFNT1hHR1JzWXZjdXF0c0JZSElGUlpjanVlM0F2RW5pelp5Sm9mVlY5MnlDUEoyeFlWVmFWMXduWkRPZ2N0R2p0NjI0aXNvNDEwRDg5S19oelN0V3lQSVpBRzRNQ013V0FndzFaaWg3OWJ2ZHNuZW03Q0oyNUwxd0kwX0pfSzBQTXVyVHJ6dmZER1A1SVRHdDc0TjhkVGp4M3c5elNPMFFiSUhUVm94TzV5S28?oc=5"
+  },
+  {
+   "lead": "2dc67174b8b9",
+   "score": 2.56,
+   "count": 2,
+   "sources": [
+    "Crypto Briefing",
+    "PrimeXBT"
+   ],
+   "related": [
+    "aca509d3c6cd"
+   ],
+   "title": "Indonesia answers US AI chip export rules with three-part plan",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObWhWVDUyZk9KRnJjVUR1VG02RlcwaXRfOVBGM3phdGpTWERpcFRSZDBIQ2RxVTQzWUk3NXFHRkktd3hEanNncGVTYjRuYy0tdGp0ZjMtYW1ORnVhdHRLY3V4aEduT0ZQV3Z0WVFhUlNYM3dWNDdvOHFZdDJ1RmdfbnRfdHdMcDVrMHZINTRQVE1GMVU?oc=5"
+  },
+  {
+   "lead": "86de2853b2d3",
+   "score": 2.52,
+   "count": 2,
+   "sources": [
+    "Brave New Coin",
+    "New York Post"
+   ],
+   "related": [
+    "2db393afd7f8"
+   ],
+   "title": "OpenAI Countersues Apple, Accusing iPhone Maker of Stealing AI Hardware Trade Secrets",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWWp6SnNKSHJoVjZ5ZDdVWWFZcFBEMVpCRmRDLWVxbzUwelhmYl9fMTc4cWNTaUNveG4tRkJLSEdybEdPRV9WaXhWQW5ESXlfXy1laUtVLVFad195S2ZCcEtYMXdEVXpRMTU5aC1nSWZrd3FJNElqbDdHNC1LT0lBd0hTeEhSLWV5al8wZl8yS05XTExKWjJlNi0za1ptZmxLakVxMjVwcERIWFBFLXZmMXdBeUxScDlnZ2c?oc=5"
+  }
+ ],
+ "papers": [],
+ "models": [
+  {
+   "id": "thinkingmachines/Inkling-2-Mini",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+   "org": "thinkingmachines",
+   "task": "image-text-to-text",
+   "likes": 6615,
+   "downloads": 177012,
+   "trending": 848,
+   "created": "2026-11-17T00:26:57.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "unsloth/Inkling-2-Mini-GGUF",
+   "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+   "org": "unsloth",
+   "task": "image-text-to-text",
+   "likes": 1692,
+   "downloads": 3621301,
+   "trending": 779,
+   "created": "2026-11-20T13:09:48.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "org": "prism-ml",
+   "task": "text-generation",
+   "likes": 737,
+   "downloads": 473980,
+   "trending": 606,
+   "created": "2026-11-24T16:32:20.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "SulphurAI/Sulphur-3",
+   "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+   "org": "SulphurAI",
+   "task": null,
+   "likes": 1454,
+   "downloads": 759937,
+   "trending": 559,
+   "created": "2026-10-31T20:31:01.000Z",
+   "license": "other"
+  },
+  {
+   "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+   "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+   "org": "AtomicChat",
+   "task": "image-text-to-text",
+   "likes": 1106,
+   "downloads": 1297386,
+   "trending": 427,
+   "created": "2026-11-20T20:42:23.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "inworld/voice-isolator",
+   "url": "https://huggingface.co/inworld/voice-isolator",
+   "org": "inworld",
+   "task": "audio-to-audio",
+   "likes": 1053,
+   "downloads": 22810,
+   "trending": 382,
+   "created": "2026-11-14T02:14:35.000Z",
+   "license": "apache-2.0"
+  }
+ ]
+}
