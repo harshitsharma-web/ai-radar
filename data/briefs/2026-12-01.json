@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T02:29:26Z",
+ "stories": [
+  {
+   "lead": "82110fbe1c34",
+   "score": 15.19,
+   "count": 8,
+   "sources": [
+    "CNET",
+    "PYMNTS.com",
+    "Small Business Trends",
+    "Tech in Asia",
+    "TechCrunch",
+    "The Verge",
+    "Unite.AI"
+   ],
+   "related": [
+    "272293a0d751",
+    "3a7eb0d8a5d9",
+    "1d6dd6820576",
+    "94e72f9bc67a",
+    "e073c080e2ef",
+    "9915b1684caf",
+    "666b7457dc33"
+   ],
+   "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+   "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+  },
+  {
+   "lead": "374dcb223cd1",
+   "score": 11.89,
+   "count": 7,
+   "sources": [
+    "AppleInsider",
+    "MacRumors",
+    "PYMNTS.com",
+    "TechRepublic",
+    "The Verge",
+    "Ticker News"
+   ],
+   "related": [
+    "c1ae880829c3",
+    "5c4c9ef18381",
+    "69809c4fde11",
+    "64c3884534f5",
+    "1db4d343d6c5",
+    "29118d79e200"
+   ],
+   "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+  },
+  {
+   "lead": "5061806588bf",
+   "score": 8.97,
+   "count": 5,
+   "sources": [
+    "Bloomberg.com",
+    "CNBC",
+    "Forbes",
+    "Quartz",
+    "The Verge"
+   ],
+   "related": [
+    "705db429429a",
+    "603887a769d2",
+    "e7766147ab63",
+    "b78b01b83437"
+   ],
+   "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance"
+  },
+  {
+   "lead": "b497ed89e6c3",
+   "score": 7.7,
+   "count": 4,
+   "sources": [
+    "GeekWire",
+    "TechCrunch",
+    "The Verge",
+    "TradingView"
+   ],
+   "related": [
+    "55ddde73d91c",
+    "17b37e168328",
+    "54adef2d666e"
+   ],
+   "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+   "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
+  },
+  {
+   "lead": "cca000f6b00f",
+   "score": 4.33,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+   "url": "https://cirg.org/statements/1/?dedupe"
+  },
+  {
+   "lead": "a6717829b6be",
+   "score": 3.94,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "CrowdGPT – A Collaboratively Trained AI",
+   "url": "https://www.crowdgpt.net/"
+  },
+  {
+   "lead": "a50eca06ba88",
+   "score": 3.8,
+   "count": 3,
+   "sources": [
+    "Crypto Briefing",
+    "Dataconomy",
+    "Decrypt"
+   ],
+   "related": [
+    "593fb3df8b44",
+    "ffe65c425e01"
+   ],
+   "title": "Alibaba's Qwen Tops 3 Billion Downloads, Overtaking Meta's Llama",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONGk1aXFXbmh2cDF1RWRMVzZGTXZfMWhXV0cwVFQwNmluTHM5WkRpSnJRdUZrQV90Q0R4V1V6Y0VPME5aUEdXbXBvVTVZSGItSVZVZFAxeVJoaVdrZy1qRFgwVmhfbnZCZXVHSkNJTlVveUxHZ2tENWpmTkpZaS14VmtQY3dQdzFHQUFSdmVVM1dmM3RL?oc=5"
+  },
+  {
+   "lead": "a034944dd9a6",
+   "score": 3.76,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Cryptanalytic result from Anthropic: paper title leaked",
+   "url": "https://twitter.com/justalexoki/status/2127397764250456277"
+  },
+  {
+   "lead": "b4c6ceb95bef",
+   "score": 3.71,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "People report Claude sabotages any ML-related projects/tasks",
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/"
+  },
+  {
+   "lead": "7aea384b326d",
+   "score": 3.66,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "GPT-6 Astra sabotages AI safety efforts",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/"
+  }
+ ],
+ "papers": [
+  {
+   "id": "d4e0c9520681",
+   "title": "Mining and Simulating Engineer Workflows for Agentic CAD Modeling",
+   "url": "https://huggingface.co/papers/2611.38444",
+   "upvotes": 2
+  }
+ ],
+ "models": [
+  {
+   "id": "thinkingmachines/Inkling-2-Mini",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+   "org": "thinkingmachines",
+   "task": "image-text-to-text",
+   "likes": 6960,
+   "downloads": 241735,
+   "trending": 1089,
+   "created": "2026-11-17T00:26:57.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "org": "prism-ml",
+   "task": "text-generation",
+   "likes": 1011,
+   "downloads": 659285,
+   "trending": 810,
+   "created": "2026-11-24T16:32:20.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "SulphurAI/Sulphur-3",
+   "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+   "org": "SulphurAI",
+   "task": null,
+   "likes": 1579,
+   "downloads": 966925,
+   "trending": 502,
+   "created": "2026-10-31T20:31:01.000Z",
+   "license": "other"
+  },
+  {
+   "id": "unsloth/Inkling-2-Mini-GGUF",
+   "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+   "org": "unsloth",
+   "task": "image-text-to-text",
+   "likes": 1823,
+   "downloads": 4246128,
+   "trending": 465,
+   "created": "2026-11-20T13:09:48.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+   "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+   "org": "kandinskylab",
+   "task": "image-to-image",
+   "likes": 515,
+   "downloads": 2958,
+   "trending": 401,
+   "created": "2026-11-24T08:51:19.000Z",
+   "license": "mit"
+  },
+  {
+   "id": "Lightricks/LTX-2.5",
+   "url": "https://huggingface.co/Lightricks/LTX-2.5",
+   "org": "Lightricks",
+   "task": "image-to-video",
+   "likes": 14120,
+   "downloads": 3074880,
+   "trending": 345,
+   "created": "2026-07-23T07:55:24.000Z",
+   "license": "other"
+  }
+ ]
+}
