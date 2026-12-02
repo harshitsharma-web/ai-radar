@@ -1,0 +1,292 @@
+{
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T02:48:18Z",
+ "stories": [
+  {
+   "lead": "82110fbe1c34",
+   "score": 15.2,
+   "count": 10,
+   "sources": [
+    "AI Insider",
+    "CNET",
+    "Mobile World Live",
+    "PYMNTS.com",
+    "RouteNote",
+    "Small Business Trends",
+    "Tech in Asia",
+    "TechCrunch",
+    "The Verge"
+   ],
+   "related": [
+    "272293a0d751",
+    "11a246deffc5",
+    "40b9571c0d13",
+    "c369645e96a1",
+    "3a7eb0d8a5d9",
+    "1d6dd6820576",
+    "94e72f9bc67a",
+    "e073c080e2ef"
+   ],
+   "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+   "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+  },
+  {
+   "lead": "0129ab7bc524",
+   "score": 11.05,
+   "count": 6,
+   "sources": [
+    "KOAT",
+    "KOB 4",
+    "MLQ.ai",
+    "New Mexico Political Report",
+    "Organ Mountain News",
+    "Yahoo"
+   ],
+   "related": [
+    "2d8aebe5ec56",
+    "7ad0144512eb",
+    "97005bec0b77",
+    "8faf25746901",
+    "a52be4542acf"
+   ],
+   "title": "Fresh from Meta lawsuit win, New Mexico sues Elon Musk's xAI to block Grok from making AI-generated images of children",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNN1VUZzJLX1Btc004VEFrbmlMbUJZVlFEVmtzeEtzVGsyUm9reGcyMTJpVnFSWDhwYXZEOVVTQll0cC1ldXozTkVoTkpRQVd1eVZraXRnMlBuNEhZSFNEbWZBaGtMaldJR1ZWandmTzU0SFBOYWF0R1JlazBrMkpEQ2VLQU45cU1nandRTHktbG1BZGMzandtT2dMNmxFQTU5bWtqN2RwZ1V0SGMzTzNhWEV3QWFkUGlNcEhyLU05UnVsS0ZJQXNKREg2OXk4OFdIMzFWY0ZlcFhBTXBzS2xFMXZodGJKMGkzZkJ2WjV4RQ?oc=5"
+  },
+  {
+   "lead": "43806d8edfda",
+   "score": 10.47,
+   "count": 3,
+   "sources": [
+    "Hacker News",
+    "Wired"
+   ],
+   "related": [
+    "bb5e70027525",
+    "982c31265ae3"
+   ],
+   "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+   "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
+  },
+  {
+   "lead": "5061806588bf",
+   "score": 7.95,
+   "count": 5,
+   "sources": [
+    "CNBC",
+    "PolitiFact",
+    "Quartz",
+    "The Verge",
+    "Unite.AI"
+   ],
+   "related": [
+    "46c3c4bba4d0",
+    "b13381fdba0e",
+    "705db429429a",
+    "603887a769d2"
+   ],
+   "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance"
+  },
+  {
+   "lead": "374dcb223cd1",
+   "score": 6.61,
+   "count": 5,
+   "sources": [
+    "MacRumors",
+    "TechRepublic",
+    "The Verge",
+    "VitalLaw.com"
+   ],
+   "related": [
+    "442ccf990a69",
+    "5c4c9ef18381",
+    "69809c4fde11",
+    "64c3884534f5"
+   ],
+   "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+  },
+  {
+   "lead": "574d73863e27",
+   "score": 5.11,
+   "count": 3,
+   "sources": [
+    "GeekWire",
+    "OpenAI"
+   ],
+   "related": [
+    "cd3da6047f5d",
+    "4bd923df5e96"
+   ],
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026"
+  },
+  {
+   "lead": "2ea9d841bf37",
+   "score": 5.05,
+   "count": 3,
+   "sources": [
+    "India Today",
+    "PPC Land",
+    "Reuters"
+   ],
+   "related": [
+    "a6365046a9d9",
+    "a00b174a1348"
+   ],
+   "title": "US parents sue Google over Gemini integration in school education products",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPckxkTDA5a1BWQkV1Vzh2VUt2V3VzU2p5NWdtMkdVdjBwRmVKTUx4SFVpUW5lT3ZVVUwyUTVjVERWbWctcHAxaWw1WGdzXzFjUzZacmV5ZjFCMG4xaS1odHdWS3pCN1loeDAxM0NXTm1uelJUd3g5Z2ZhdUU2cmhDbVZSZVdDbHptbGcxN21PTXpUTmlZSURPSUlJTmdDSzI2ZkhzSmJDdEthSWVrYVVwQnotQjBrVUhDME95Y1pRTDhoMXhUU19HMk9wZWZiSm9S0gHWAUFVX3lxTFB6c1dhN0pVZzFzeWlrQUF5TWZZZG9jNzY1cUlDQV9Sdk5xLTBlRnJXT05vanFKRUlXX2plWUJlZ2ZGUjhYWVV2RDFoSl9oM0dKc1R3Unlmdmg1VEJFNG54dXNjNmw3NlR4LV9CcVBBNVdWOXJzb1JEeVYteHZ6c3NiZWFZb1lrbmV6a044N2prZVFjeGFwc3ZmT0FuRTBTRkVWSzVvTVhZM3lhenI2U1AxbzVrZkwxNkltV1Z1SUtPY0tmd3FsMFBUeUxybllLYkJlR3QtUVE?oc=5"
+  },
+  {
+   "lead": "f5cfdec3c57c",
+   "score": 4.98,
+   "count": 3,
+   "sources": [
+    "The Business Journal",
+    "The Well News",
+    "entARABI"
+   ],
+   "related": [
+    "321229756c96",
+    "6e1a4de59d18"
+   ],
+   "title": "Nvidia Chief Faces Congress Over AI Chip Exports to China",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOXNjM0hOckJ5bXhzYVFLRkdOTXVxNVprRlFJWDFMV3dncFJYMXY5VUIzUzdmUHdNTzRydkgydnBLLWx4QWJZWTVHVjV1OEJUY3FYQzFYZy04RDNCRjJYQVpYQjdvbjExLXpGZXI4OW9fN20wRHFZZUthMzlzWGctdGJvTno4a2pUeDItRHkxamVvUnpQS2c1RXdvZw?oc=5"
+  },
+  {
+   "lead": "224235785f02",
+   "score": 4.91,
+   "count": 3,
+   "sources": [
+    "PYMNTS.com",
+    "Reuters",
+    "The Information"
+   ],
+   "related": [
+    "865b6da593c5",
+    "bbc82c6f6544"
+   ],
+   "title": "OpenAI Raises 2026 Cash Burn Projection by 80% to $45 Billion",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdWRpQndhQ1JhbEdmOVI1ZnpHcHM3TURLSW9WWDhmNFJHY1czOF9HekpHN0RQa0dZQU50dFlkeG5GS0VzOW5EVW5xMFU0Q0lhRzRXdkRBa2tqLXRYYnlOT1R1dkYxMGM1TVRfS09DRS03N1dtWlM2eGFqZFpsNFg1elpHR3YxQlhHZFZZcWtyYWZ0d2hKT1hIWWI5TGkyR2U5M2k5TnhCdnUtV1A4ellEN0tpMWRLcXdCLVd1YmxVd2hPY250?oc=5"
+  },
+  {
+   "lead": "cca000f6b00f",
+   "score": 4.67,
+   "count": 2,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [
+    "0e3bf56e0ae9"
+   ],
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+   "url": "https://cirg.org/statements/1/?dedupe"
+  }
+ ],
+ "papers": [
+  {
+   "id": "4fc058008813",
+   "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+   "url": "https://huggingface.co/papers/2611.40972",
+   "upvotes": 55
+  },
+  {
+   "id": "6a1f2bca415e",
+   "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+   "url": "https://huggingface.co/papers/2611.41909",
+   "upvotes": 54
+  },
+  {
+   "id": "ff75366d9ed8",
+   "title": "LiveCue: Your VLM Is Secretly a Proactive Streaming Assistant",
+   "url": "https://huggingface.co/papers/2611.40933",
+   "upvotes": 40
+  },
+  {
+   "id": "ba918429b757",
+   "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
+   "url": "https://huggingface.co/papers/2611.40926",
+   "upvotes": 39
+  },
+  {
+   "id": "6312125e9247",
+   "title": "Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model",
+   "url": "https://huggingface.co/papers/2611.39858",
+   "upvotes": 36
+  },
+  {
+   "id": "7864b5f1f637",
+   "title": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
+   "url": "https://huggingface.co/papers/2611.41506",
+   "upvotes": 34
+  }
+ ],
+ "models": [
+  {
+   "id": "thinkingmachines/Inkling-2-Mini",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+   "org": "thinkingmachines",
+   "task": "image-text-to-text",
+   "likes": 7164,
+   "downloads": 264829,
+   "trending": 990,
+   "created": "2026-11-17T00:26:57.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "org": "prism-ml",
+   "task": "text-generation",
+   "likes": 1151,
+   "downloads": 793413,
+   "trending": 787,
+   "created": "2026-11-24T16:32:20.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "baidu/Unlimited-SVG",
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "org": "baidu",
+   "task": "image-text-to-text",
+   "likes": 838,
+   "downloads": 206,
+   "trending": 778,
+   "created": "2026-11-25T03:40:42.000Z",
+   "license": "mit"
+  },
+  {
+   "id": "Amazon-FMR/Ergo",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "org": "Amazon-FMR",
+   "task": "text-generation",
+   "likes": 749,
+   "downloads": 41,
+   "trending": 694,
+   "created": "2026-11-23T19:59:25.000Z",
+   "license": "other"
+  },
+  {
+   "id": "SulphurAI/Sulphur-3",
+   "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+   "org": "SulphurAI",
+   "task": null,
+   "likes": 1644,
+   "downloads": 1033077,
+   "trending": 481,
+   "created": "2026-10-31T20:31:01.000Z",
+   "license": "other"
+  },
+  {
+   "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+   "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+   "org": "kandinskylab",
+   "task": "image-to-image",
+   "likes": 609,
+   "downloads": 4002,
+   "trending": 459,
+   "created": "2026-11-24T08:51:19.000Z",
+   "license": "mit"
+  }
+ ]
+}
