@@ -1,0 +1,315 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T03:00:45Z",
+ "stories": [
+  {
+   "lead": "0c9414bc5497",
+   "score": 14.62,
+   "count": 9,
+   "sources": [
+    "GovTech",
+    "India Today",
+    "PPC Land",
+    "Quartz",
+    "Reuters",
+    "The Guardian",
+    "The San Joaquin Valley Sun",
+    "WSOC TV",
+    "shattered.io"
+   ],
+   "related": [
+    "1d4d94424862",
+    "9aaf5a9bf18c",
+    "99a8ca6e6491",
+    "2cb93d56d260",
+    "2ea9d841bf37",
+    "a6365046a9d9",
+    "a00b174a1348",
+    "bb4e4d856158"
+   ],
+   "title": "Parents file lawsuit to remove Google Gemini AI from school products",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWmZ2bkRfY3FRQmw5XzBQTV9aaDl2NFo4QnRScjQ0Z29JZWhNb214bm1zYk9OaHVuM2JUVDNYMjZ0MEFGU0tyYk43dWhHM1gzbTRnUXF5eE40VFBTbFc4ZzFMb1A0N19uRG5sNk9kS2V4cGN1ZlpIYmlNNndIenV0SkNIeW5kQkl2U0MzZTh4V0U4MnhfR0JV?oc=5"
+  },
+  {
+   "lead": "97005bec0b77",
+   "score": 11.18,
+   "count": 8,
+   "sources": [
+    "Anadolu Ajansı",
+    "KOAT",
+    "KOB 4",
+    "MLQ.ai",
+    "New Mexico Political Report",
+    "Organ Mountain News",
+    "Yahoo"
+   ],
+   "related": [
+    "7b8c29fc9ec1",
+    "0129ab7bc524",
+    "fdc0c0369b25",
+    "2d8aebe5ec56",
+    "7ad0144512eb",
+    "8faf25746901",
+    "a52be4542acf"
+   ],
+   "title": "New Mexico DOJ sues Elon Musk and xAI over Grok's creation of sexually explicit images of children",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR0hnMlNvdjY4WmQ3OHVjdFRhYmJwNXpCODJCTkRuTFJCYWVHczJ3QjVGSG5lazctbmk3UGJqQmgzaE9lY0lBSDQtRzZxTXpCd0JuRFJ4aHpadllnbndBM3JoZExWejZmMlhCcm9JWE1kRUtmOFphVVNnTFg1OW5RZHREWUo0M0tOMm9DMDFvcXo?oc=5"
+  },
+  {
+   "lead": "2f48306cefe0",
+   "score": 10.89,
+   "count": 5,
+   "sources": [
+    "Ars Technica",
+    "Hacker News",
+    "TestingCatalog AI News",
+    "blog.google"
+   ],
+   "related": [
+    "ef1fa073382c",
+    "6100d6f37292",
+    "f8f756b2a0bf",
+    "bef04c4cd1bf"
+   ],
+   "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+   "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+  },
+  {
+   "lead": "7c89af78b596",
+   "score": 10.36,
+   "count": 6,
+   "sources": [
+    "Bloomberg.com",
+    "Law Commentary",
+    "TechCrunch",
+    "Unite.AI",
+    "Yahoo Finance",
+    "entARABI"
+   ],
+   "related": [
+    "57193caadb9f",
+    "dee098f52ae7",
+    "06c194bff966",
+    "6e1a4de59d18",
+    "b13381fdba0e"
+   ],
+   "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+   "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+  },
+  {
+   "lead": "f898264e76bf",
+   "score": 8.51,
+   "count": 6,
+   "sources": [
+    "BigGo Finance",
+    "Caixin Global",
+    "Global Times",
+    "South China Morning Post",
+    "TechNode"
+   ],
+   "related": [
+    "d127d74f781a",
+    "7e28dca9bf10",
+    "51648b6b8e48",
+    "a4b36ee7104e",
+    "543db6a4a01e"
+   ],
+   "title": "DeepSeek Open-Sources Ascend Inference Code; CNY 117.9 Hourly Revenue per Card Sparks Rally in Huawei Concept Stocks",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEMVlIamFBVE5yOUNCekF6dmIxcGcyT0lGcGFyOGtNZlFZZ2JfUGkxdUVXeWtCeTZiRUdkeFJiMnZpMzE3MnBxUnBWdHJqcmtvdHJHWGYxQ0ZfWmxjck90WlBZSVJfNXh6UU56SjBVUUdfcklKUUE?oc=5"
+  },
+  {
+   "lead": "8c5d30bc595d",
+   "score": 8.01,
+   "count": 5,
+   "sources": [
+    "Beinsure",
+    "Data Center Dynamics",
+    "TechCrunch",
+    "The New Stack"
+   ],
+   "related": [
+    "224b116ad32b",
+    "d437f4bfb053",
+    "2d17b8a2d7d9",
+    "7da491cde3f6"
+   ],
+   "title": "AWS is making Anthropic Claude available on-premises for the first time",
+   "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+  },
+  {
+   "lead": "ca736531097e",
+   "score": 6.93,
+   "count": 3,
+   "sources": [
+    "Hacker News",
+    "Interconnects"
+   ],
+   "related": [
+    "bb5e70027525",
+    "982c31265ae3"
+   ],
+   "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+   "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model"
+  },
+  {
+   "lead": "12762ac08aa4",
+   "score": 6.65,
+   "count": 4,
+   "sources": [
+    "Crypto Briefing",
+    "MLQ.ai",
+    "The Defiant",
+    "The Register"
+   ],
+   "related": [
+    "b56c7ee07c29",
+    "10fe72f1c002",
+    "6be2c3f63a76"
+   ],
+   "title": "Microsoft Drops 365 Requirement for Copilot Business",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdmUzZDR5YzlmMndrQmlYcDhtZHNKSUNCUVNvZVVqbjJSR2xrVF9BdTNwSnBfQ1lsa3VHWWZWQ3RpbTRJQ21SVGJaWXVORXNILWlSNmV0N3RvWEczcFRTbFpfcmhUNVQ1S0xWQkJsMVQ5aUJIY0pBX196RWRTejFXamRJeGo2RmtSME9PWlJzNA?oc=5"
+  },
+  {
+   "lead": "6fcc2b12d4d3",
+   "score": 6.4,
+   "count": 4,
+   "sources": [
+    "Al Jazeera",
+    "TBIJ",
+    "The American Bazaar",
+    "Yahoo"
+   ],
+   "related": [
+    "075135c68576",
+    "f9076aa2f967",
+    "a43dae392e81"
+   ],
+   "title": "US parents sue Google demanding removal of Gemini AI from schools",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXU0bnNDbE9xdXpGZU5IaTJpUXd6azg3TFRVM1VWMkZzV09OY1NicGZwRFlYd1A4dGlrN29tbDhldWxDcnJJcEptX1NYWkp2WmU0VERUOFk5emhJOV9Rbk5LYVc3Unp5V3YyM2ctellZT0dCbWJXQ3VwZHl4Tzh2MEFTMHpLOWNYU2lmSjc5Y09sMk1FM28wTUJrZFM0a0RGZEdqOEowVnZUd9IBrwFBVV95cUxOOTN1MHpkWUM3VVVTcEMzZ1RSLXJYTVliUFY3eHFac29WLTR0RlUyTWVGNnhabkJSSFJVYXJYRHZPdVdQV05KdmM4TS1XZ19uRE1Gck95M1ZSejBYUEd1SWJuMjdwcEZtbkIzeXpCNnpoeS1fYjhHTjVXczQ2bGhIYXhxVndaalNkeDk1d0JIVU1Cam1mcy0tYjdtYlFpN2w4QzJiM01kNHhJbFlqd0tR?oc=5"
+  },
+  {
+   "lead": "a732dcd96343",
+   "score": 6.37,
+   "count": 4,
+   "sources": [
+    "Appleosophy",
+    "BigGo Finance",
+    "MacRumors",
+    "TechCrunch"
+   ],
+   "related": [
+    "51ba4c42fa44",
+    "5900b498485c",
+    "b4235e7b1b1a"
+   ],
+   "title": "You can now use Claude by talking to your Apple Watch",
+   "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+  }
+ ],
+ "papers": [
+  {
+   "id": "669d1d46ca79",
+   "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+   "url": "https://huggingface.co/papers/2612.02442",
+   "upvotes": 146
+  },
+  {
+   "id": "c3ae71d840d9",
+   "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+   "url": "https://huggingface.co/papers/2612.02428",
+   "upvotes": 120
+  },
+  {
+   "id": "947ac89eed20",
+   "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+   "url": "https://huggingface.co/papers/2611.41434",
+   "upvotes": 104
+  },
+  {
+   "id": "3e0544e037aa",
+   "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+   "url": "https://huggingface.co/papers/2611.41901",
+   "upvotes": 89
+  },
+  {
+   "id": "60736b18ba65",
+   "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+   "url": "https://huggingface.co/papers/2612.02431",
+   "upvotes": 64
+  },
+  {
+   "id": "082deb83e299",
+   "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+   "url": "https://huggingface.co/papers/2612.02356",
+   "upvotes": 58
+  }
+ ],
+ "models": [
+  {
+   "id": "Amazon-FMR/Ergo",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "org": "Amazon-FMR",
+   "task": "text-generation",
+   "likes": 1663,
+   "downloads": 3035,
+   "trending": 1433,
+   "created": "2026-11-23T19:59:25.000Z",
+   "license": "other"
+  },
+  {
+   "id": "baidu/Unlimited-SVG",
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "org": "baidu",
+   "task": "image-text-to-text",
+   "likes": 1363,
+   "downloads": 5610,
+   "trending": 1144,
+   "created": "2026-11-25T03:40:42.000Z",
+   "license": "mit"
+  },
+  {
+   "id": "thinkingmachines/Inkling-2-Mini",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+   "org": "thinkingmachines",
+   "task": "image-text-to-text",
+   "likes": 3904,
+   "downloads": 286752,
+   "trending": 904,
+   "created": "2026-11-17T00:26:57.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "org": "prism-ml",
+   "task": "text-generation",
+   "likes": 1084,
+   "downloads": 881090,
+   "trending": 650,
+   "created": "2026-11-24T16:32:20.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+   "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+   "org": "kandinskylab",
+   "task": "image-to-image",
+   "likes": 565,
+   "downloads": 5452,
+   "trending": 485,
+   "created": "2026-11-24T08:51:19.000Z",
+   "license": "mit"
+  },
+  {
+   "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+   "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+   "org": "ISTA-DASLab",
+   "task": "text-generation",
+   "likes": 458,
+   "downloads": 230289,
+   "trending": 393,
+   "created": "2026-11-26T13:01:01.000Z",
+   "license": "apache-2.0"
+  }
+ ]
+}
