@@ -1,0 +1,278 @@
+{
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T08:10:25Z",
+ "stories": [
+  {
+   "lead": "2411eced1ef9",
+   "score": 16.49,
+   "count": 10,
+   "sources": [
+    "CTech",
+    "GeekWire",
+    "GovInfoSecurity",
+    "Investing News Network",
+    "Securities.io",
+    "Security Today",
+    "SecurityWeek",
+    "The Business Journals",
+    "TradingView",
+    "Unite.AI"
+   ],
+   "related": [
+    "1d1fe65d25df",
+    "a8d26664b9b3",
+    "a79582ffdd25",
+    "1fb159784cae",
+    "f5f3988f093a",
+    "22057d89aa0c",
+    "8fd40b7f3f0d",
+    "8b78914a752c"
+   ],
+   "title": "F5 Targets AI Agent Governance With $700M Zenity Acquisition",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbWltc2NWTVpmblVoU0dJQlg4UWdxcjRLbGwyR1o5b1cyQ3NaY0YwZ2lWcnpTY0RQbVYya2h2TUVDRWhtU01zTTEzSi1yNEw5dGVKSEFlOFpZaWVkbnR1R2E4MnJJZ09iVEJxdkJjb1V6REpwX3Vvb0N2YTd3X0duRlRjeFlHRzBuS3Fia0JabEJiejN5Wk1ZR3Fn?oc=5"
+  },
+  {
+   "lead": "36b3af17b0c6",
+   "score": 8.05,
+   "count": 5,
+   "sources": [
+    "BankInfoSecurity",
+    "Howl.Link",
+    "Technology Org",
+    "The Defiant",
+    "The Information"
+   ],
+   "related": [
+    "a85e25adc9fa",
+    "649237b594ad",
+    "a232781b8212",
+    "83e978a57700"
+   ],
+   "title": "DeepSeek Weighs Limiting Open-Weight Releases Over Cyber Risk · cyber.hendryadrian.com",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBtU3Eyb3VOb0tiQ1lvX1pXV0xib3hvQ3RiVWMyT0tLYVMzM0JwdGhyYUhJS2dHS01WRkZz?oc=5"
+  },
+  {
+   "lead": "adf0b0fa9efb",
+   "score": 6.97,
+   "count": 2,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [
+    "4087016f96fa"
+   ],
+   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+  },
+  {
+   "lead": "e4b9017e4f7c",
+   "score": 6.77,
+   "count": 4,
+   "sources": [
+    "BigGo Finance",
+    "Crypto Briefing",
+    "RuntimeWire",
+    "TradingView"
+   ],
+   "related": [
+    "0e720ca73e2d",
+    "7e81b6517d6d",
+    "61bef6313ca1"
+   ],
+   "title": "Scale AI Trims Frontier Data Team as Meta-Era Overhaul Continues",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoVTBJX2VWQUprNy1abkJwLTZrOUFiN3YwVVJ3YTQ3Vm1DLW5tb2wyUC1kNTdQdTNuc1JBVjQ2bUtFa0c4YU9uTXdvVnE5eTdXWmtGckp4LUQ2N3JmZTE1S3RhcU5nbGtLcjZsbllBZnQ2S05uSFE?oc=5"
+  },
+  {
+   "lead": "262673dcf971",
+   "score": 6.64,
+   "count": 4,
+   "sources": [
+    "BigGo Finance",
+    "Bloomberg.com",
+    "CASRAI",
+    "MLQ.ai"
+   ],
+   "related": [
+    "bc4168f98544",
+    "fb54cbe04102",
+    "c4aa3ea0d93d"
+   ],
+   "title": "EU eyes AI Act proceedings on OpenAI, Anthropic",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOWQtekQySFkxRFMzMUN0ZjU3MFMyZEFKUlhtWlAyUUtYX25zOXVxc3pFTm42WXFqanNPeWxqZ2hDVWwxbFI4TG1rR1JDTnVhTWZzUGd1by15YUs0Y0xMRllHeC1MY0VvTHZMcFBKeGFsUDhPNlg3aWhPVU1rMzhPSzRiU1hXU2UxN0VIckttSHplbHFKVTNHZkJ6NG4?oc=5"
+  },
+  {
+   "lead": "e79d819d6915",
+   "score": 5.19,
+   "count": 2,
+   "sources": [
+    "Hacker News",
+    "New Scientist"
+   ],
+   "related": [
+    "9843051ed3ac"
+   ],
+   "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/"
+  },
+  {
+   "lead": "bb924d07bf81",
+   "score": 4.96,
+   "count": 2,
+   "sources": [
+    "Anthropic",
+    "Hacker News"
+   ],
+   "related": [
+    "ed911eca189b"
+   ],
+   "title": "Measuring model capabilities for pacing the frontier",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5"
+  },
+  {
+   "lead": "4f5bd0c1e552",
+   "score": 4.5,
+   "count": 2,
+   "sources": [
+    "Hacker News",
+    "The Guardian"
+   ],
+   "related": [
+    "1ad9b21debd8"
+   ],
+   "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+   "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
+  },
+  {
+   "lead": "c41741ad761b",
+   "score": 4.32,
+   "count": 3,
+   "sources": [
+    "Fortune",
+    "TechCrunch"
+   ],
+   "related": [
+    "1640baaaa99a",
+    "a9455ad8dc99"
+   ],
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+  },
+  {
+   "lead": "2ced144ca303",
+   "score": 4.09,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "url": "https://echo.ls/dots-cwc/"
+  }
+ ],
+ "papers": [
+  {
+   "id": "71b44e26c3dc",
+   "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+   "url": "https://huggingface.co/papers/2612.04362",
+   "upvotes": 242
+  },
+  {
+   "id": "67b37f836c25",
+   "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+   "url": "https://huggingface.co/papers/2612.03907",
+   "upvotes": 117
+  },
+  {
+   "id": "d553d0b8be39",
+   "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+   "url": "https://huggingface.co/papers/2612.05086",
+   "upvotes": 88
+  },
+  {
+   "id": "984c44d7e445",
+   "title": "Agentic Geometric Perception",
+   "url": "https://huggingface.co/papers/2612.06322",
+   "upvotes": 72
+  },
+  {
+   "id": "158da71fcb86",
+   "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+   "url": "https://huggingface.co/papers/2612.04349",
+   "upvotes": 70
+  },
+  {
+   "id": "868c7bbeaaab",
+   "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+   "url": "https://huggingface.co/papers/2612.05524",
+   "upvotes": 44
+  }
+ ],
+ "models": [
+  {
+   "id": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "org": "Qwen",
+   "task": "image-text-to-text",
+   "likes": 4565,
+   "downloads": 33535,
+   "trending": 4127,
+   "created": "2026-12-03T02:45:46.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "Amazon-FMR/Ergo",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "org": "Amazon-FMR",
+   "task": "text-generation",
+   "likes": 2276,
+   "downloads": 17772,
+   "trending": 1874,
+   "created": "2026-11-23T19:59:25.000Z",
+   "license": "other"
+  },
+  {
+   "id": "baidu/Unlimited-SVG",
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "org": "baidu",
+   "task": "image-text-to-text",
+   "likes": 1839,
+   "downloads": 23118,
+   "trending": 1529,
+   "created": "2026-11-25T03:40:42.000Z",
+   "license": "mit"
+  },
+  {
+   "id": "unsloth/Qwen4-35B-A3B-GGUF",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "org": "unsloth",
+   "task": "image-text-to-text",
+   "likes": 1530,
+   "downloads": 3578373,
+   "trending": 1401,
+   "created": "2026-12-03T04:11:31.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "thinkingmachines/Inkling-2-Mini",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+   "org": "thinkingmachines",
+   "task": "image-text-to-text",
+   "likes": 3982,
+   "downloads": 326255,
+   "trending": 761,
+   "created": "2026-11-17T00:26:57.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "org": "prism-ml",
+   "task": "text-generation",
+   "likes": 1247,
+   "downloads": 1053547,
+   "trending": 486,
+   "created": "2026-11-24T16:32:20.000Z",
+   "license": "apache-2.0"
+  }
+ ]
+}
