@@ -1,0 +1,255 @@
+{
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T07:55:39Z",
+ "stories": [
+  {
+   "lead": "9ed20d42d186",
+   "score": 10.09,
+   "count": 4,
+   "sources": [
+    "Hacker News",
+    "OpenAI",
+    "Simon Willison"
+   ],
+   "related": [
+    "a386d7bd0625",
+    "819f28e69b8a",
+    "e60e38ec0b08"
+   ],
+   "title": "Quoting Joint statement from OpenAI and Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+  },
+  {
+   "lead": "aa094c677227",
+   "score": 8.6,
+   "count": 5,
+   "sources": [
+    "BleepingComputer",
+    "TechCrunch",
+    "The Hacker News",
+    "The Verge"
+   ],
+   "related": [
+    "4e3a8ed43e49",
+    "0f52ae52ba73",
+    "571935371825",
+    "a003f23eceb2"
+   ],
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+  },
+  {
+   "lead": "d27f27d85bd1",
+   "score": 5.4,
+   "count": 4,
+   "sources": [
+    "Crypto Briefing",
+    "RuntimeWire",
+    "TradingView",
+    "jawlah.co"
+   ],
+   "related": [
+    "0e720ca73e2d",
+    "7e81b6517d6d",
+    "61bef6313ca1"
+   ],
+   "title": "Scale AI lays off dozens of employees and restructures its business",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9qeHNjVng4WHJncExsR1VuZFdUTVNQakFLOXF2MmtMci1rR202MzI4R0RVclFvbmpSMzdqT0ZwYw?oc=5"
+  },
+  {
+   "lead": "486a268ac2dd",
+   "score": 5.07,
+   "count": 3,
+   "sources": [
+    "9to5Google",
+    "KarloBag.eu",
+    "Startup Fortune"
+   ],
+   "related": [
+    "53ab0a293d49",
+    "6de8be5cf23f"
+   ],
+   "title": "Google says Antigravity has 5 million weekly users and resets Gemini quotas",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOUh0OVhYNGZ5SFVoUk9NeHB3MEFkekh6a3ZjNlNhZ09xVVU2ZXRwNENvSkFLYmJjUFhyQ0Vmb3p2NUpvT0RmTzNrWjBJTnVPT05ZX3ZROHphdlZSa0xDMjFMSGZTNnF6eTNQNjZsS1hVM0R0Ykxnb3EySndvbmViRVZsQ0VmWmU2VTFsUG1mVnNRalB1Z0xaZkRMcU9PVEtfQTlHSDFB?oc=5"
+  },
+  {
+   "lead": "4a0408ee23e8",
+   "score": 4.26,
+   "count": 3,
+   "sources": [
+    "CASRAI",
+    "Dealroom",
+    "Digg"
+   ],
+   "related": [
+    "262673dcf971",
+    "6cc99b9b17d3"
+   ],
+   "title": "EU plans AI Act probes into OpenAI and Anthropic, posts citing Bloomberg say",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBfOXJUcXBNVmUyMEdvVUFONWxzSk95QVkyaURYcG8tUlhZcUFXS3hKWWxQemhlMUpnSEY1N1ZRd2pTdw?oc=5"
+  },
+  {
+   "lead": "25ccf90f4c6e",
+   "score": 3.75,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "The bitter lesson for agent memory",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+  },
+  {
+   "lead": "adf0b0fa9efb",
+   "score": 3.7,
+   "count": 2,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [
+    "4087016f96fa"
+   ],
+   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+  },
+  {
+   "lead": "e92f17161892",
+   "score": 3.52,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Anthropic is not living up to its ideals",
+   "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals"
+  },
+  {
+   "lead": "4067f4c7924d",
+   "score": 3.38,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "I gave Claude a $100 drone and some instructions",
+   "url": "https://oleksgorpynich.com/blog/claude-drone"
+  },
+  {
+   "lead": "94cee7c0585c",
+   "score": 3.27,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+   "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/"
+  }
+ ],
+ "papers": [
+  {
+   "id": "d553d0b8be39",
+   "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+   "url": "https://huggingface.co/papers/2612.05086",
+   "upvotes": 99
+  },
+  {
+   "id": "984c44d7e445",
+   "title": "Agentic Geometric Perception",
+   "url": "https://huggingface.co/papers/2612.06322",
+   "upvotes": 77
+  },
+  {
+   "id": "868c7bbeaaab",
+   "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+   "url": "https://huggingface.co/papers/2612.05524",
+   "upvotes": 49
+  },
+  {
+   "id": "d89b0219ac10",
+   "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+   "url": "https://huggingface.co/papers/2612.05163",
+   "upvotes": 39
+  },
+  {
+   "id": "82316a6879d1",
+   "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+   "url": "https://huggingface.co/papers/2612.06137",
+   "upvotes": 37
+  },
+  {
+   "id": "3ec180fc5327",
+   "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+   "url": "https://huggingface.co/papers/2612.06310",
+   "upvotes": 34
+  }
+ ],
+ "models": [
+  {
+   "id": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "org": "Qwen",
+   "task": "image-text-to-text",
+   "likes": 5382,
+   "downloads": 63617,
+   "trending": 4774,
+   "created": "2026-12-03T02:45:46.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "Amazon-FMR/Ergo",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "org": "Amazon-FMR",
+   "task": "text-generation",
+   "likes": 2410,
+   "downloads": 20274,
+   "trending": 1950,
+   "created": "2026-11-23T19:59:25.000Z",
+   "license": "other"
+  },
+  {
+   "id": "unsloth/Qwen4-35B-A3B-GGUF",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "org": "unsloth",
+   "task": "image-text-to-text",
+   "likes": 1897,
+   "downloads": 7423061,
+   "trending": 1709,
+   "created": "2026-12-03T04:11:31.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "baidu/Unlimited-SVG",
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "org": "baidu",
+   "task": "image-text-to-text",
+   "likes": 2371,
+   "downloads": 24016,
+   "trending": 1625,
+   "created": "2026-11-25T03:40:42.000Z",
+   "license": "mit"
+  },
+  {
+   "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "org": "prism-ml",
+   "task": "text-generation",
+   "likes": 1309,
+   "downloads": 1100607,
+   "trending": 442,
+   "created": "2026-11-24T16:32:20.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "ibm-granite/granite-docling-v2-2b",
+   "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+   "org": "ibm-granite",
+   "task": "image-text-to-text",
+   "likes": 573,
+   "downloads": 10472,
+   "trending": 428,
+   "created": "2026-11-23T14:03:57.000Z",
+   "license": "apache-2.0"
+  }
+ ]
+}
