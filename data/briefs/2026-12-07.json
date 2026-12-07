@@ -1,0 +1,262 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T08:42:52Z",
+ "stories": [
+  {
+   "lead": "de9e873ad996",
+   "score": 8.06,
+   "count": 5,
+   "sources": [
+    "KarloBag.eu",
+    "The Verge",
+    "WeRSM",
+    "shattered.io"
+   ],
+   "related": [
+    "03e9c2702e99",
+    "87366994de4b",
+    "11325fb56602",
+    "73d7d52489da"
+   ],
+   "title": "Apple could build an App Store for AI agents",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+  },
+  {
+   "lead": "6740adbeba28",
+   "score": 6.7,
+   "count": 4,
+   "sources": [
+    "Al Jazeera",
+    "CoinDesk",
+    "Forbes",
+    "WSJ"
+   ],
+   "related": [
+    "27ed33b0d656",
+    "3649ade585e3",
+    "2134e1a8b20f"
+   ],
+   "title": "OpenAI CEO Sam Altman Backs Government Oversight Of Encryption Research As NSA Reportedly Eyes Restrictions",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSy1sVllsYUM5WlAzcnRUN2haREM4VDFGX1BuTmNSbmt6ZS1oM2tUbjFvMk9fZ0xVMEpVeEFmdDNGdE1XSjkwdGhJd0IyU2hWN0RkcDRzWmdleFRNdzJhX25mUzlJVFd6TFQyeWdUeXZNLUNIT2k5b0wzVjJPZkFyVTEzVVJDTEc0TlRMdW5yM0VHVGRidm04aUNYczJQNVFVNlppWVpsSEhjUW9OeGZNamZnbjJOWTVvNVJEcmtqeFh5YUhVSWFDYXo5d2ViTjl2d3FyeU5VZENwdEhmdExBa2hDQnlrOXNrd3BMOE5NNnlvaE0?oc=5"
+  },
+  {
+   "lead": "2882ef59f5d4",
+   "score": 6.68,
+   "count": 4,
+   "sources": [
+    "Dealroom",
+    "ET Entrepreneur",
+    "TNGlobal",
+    "Tech in Asia"
+   ],
+   "related": [
+    "76d9faca2926",
+    "380e26fc8525",
+    "726256cd8577"
+   ],
+   "title": "Vietnam's AI company AI Hay raises new round led by Gentree, funding totaling $26M",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOEllSElEVC1kTFI5QUlhNHNxcklKUTBQQUpwemI3M0RPcm0tYWdobWdLN081eTZKRE1ySUZfRXUyQmp0dUNNVUJkOEt1OGg4cFJybHVGaXB3UEZqdmZaN1NCSFdRRC1MdWdsREVndTlFbHd0OHVkZ2dhUVlZaVFYTGtqTEZHeFVNU1hROGRpU2ttVUNmSGZXV1F6bVM1N3RjTXlTLVM2eEhWcGxwWWJvdHNEUUtoUQ?oc=5"
+  },
+  {
+   "lead": "95377fa2626c",
+   "score": 5.91,
+   "count": 4,
+   "sources": [
+    "9to5Google",
+    "Dataconomy",
+    "KarloBag.eu",
+    "Startup Fortune"
+   ],
+   "related": [
+    "486a268ac2dd",
+    "53ab0a293d49",
+    "6de8be5cf23f"
+   ],
+   "title": "Google Resets Gemini Quotas As Antigravity Hits 5 Million Users",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOHUzaTJrdWJkckotT09NeF9BeGtUV2g5OTZCaURvbE1kMlkwWkt6SDEzWDZsUG1kWVlDMjZBMDdwVDlqLTNhN1U0eG95SkJDRTMwSk9KV0FyYXVmbTZ3bExsTTJpNGlPZnlVUGtwaE03eDJfTlB4Q0RKQVVTbzl3NWlZXzlVSFBaRE5JN0FiS2R3TE9iNWxv?oc=5"
+  },
+  {
+   "lead": "40e18a1503cb",
+   "score": 5.77,
+   "count": 2,
+   "sources": [
+    "Hacker News",
+    "Notebookcheck"
+   ],
+   "related": [
+    "597141b7e5cc"
+   ],
+   "title": "Claude Code is spending your tokens writing bug reports about itself, and it's on by default",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeFM2YkJ5S2ZGSGRwZ3ZubFNpa29MYi04MnBZczJWTTNUOGNCcS1TdnFobDVITnFrUm00dGZscWdsQWJSbTNEUHluWXhPLUtzejVXd20tZXFpM2RlUkdETjBoUkN4UjFncmRjbUdtNkhvTW5Lc21pNXhTOG1qdFBOQWtoTDNyOVdUX0E4dlVnb016bjh5cktJSTQ4aEZZODNlTVNpZkhIYmVhUDdBcS1GQjJkVFoxMVppaUhiTHpHMV82c0tWaE16dlRfUS1SdDBrOVE?oc=5"
+  },
+  {
+   "lead": "c8e49425675e",
+   "score": 5.32,
+   "count": 2,
+   "sources": [
+    "Hacker News",
+    "Simon Willison"
+   ],
+   "related": [
+    "ee15c5b8f713"
+   ],
+   "title": "LLM UI Smells & How to Avoid Them",
+   "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
+  },
+  {
+   "lead": "c1169b568ef7",
+   "score": 4.23,
+   "count": 3,
+   "sources": [
+    "Crypto Briefing",
+    "Dataconomy",
+    "NeoTeo"
+   ],
+   "related": [
+    "eb6b56a67389",
+    "2384396ab90a"
+   ],
+   "title": "DeepSeek And MiniMax Deploy Frontier AI On Huawei Chips",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSjBNMmxDWTlFUHZRc3gwQ0dsMVBydS0yUWx6M2p2alNWbVREaExSVWtwblEtd3NKX2poLW9MQ3UyVndwbEJlSlVrSWpzUTBNNlZYd0VnNktlOGdqNURYd3ZWWU51eWszZFQyOHFJdTd2b3A2U2xMeTM4U2FVZ3RxdTJhVVhZWGtBYjFCa3FtX1QtYjVF?oc=5"
+  },
+  {
+   "lead": "9365393c5cb8",
+   "score": 3.69,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi"
+  },
+  {
+   "lead": "f2d94beae2b6",
+   "score": 3.42,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Making open-source models reliable research assistants for mathematicians",
+   "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+  },
+  {
+   "lead": "cd4c629de410",
+   "score": 3.36,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "NSA weighing restrictions on AI-powered cryptography work",
+   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+  }
+ ],
+ "papers": [
+  {
+   "id": "8627cf47ea51",
+   "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+   "url": "https://huggingface.co/papers/2612.07395",
+   "upvotes": 32
+  },
+  {
+   "id": "6a108e10fd4d",
+   "title": "CodeV: Taming Video Generation via Agentic Coding",
+   "url": "https://huggingface.co/papers/2612.07890",
+   "upvotes": 31
+  },
+  {
+   "id": "24f4682613f3",
+   "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+   "url": "https://huggingface.co/papers/2612.07628",
+   "upvotes": 22
+  },
+  {
+   "id": "407c7de5c83b",
+   "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+   "url": "https://huggingface.co/papers/2612.07941",
+   "upvotes": 12
+  },
+  {
+   "id": "bb7c53c0d797",
+   "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+   "url": "https://huggingface.co/papers/2612.07271",
+   "upvotes": 9
+  },
+  {
+   "id": "fc63dca6b9b6",
+   "title": "Beyond Generative Modeling: Harnessing Visual Latent Dynamics for Action Learning",
+   "url": "https://huggingface.co/papers/2612.07087",
+   "upvotes": 1
+  }
+ ],
+ "models": [
+  {
+   "id": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "org": "Qwen",
+   "task": "image-text-to-text",
+   "likes": 6043,
+   "downloads": 102783,
+   "trending": 5253,
+   "created": "2026-12-03T02:45:46.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "Amazon-FMR/Ergo",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "org": "Amazon-FMR",
+   "task": "text-generation",
+   "likes": 2577,
+   "downloads": 22534,
+   "trending": 2030,
+   "created": "2026-11-23T19:59:25.000Z",
+   "license": "other"
+  },
+  {
+   "id": "unsloth/Qwen4-35B-A3B-GGUF",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "org": "unsloth",
+   "task": "image-text-to-text",
+   "likes": 2230,
+   "downloads": 11246009,
+   "trending": 1962,
+   "created": "2026-12-03T04:11:31.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "baidu/Unlimited-SVG",
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "org": "baidu",
+   "task": "image-text-to-text",
+   "likes": 2593,
+   "downloads": 25432,
+   "trending": 1781,
+   "created": "2026-11-25T03:40:42.000Z",
+   "license": "mit"
+  },
+  {
+   "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "org": "AtomicChat",
+   "task": "image-text-to-text",
+   "likes": 1209,
+   "downloads": 1876298,
+   "trending": 615.3,
+   "created": "2026-12-04T06:23:33.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "thinkingmachines/Inkling-2-Mini",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+   "org": "thinkingmachines",
+   "task": "image-text-to-text",
+   "likes": 4068,
+   "downloads": 350195,
+   "trending": 614,
+   "created": "2026-11-17T00:26:57.000Z",
+   "license": "apache-2.0"
+  }
+ ]
+}
