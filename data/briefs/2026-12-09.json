@@ -1,0 +1,310 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T11:47:42Z",
+ "stories": [
+  {
+   "lead": "f5057674b758",
+   "score": 22.87,
+   "count": 13,
+   "sources": [
+    "Ars Technica",
+    "Inshorts",
+    "MLQ.ai",
+    "PPC Land",
+    "Pasquale Pillitteri",
+    "Tech Times",
+    "The Defiant",
+    "The Jakarta Post",
+    "The Verge",
+    "TheWrap",
+    "Unite.AI",
+    "explainx.ai",
+    "www.trendingtopics.eu"
+   ],
+   "related": [
+    "85be454710ec",
+    "4d596f9acb6e",
+    "70e3e94a05ba",
+    "575c518ebb8e",
+    "3fef4a33a70c",
+    "a0d8a9de620c",
+    "c1194bc06e11",
+    "2ec95ad72c25"
+   ],
+   "title": "New York Times sues SpaceX over Grok copyright infringement",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+  },
+  {
+   "lead": "e94cbfe69674",
+   "score": 14.05,
+   "count": 8,
+   "sources": [
+    "CNBC",
+    "CoinDesk",
+    "TechCrunch",
+    "The Guardian",
+    "The Hacker News",
+    "The Verge",
+    "Yahoo Finance"
+   ],
+   "related": [
+    "a05fdcb076a8",
+    "e5afc29a89ae",
+    "b4d454d8a834",
+    "693025982d16",
+    "13f3b25a2c12",
+    "ed86dbb76c1d",
+    "0abba199f1d5"
+   ],
+   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+  },
+  {
+   "lead": "13f3b731c8c8",
+   "score": 9.53,
+   "count": 6,
+   "sources": [
+    "Moomoo",
+    "NeoTeo",
+    "THE ELEC, Korea Electronics Industry Media",
+    "Techzine Global",
+    "eeNews Europe",
+    "www.trendingtopics.eu"
+   ],
+   "related": [
+    "536b0be581c3",
+    "280b4d242ac8",
+    "306405253292",
+    "1ea75023a007",
+    "823db1759f05"
+   ],
+   "title": "AMD Buys Warsaw Start-Up Robotec.ai to Take On Nvidia in Robot Simulation",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80RnpOcEh1VDV4RXFqQmhDZFVzNTZ5R3VRUnR6X3RNMklzbF9teWJVWThvTjZsYlliSWhaWmZNS3NOYWU5d2tPb0xsQnBiT2hlS3NqZXM4QkJTeXBGelkwcU9uSXlTWUg4?oc=5"
+  },
+  {
+   "lead": "b904b76a875b",
+   "score": 8.4,
+   "count": 5,
+   "sources": [
+    "Analytics India Magazine",
+    "Korea JoongAng Daily",
+    "Telecompaper",
+    "The Korea Daily",
+    "Unite.AI"
+   ],
+   "related": [
+    "066cdba25a32",
+    "dc2505debf23",
+    "4d324c29f3f8",
+    "755c2082e27c"
+   ],
+   "title": "Samsung agrees USD 14.5 bln acquisition of AI data centre cooling firm Modexus",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTGJjaUxxeVFpdElBX0VWdmlyWDFnNkxmTzlyWGxCS2EyRkFLakZVazFienM1NkNjMmlzdFBHT3pkX1hLX3VwbEozYVpIT3FXRl85Q0xQMVB5elZkQ2FOUEQ0VEdIWDdRU0V0Z2VxaDMweXVFaU1USWpreGl3RTdrcXlPdVpYNEZTeTJDb1J6NGlMLU9DTW5BZ0p6OUQzUWVDTjg2UXRJUlp6Qm1teEFkdUVQZUtrZ3BkdWZZSA?oc=5"
+  },
+  {
+   "lead": "008e9ae1095f",
+   "score": 6.67,
+   "count": 4,
+   "sources": [
+    "Bloomberg.com",
+    "Investing.com",
+    "PRESS Insider",
+    "TradingView"
+   ],
+   "related": [
+    "7c43bee39841",
+    "01f4ea011232",
+    "b0b58418ad1d"
+   ],
+   "title": "Gorilla seeks $1.7 billion loan for India AI infrastructure: report",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQODM2LUNFS0NyTndDenVsRmZidHpHSjRyYXVBdFMzYU9Yd0htcHZDelc5UjFweGJRbDRMS0lEMEZQRjhOb19zVE1KUmQ1Z1d1ZnUyVldRZlBGV0RaMGpER1NIVVdILUtHLVBtTEZCbGxLeUVOZ1JiSzhOQXNiZk43SU9yaVktSERocENROEpjTGMweWN4Z1d0WEZxdktLYVVleWc?oc=5"
+  },
+  {
+   "lead": "c2bbf368ec9d",
+   "score": 5.91,
+   "count": 4,
+   "sources": [
+    "AI Insider",
+    "TechCrunch",
+    "theoptimist.news"
+   ],
+   "related": [
+    "7a08237082d5",
+    "6bbc7bd4a9c1",
+    "f516632f2792"
+   ],
+   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+   "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+  },
+  {
+   "lead": "df4f774c9301",
+   "score": 4.81,
+   "count": 3,
+   "sources": [
+    "Anthropic",
+    "Anthropic Research",
+    "Scientific American"
+   ],
+   "related": [
+    "3e3b5a18987d",
+    "c01e2689a0ac"
+   ],
+   "title": "A new dwarf planet, hidden in public data",
+   "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+  },
+  {
+   "lead": "4bc707855992",
+   "score": 4.25,
+   "count": 3,
+   "sources": [
+    "Mezha.net",
+    "Online Tech Tips",
+    "TechRepublic"
+   ],
+   "related": [
+    "0be44a13cfc6",
+    "8f99d11e371b"
+   ],
+   "title": "Copilot Code vs Claude Artifacts: Can You Keep the Apps You Build?",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdE9xU0VTUjF1SkJramRfWlNmNVpzVjZSVTcwdWVTQVpfUm5KeVFLNUJqOTUzN050TUs3aDd3ZTYtMk5fWm9oUEZFNERORkZEdnBhVWl1Zk1SNDJXTDBqUzFlOFFjQnlWLW82SnBVUEtRZmJVMWd2dFl2UTZYVGEtaQ?oc=5"
+  },
+  {
+   "lead": "62f13a2988c1",
+   "score": 4.13,
+   "count": 3,
+   "sources": [
+    "Báo VietNamNet",
+    "TechNode",
+    "Yicai Global"
+   ],
+   "related": [
+    "c215c23b87a1",
+    "1780e5211964"
+   ],
+   "title": "Chinese AI Materials Startup Kairos Raises Nearly USD100 Million in Latest Funding Round",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSG5MUkwtcHJ5Q3JZU3UzaUM0ZVBsLTFPeXpUVmg1UEdudlpYNUJ3N1FMMEx5ZnN4TlRGUjRnMU5nVks4TW1Lc2lDQVlFU0p6T2E1MEpmTDdqOURpT0ZDc01UZnJtWmpocUdsVDUyNzFGdlE5c2VwTVhTVWRKMVQteFdBWXV0NXd0UWFlT0lzMmxuSDN0bldBWW1kOXNjVk43bzBKdVlyV0ludmpQUllnSEtZWlRyLW83UDhzS2dR?oc=5"
+  },
+  {
+   "lead": "1fef3f9d5f23",
+   "score": 3.98,
+   "count": 3,
+   "sources": [
+    "Fello AI",
+    "Mobile World Live",
+    "Online Tech Tips"
+   ],
+   "related": [
+    "4e71bb7276cd",
+    "729c5b62381f"
+   ],
+   "title": "Meta rolls out its Muse personal AI agent in the European Union",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5RbVo2ZXVhSmlMY2hYVjc5eGI0UUdySy1IQWsxbkp1ajVlR0JIMURqc0FBcHI1VHFVMEw1VVNQVTBVZWhKb0lYSE15ZkxuR2t6akloYWk3V2RQNTM1cnlqcEZrOU5jS2o2V0ViYTU5WU42T0NGUi1sZWZVNA?oc=5"
+  }
+ ],
+ "papers": [
+  {
+   "id": "9ccc705138b7",
+   "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+   "url": "https://huggingface.co/papers/2612.11222",
+   "upvotes": 90
+  },
+  {
+   "id": "c3bb5c17f33b",
+   "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+   "url": "https://huggingface.co/papers/2612.11702",
+   "upvotes": 75
+  },
+  {
+   "id": "dcfcaabde7b4",
+   "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+   "url": "https://huggingface.co/papers/2612.11533",
+   "upvotes": 68
+  },
+  {
+   "id": "b6c117968a3e",
+   "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+   "url": "https://huggingface.co/papers/2612.09708",
+   "upvotes": 67
+  },
+  {
+   "id": "866537f71701",
+   "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+   "url": "https://huggingface.co/papers/2612.12517",
+   "upvotes": 49
+  },
+  {
+   "id": "6b088646dc80",
+   "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+   "url": "https://huggingface.co/papers/2612.09310",
+   "upvotes": 45
+  }
+ ],
+ "models": [
+  {
+   "id": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "org": "Qwen",
+   "task": "image-text-to-text",
+   "likes": 7251,
+   "downloads": 185717,
+   "trending": 6055,
+   "created": "2026-12-03T02:45:46.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "unsloth/Qwen4-35B-A3B-GGUF",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "org": "unsloth",
+   "task": "image-text-to-text",
+   "likes": 2833,
+   "downloads": 19657794,
+   "trending": 2371,
+   "created": "2026-12-03T04:11:31.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "Amazon-FMR/Ergo",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "org": "Amazon-FMR",
+   "task": "text-generation",
+   "likes": 2802,
+   "downloads": 35188,
+   "trending": 1099,
+   "created": "2026-11-23T19:59:25.000Z",
+   "license": "other"
+  },
+  {
+   "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "org": "AtomicChat",
+   "task": "image-text-to-text",
+   "likes": 1883,
+   "downloads": 5282855,
+   "trending": 881.3,
+   "created": "2026-12-04T06:23:33.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "org": "ISTA-DASLab",
+   "task": "image-text-to-text",
+   "likes": 1148,
+   "downloads": 1597387,
+   "trending": 848,
+   "created": "2026-12-05T18:27:15.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "baidu/Unlimited-SVG",
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "org": "baidu",
+   "task": "image-text-to-text",
+   "likes": 2897,
+   "downloads": 33180,
+   "trending": 511,
+   "created": "2026-11-25T03:40:42.000Z",
+   "license": "mit"
+  }
+ ]
+}
