@@ -1,0 +1,265 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T14:57:59Z",
+ "stories": [
+  {
+   "lead": "b981da76d36a",
+   "score": 8.44,
+   "count": 5,
+   "sources": [
+    "Beinsure",
+    "Fortune",
+    "Latent Space",
+    "The Verge"
+   ],
+   "related": [
+    "b4ac807f8d77",
+    "8e0cdec8590a",
+    "aa95dd3fcdc4",
+    "52a7680e6948"
+   ],
+   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+  },
+  {
+   "lead": "9d37008a4b1f",
+   "score": 5.85,
+   "count": 4,
+   "sources": [
+    "CRN",
+    "CXOToday.com",
+    "SDxCentral",
+    "Unite.AI"
+   ],
+   "related": [
+    "20349ece3ee7",
+    "972dbdbf8bda",
+    "ddc451ce4c01"
+   ],
+   "title": "Cisco Acquires Stealth AI Security Startup Crimson Ray; Its Fourth Acquisition of 2026",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWW5pZW9TX0JBRS01SjQ3b0drTGdQb1RORDM5WkVvakVmaXRuY1YzeWFCTGRJbU1FU25EbXhBLVJxRWdldjA5R0otWnNxU1lJMnJDMVNpVUdRWUlhc1EtX1RwaFdrZ0tyc3diYkNjUlZHWUZseEY1RUtpUTM4aDRBWklTRnlacjhaLTNqc0xBeHhhQXhSazNpM2VBdWQ4OW9rakxvNnlnZjJVdXoxM3Y4N2hKaE93ak0?oc=5"
+  },
+  {
+   "lead": "fde4d9b225e0",
+   "score": 5.82,
+   "count": 4,
+   "sources": [
+    "App Developer Magazine",
+    "Brief IA",
+    "Crypto Briefing",
+    "The Decoder"
+   ],
+   "related": [
+    "a55e20ed9721",
+    "d2a1cc4d0003",
+    "ce865eca5eee"
+   ],
+   "title": "Alibaba unveils Qwen-SVG for coding media creation",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON2lnNWsxblhRRF9oUUp4YmZqY29CdWZIbVg3SF9LX1NuWjVqSGtWT3FCMF90VmNUdkRHYWtXOWtSTkRFNUtKTmZpcU96OU8yQS1sbXRuNGZNaGpjaXZaQ2pYMmpqV1Zzb1BLWXA1SkJmeTA0QVJKLUx2NE5nX2dxNmlyMG9md2RJbmc1Ng?oc=5"
+  },
+  {
+   "lead": "98837d2cc0b4",
+   "score": 5.23,
+   "count": 3,
+   "sources": [
+    "Crypto Briefing",
+    "MLQ.ai",
+    "The Decoder"
+   ],
+   "related": [
+    "f954f94591cc",
+    "c24f690037cf"
+   ],
+   "title": "OpenAI, Google and Anthropic lean on the same AI data suppliers, study finds",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSzliQ0cwcHlobmFEeFNsOE1iLWtqcDdqWXd6RUZZbVhTSmxVajAtMVA0VWxGNWx6ZGRrblpMb1h3YmxwSXJGT0tnbEhoZU1hUkp6NHFGcDNrMmZsNklUVlhzN1BVLU8wejJHWVFOS1o4MUdHNC1yOXpFUE92SVdLcldlOEU3VThlQXN5MkRHaGpCV1hjczhZRjN4TQ?oc=5"
+  },
+  {
+   "lead": "4de4eb644df2",
+   "score": 4.52,
+   "count": 3,
+   "sources": [
+    "AI Weekly",
+    "Modern Healthcare",
+    "citybiz"
+   ],
+   "related": [
+    "8e927054920d",
+    "2bdf5e7811d1"
+   ],
+   "title": "Oura Closes $625M Cash Acquisition of AI Primary Care Startup Counsel Health",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVlpDVENCckxNdzJHZjY3MFE2SGg3NThoRDJlX0dLV05nbTl5WEkweUQ0WDhhS2FjN2RFVVY2cGRqaVRDek5PMVJsWUF6S0lROFdadEQ1R0VJUk9tSDkxaVRYME9nZHVXR1puQk5jcjNzTFlZRVVIcFNDYWRFbmd1MVA2dVBnSGtROTUxdUFidF9JZnBpY3JwdjZ3aTBkeVRTbEV3Wg?oc=5"
+  },
+  {
+   "lead": "5bc3f045b586",
+   "score": 4.36,
+   "count": 3,
+   "sources": [
+    "KEYE",
+    "KSNV",
+    "WRGB"
+   ],
+   "related": [
+    "924a85a58de5",
+    "4ae8d44e8326"
+   ],
+   "title": "Fact Check Team: When AI becomes a companion, the growing debate over emotional attachment",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ2FPdnY1V0c1OVI0NHJ4RDFrNXlUVm5HUnBTbDg0TTFvVTROd2FFVms0bUZ1V2xyV2tQamJrRV9Kc0h5RWlrY0JUQXB2c0N0Z2Y0V3RSVFhPVTBBWkwzcnRkMWV4bWJiRmNYanp5ZkpyS05hNFdEQk9MdERHMXBYc3c5V2lTbUlSS01pVkhCeVl2RXBNUkZ6MFNfSlZQY283amFpZVB4Umdha0tEZG9LTlJYRWFocEtYVUcta2VYTWJRc3pWRGp1ZzJqaGJ1ckZON2h0MUR5Zk1EOGo4dnVyR2ZhaUZEUXc?oc=5"
+  },
+  {
+   "lead": "5756eef17ec6",
+   "score": 3.81,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Search smuggling: AI rigs its research to prove its point",
+   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+  },
+  {
+   "lead": "27d1cb96a513",
+   "score": 3.43,
+   "count": 2,
+   "sources": [
+    "Anthropic",
+    "Hacker News"
+   ],
+   "related": [
+    "a07eb9045a9d"
+   ],
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "url": "https://www.anthropic.com/news/risk-report-updates"
+  },
+  {
+   "lead": "a0beaac744c1",
+   "score": 3.33,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "GPT-6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+  },
+  {
+   "lead": "178557b6fb14",
+   "score": 3.08,
+   "count": 2,
+   "sources": [
+    "Nasdaq",
+    "The Motley Fool"
+   ],
+   "related": [
+    "11b0d75063ae"
+   ],
+   "title": "Why AMD Could Be a Top AI Stock for 2027",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNYUZMZ19QVENwcG1yYXVxU3ZzeUZ2UG52THBFSWxldFY5bkxrZ29EYkZWZnhSUTAzN3BZOEZ2LXlmY1JSb1h4NFJrLXZBbWJuRDdvSXRSYWNaTFZwSWF1bEJyMEs0dGRlUkJ4WVR1QWpxZGF0?oc=5"
+  }
+ ],
+ "papers": [
+  {
+   "id": "7b9c5c8b7e80",
+   "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+   "url": "https://huggingface.co/papers/2612.17181",
+   "upvotes": 127
+  },
+  {
+   "id": "791be3e0a350",
+   "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+   "url": "https://huggingface.co/papers/2612.14777",
+   "upvotes": 92
+  },
+  {
+   "id": "23d9176a6c43",
+   "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+   "url": "https://huggingface.co/papers/2612.17246",
+   "upvotes": 86
+  },
+  {
+   "id": "5eea0b719296",
+   "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+   "url": "https://huggingface.co/papers/2612.15097",
+   "upvotes": 60
+  },
+  {
+   "id": "2f727dd0be8d",
+   "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+   "url": "https://huggingface.co/papers/2612.15631",
+   "upvotes": 54
+  },
+  {
+   "id": "274d9af97cd7",
+   "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+   "url": "https://huggingface.co/papers/2612.17172",
+   "upvotes": 51
+  }
+ ],
+ "models": [
+  {
+   "id": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "org": "Qwen",
+   "task": "image-text-to-text",
+   "likes": 8773,
+   "downloads": 269386,
+   "trending": 2596,
+   "created": "2026-12-03T02:45:46.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "org": "ISTA-DASLab",
+   "task": "image-text-to-text",
+   "likes": 1868,
+   "downloads": 3618347,
+   "trending": 1304,
+   "created": "2026-12-05T18:27:15.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "unsloth/Qwen4-35B-A3B-GGUF",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "org": "unsloth",
+   "task": "image-text-to-text",
+   "likes": 3532,
+   "downloads": 26277564,
+   "trending": 1249,
+   "created": "2026-12-03T04:11:31.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "org": "AtomicChat",
+   "task": "image-text-to-text",
+   "likes": 3193,
+   "downloads": 8804525,
+   "trending": 1140.3,
+   "created": "2026-12-04T06:23:33.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "ideogram-ai/Ideogram-4.6-dev",
+   "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+   "org": "ideogram-ai",
+   "task": "image-to-image",
+   "likes": 877,
+   "downloads": 5285,
+   "trending": 675,
+   "created": "2026-12-01T19:10:20.000Z",
+   "license": "other"
+  },
+  {
+   "id": "CohereLabs/cohere-transcribe-2.0",
+   "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+   "org": "CohereLabs",
+   "task": "automatic-speech-recognition",
+   "likes": 896,
+   "downloads": 23495,
+   "trending": 600,
+   "created": "2026-12-04T16:26:20.000Z",
+   "license": "apache-2.0"
+  }
+ ]
+}
