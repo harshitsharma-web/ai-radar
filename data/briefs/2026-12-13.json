@@ -1,0 +1,256 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T13:41:44Z",
+ "stories": [
+  {
+   "lead": "aaa1fbc8efd1",
+   "score": 5.9,
+   "count": 4,
+   "sources": [
+    "Crypto Briefing",
+    "MLQ.ai",
+    "The Decoder",
+    "shattered.io"
+   ],
+   "related": [
+    "98837d2cc0b4",
+    "f954f94591cc",
+    "c24f690037cf"
+   ],
+   "title": "AI Data Suppliers: 1,950 Links Tie OpenAI, Google",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ1Fsdnlfb3dLbnJ4M3Yyc2h6NHVGVDRzbEd1NUUtdUM5enF3UHA5RWcxdUVuWVdSRTk2NV83elExNVZxWkZzNE0zR2p1SVQ4OUpxUzNNTkNYNExDSXRCTUxaOGJCTXlOdXR3al85aTBJMzVVamZjTGgyOFJQQ2VYT25DM2VOVi1zTE9KT1F0LWRnRVktODBnT3lUNkZKVjdn?oc=5"
+  },
+  {
+   "lead": "ee664cb86545",
+   "score": 5.68,
+   "count": 3,
+   "sources": [
+    "Hacker News",
+    "TechCrunch"
+   ],
+   "related": [
+    "838f173754f3",
+    "e364db2482bb"
+   ],
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+  },
+  {
+   "lead": "2f3b8dc6763f",
+   "score": 4.53,
+   "count": 3,
+   "sources": [
+    "Crypto Briefing",
+    "TestingCatalog AI News",
+    "shattered.io"
+   ],
+   "related": [
+    "818f185aa10d",
+    "7b0c428df37d"
+   ],
+   "title": "Gemini 4 Cuts Notebook Hallucinations 93%, Google Says",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHR6bmNfZF94cl9QQ0czUmRrOTNXT254VVA1NlVGUDAyWWV1Z2duMXdyVHF0dVhBaEhwN2Y0SUtFV2N4VW1CUGZKQVhtSG9EczNyZlBVal9yZmY4SUN0WjNMZnpsZlluNktHby11R25tUlBUNi00a1N5MVhsOHRGak90UGxYaHJkZkNJODZ5b0tsY3JCeFUtZ2twQlBGZllK?oc=5"
+  },
+  {
+   "lead": "f460d9f25c98",
+   "score": 4.53,
+   "count": 2,
+   "sources": [
+    "Hacker News",
+    "Scientific American"
+   ],
+   "related": [
+    "2ad5f6db6efd"
+   ],
+   "title": "Math war erupts as OpenAI undercuts Anthropic proof claims",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1pMNGpQVnE5OC1qczNCeG9CWjl5cVg5emVzb2p3cFFRT0xrODNTNnZEZEd5QlBkNXhmTUo3UFhzT2lzOFZrNHA2dkxLaTM0UjB2YXN1RDBtNlh6dU41TEhSLTY1ZjlNNkdna0toYzMtMGhlYnREWUhodnJoN0ZFVXBoS082TTR4dkpVa3d3SmNHeTN3bWpUSWQ5RjQweE1OOEk5OA?oc=5"
+  },
+  {
+   "lead": "605d8a2b3002",
+   "score": 2.87,
+   "count": 2,
+   "sources": [
+    "TestingCatalog AI News",
+    "TradingView"
+   ],
+   "related": [
+    "723ab72a7dd3"
+   ],
+   "title": "Anthropic's Latest Wall Street Backers See a Future Far Beyond Claude Code",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNkZabW1ZSEZCRFNkUzU2QVgyRHNzVHNsZ0JaamloTDdPcHhMbDVrNDh0Q3E4RGZpMnVFR0hSQ04zajV6RzFFaGVxM0trTEh0cGdMSUVUaDFrQmxETXN1R2JjV19NM2lYdHNIbmxQaXRnZVpySEt5WFh2Y3R4V0RDLWl2cHZONE11cEY4M0Z5LVZvTXh1U3Z4Smg1aS02YnpfbzNMZTlYcUk0Xzl4SDF5cTN5THNzUVc5ZXhhNmoyeUhnYm1DU3YzOWxDQjlPXy1E?oc=5"
+  },
+  {
+   "lead": "f31017633fbf",
+   "score": 2.6,
+   "count": 2,
+   "sources": [
+    "AI Weekly",
+    "Howl.Link"
+   ],
+   "related": [
+    "b0a3833c11df"
+   ],
+   "title": "Google Reportedly Pauses Work With Mercor | $20B Startup's Big Client",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9uT2pMeWprdW1XRmFZLXJtUmlYaVN3T0l0V3NzeVRMLXo1WUdEaW9pdGRiMjJ5V0xTRjBJ?oc=5"
+  },
+  {
+   "lead": "b4ac807f8d77",
+   "score": 2.51,
+   "count": 2,
+   "sources": [
+    "Beinsure",
+    "Latent Space"
+   ],
+   "related": [
+    "8e0cdec8590a"
+   ],
+   "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+   "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
+  },
+  {
+   "lead": "e3a6cc2ec035",
+   "score": 2.42,
+   "count": 2,
+   "sources": [
+    "Howl.Link",
+    "MLQ.ai"
+   ],
+   "related": [
+    "bf9dd5a48569"
+   ],
+   "title": "Video game lures slowed AI hacking agents 2.7x in Tracebit tests",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZTVKSUVLci04enBwdHhEb2Q4M0cwcXFUczdhSE9uVjhxZGJaQ0xfZk1vbGVONnNzMVB1MEN4Zkh4SFlYTS1Zdm9ORXBSMlFvWUFubmlaTFF6V3VLLWdaazNFYkI4M3MyQy1rbjI2UGZrNEdULVptRW10NnlpcnI4ZUVxN0drNU5LY2xXYQ?oc=5"
+  },
+  {
+   "lead": "d4f9eb3df4be",
+   "score": 2.38,
+   "count": 2,
+   "sources": [
+    "The Vidette",
+    "Tom's Hardware"
+   ],
+   "related": [
+    "34ff2f835622"
+   ],
+   "title": "Two-thirds of planned Texas data centers don’t have customers yet as 'phantom' AI projects increase — power requests risk driving homeowner's utility prices much higher",
+   "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQdXNXYnR1NkFuZmI5Wlk5ZmZDT0xNekpnTEZ6bktBTHFNaVp2cWEydXZnQTA1YWJtRXlHMEh6Sk40Wk5LMFFMTE40YWhoTm1uRzc1cXpaQmNLLUpWSGlTX050aXQ5aFFIaVJ5c2M5SzVaXzY4WDdxWXVsLXZKR3RHMlpldHhBOWpzSFhBcnp4MHBodVpfeXVZS2hzdjVPcWJqVDdOaFpDYjY4blEycXVIbmlxNVJTQ09rbjlCNFFNVi1SMHU2b3JuekFqdzA1RkNMcUQ1a2EzczVTQ0NYRmpkallRbGhEVTQxczVGVXdEYTJ5MldCVmhmdkc2a0tLV1FsV1E5eTN2Y0tMUkV6RFN6SnZPZXRab1JUU2VxT2ZCeUlJMmNUMUJEU2Z6dzdUTzY1Q0VrSWJoWEFjUkFLSHFz?oc=5"
+  },
+  {
+   "lead": "eb3bbaf1174c",
+   "score": 2.36,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Claude Ultra Plan now only 10x Pro",
+   "url": "https://claude.com/pricing"
+  }
+ ],
+ "papers": [
+  {
+   "id": "7b9c5c8b7e80",
+   "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+   "url": "https://huggingface.co/papers/2612.17181",
+   "upvotes": 133
+  },
+  {
+   "id": "274d9af97cd7",
+   "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+   "url": "https://huggingface.co/papers/2612.17172",
+   "upvotes": 92
+  },
+  {
+   "id": "23d9176a6c43",
+   "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+   "url": "https://huggingface.co/papers/2612.17246",
+   "upvotes": 89
+  },
+  {
+   "id": "1715c39d246f",
+   "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+   "url": "https://huggingface.co/papers/2612.16918",
+   "upvotes": 37
+  },
+  {
+   "id": "5972ad294a2a",
+   "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+   "url": "https://huggingface.co/papers/2612.17346",
+   "upvotes": 37
+  },
+  {
+   "id": "ed8630632a4c",
+   "title": "Can Coding Agents Build Search Engines?",
+   "url": "https://huggingface.co/papers/2612.16984",
+   "upvotes": 32
+  }
+ ],
+ "models": [
+  {
+   "id": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "org": "Qwen",
+   "task": "image-text-to-text",
+   "likes": 9092,
+   "downloads": 290818,
+   "trending": 2288,
+   "created": "2026-12-03T02:45:46.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "org": "ISTA-DASLab",
+   "task": "image-text-to-text",
+   "likes": 1997,
+   "downloads": 4099129,
+   "trending": 1236,
+   "created": "2026-12-05T18:27:15.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "unsloth/Qwen4-35B-A3B-GGUF",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "org": "unsloth",
+   "task": "image-text-to-text",
+   "likes": 3666,
+   "downloads": 28462711,
+   "trending": 1090,
+   "created": "2026-12-03T04:11:31.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "org": "AtomicChat",
+   "task": "image-text-to-text",
+   "likes": 3364,
+   "downloads": 10046735,
+   "trending": 1066.1,
+   "created": "2026-12-04T06:23:33.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "ideogram-ai/Ideogram-4.6-dev",
+   "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+   "org": "ideogram-ai",
+   "task": "image-to-image",
+   "likes": 951,
+   "downloads": 6432,
+   "trending": 729,
+   "created": "2026-12-01T19:10:20.000Z",
+   "license": "other"
+  },
+  {
+   "id": "CohereLabs/cohere-transcribe-2.0",
+   "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+   "org": "CohereLabs",
+   "task": "automatic-speech-recognition",
+   "likes": 928,
+   "downloads": 26424,
+   "trending": 630,
+   "created": "2026-12-04T16:26:20.000Z",
+   "license": "apache-2.0"
+  }
+ ]
+}
