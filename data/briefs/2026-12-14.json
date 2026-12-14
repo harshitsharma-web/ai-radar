@@ -1,10 +1,99 @@
 {
  "date": "2026-12-14",
- "generated_at": "2026-12-14T11:08:12Z",
+ "generated_at": "2026-12-14T14:38:50Z",
  "stories": [
   {
+   "lead": "38a3f9bdfcd6",
+   "score": 5.36,
+   "count": 3,
+   "sources": [
+    "Bloomberg",
+    "Quartz",
+    "Startup Fortune"
+   ],
+   "related": [
+    "721bb14967d1",
+    "cda259a3692a"
+   ],
+   "title": "DeepSeek upgrades Flash AI model trained on Nvidia, Huawei chips",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xb3gtaVk5aFNqLVJnaVd3eFlRUHBmQU1LM1ZobE1BSWhJOGgtNkNDcU1RaFYwZ3hBd0lEQS1ISWNwazIwcXRDUy1EMFRzTTN6dmNITHQ4ZWpULXpPMmFPTVRrZVJUdUw0cHBSM0p4QQ?oc=5"
+  },
+  {
+   "lead": "009ee34a540f",
+   "score": 5.35,
+   "count": 3,
+   "sources": [
+    "ForkLog",
+    "TechCrunch",
+    "The Neuron"
+   ],
+   "related": [
+    "942c7821e812",
+    "674a851d63d5"
+   ],
+   "title": "Claude users’ biggest request is AI safety",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+  },
+  {
+   "lead": "0779419fecd6",
+   "score": 5.29,
+   "count": 3,
+   "sources": [
+    "SQ Magazine",
+    "The Defiant",
+    "Unite.AI"
+   ],
+   "related": [
+    "b78c4efe351a",
+    "6913ea44e128"
+   ],
+   "title": "DeepSeek V4.1 Flash Update Brings Computer Use, Faster Agents",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjaTBQRHB4Sk5reWoxS1RtRjJPMUMwZHZTTzZjQ01RZDdZaENvYnYxUFgydHppaUQzTGI4ODhEMTJWZk9LR3RvY0Y4R2xDQlcwV29BbDBpOFVsZVRGdXQ3cDVLendER2tVM1l5eHRncWk?oc=5"
+  },
+  {
+   "lead": "cf9e7f8b7e08",
+   "score": 4.86,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "DeepSeek-v4.1-Flash-1214",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+  },
+  {
+   "lead": "76b9fd41e81a",
+   "score": 4.22,
+   "count": 3,
+   "sources": [
+    "Forbes",
+    "Forbes Middle East",
+    "Howl.Link"
+   ],
+   "related": [
+    "17b89b67993b",
+    "f31017633fbf"
+   ],
+   "title": "Billionaire Meta AI Chief Taunts Mercor As Google Pauses Work",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdGJObW1WbFJ5eVpyQjFVbm1zcGJuSlVfbFdWa3ZqZl9BX2RMR0JLcHZyQUZUMXF6VVloM1QtX2Fhc085SFRhU0hDMXgtOWVOdDM1U3owS08zUm5pbnROX2JZMFYwd3pYNUE3MkhGMG1JbTZVNjh5M094Mnotem5kdE5aVVZHbjdNRHJHZUlqYlpXQ2hkZWtma2QyV1JHTzFQRDh2UUgxcWM2cS1jbno5VkRHd3hlR0JLYW1mRkNjOWlLMThiNkp5M2pkWUVjS0UyRGp6Q01Qakl1dw?oc=5"
+  },
+  {
+   "lead": "ed86357ab265",
+   "score": 4.13,
+   "count": 2,
+   "sources": [
+    "Interconnects",
+    "Interconnects AI"
+   ],
+   "related": [
+    "a1437def355f"
+   ],
+   "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+   "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek"
+  },
+  {
    "lead": "e92df6d02485",
-   "score": 3.97,
+   "score": 3.71,
    "count": 3,
    "sources": [
     "KarloBag.eu",
@@ -19,7 +108,7 @@
   },
   {
    "lead": "aa1b61e8b5e6",
-   "score": 3.89,
+   "score": 3.55,
    "count": 1,
    "sources": [
     "Hacker News"
@@ -29,110 +118,32 @@
    "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/"
   },
   {
-   "lead": "009ee34a540f",
-   "score": 3.48,
+   "lead": "3a206820f133",
+   "score": 3.12,
    "count": 2,
    "sources": [
-    "ForkLog",
-    "TechCrunch"
+    "Crypto Briefing",
+    "Semafor"
    ],
    "related": [
-    "942c7821e812"
+    "884ddb766685"
    ],
-   "title": "Claude users’ biggest request is AI safety",
-   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+   "title": "OpenAI plans $8B investment in Texas data centers: Semafor",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRnNrUXFHQzdyb0NBRVQ1bHJYdndGeFF2T2dHczdnUEEzY280aVdIT2RvMVlhR0NNWlJLOVhVN09zN3YxeVgwak1qTDF0YXJkVnJHWHFCbnNVNFFrNkc2VDhzQlZjbDNSSGVKaGJJcngzX0w2OWpiTFV5VDhkSjlaNWVmcjRkRmFDeWJZaQ?oc=5"
   },
   {
-   "lead": "d80592ee5eb6",
-   "score": 3.16,
-   "count": 1,
-   "sources": [
-    "Hacker News"
-   ],
-   "related": [],
-   "title": "AI is writing the equivalent of the public internet every 15 days",
-   "url": "https://www.sid.ai/research/llm-output-vs-human-text"
-  },
-  {
-   "lead": "3816bf0410a0",
-   "score": 3.02,
+   "lead": "0100503c2799",
+   "score": 3.09,
    "count": 2,
    "sources": [
-    "Mashable",
-    "Technology Org"
+    "StockTitan",
+    "TradingView"
    ],
    "related": [
-    "3045b72256a9"
+    "1916493bf34d"
    ],
-   "title": "OpenAI Releases GPT-6.3 Astra With Triple Usage and a 24-Hour Persistent Mode",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdGFWVGRXTlI5bHNYcGhHbWhrMzlTQWxYOUYzOWtZWDBtRG9WMWMwT21qZ1NwYlItOHVIdUg5RGZxYm01a1M5NXBFVFdVRXJkSk1aMERFVmZxdkRCY2dtcF84OTB5TkZubDZKN1l5cnktMFpYdDl1bGxFYjh6SEdURm9NTkVzcHFELTBQV2VGcG0ydkUtMkEwZS1RY0JtbnFoTmVCUHlB?oc=5"
-  },
-  {
-   "lead": "d865965b1664",
-   "score": 2.97,
-   "count": 2,
-   "sources": [
-    "A News",
-    "Gotrade"
-   ],
-   "related": [
-    "58b44f1742cc"
-   ],
-   "title": "Microsoft’s president urges US Congress to accelerate AI regulation",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaGFhcDN1NUxwOGZreTlzMjR1ZjFJVWJONG9LSHdRX29ncGhMZWllVjJPSGlSanhPREJ6RjNrOTR3eDlwNEw0SVdZMUdwSzJ6T0diUF90Uk1rT3doVTB3VVZkSWhxVUNTVU1NeFdQVi0wbG5sMjRyWS1BSVZ2dkN5eG5Lem5MNnZMZlJvWTI5S3R4NDBaYVl1bWJvdGVoSkZxTEoxX3c2S2xrd0k?oc=5"
-  },
-  {
-   "lead": "ea5c4db316fc",
-   "score": 2.89,
-   "count": 2,
-   "sources": [
-    "ET Enterprise AI",
-    "The Economic Times"
-   ],
-   "related": [
-    "92c0ccbda226"
-   ],
-   "title": "India favours risk-based approach to AI regulation, rules out blanket law",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWXN1c09SUGNTRUZpem9SRXNKeEM2U2wyWVJ3bDRiWGlrV1J0RzI0aGtyWU1xMlB1QUVJMG5VY1d1NTAwMVVSWW05SnlHazVvVC1tbjlVQkJiaEp3R1ptb0szLWVGZm1fWmZhV01yZVR0c3pvVnVrbGVkVG1lZVhlR1RHWkZYMmlRd3N2S2lOTEZfNm9NWEZnckVYSW4wcnlLdGd5NElMWGpLbzByVTNzd3JueU1RdFNBNFJCa3c3dEdhSXpRbTl0c1BLekNWRzJDZGVidzNYVmYxM2Y3ZWFV0gHkAUFVX3lxTE9vanBuaXEyT0hoRVpZVEFJQ21GOFdMcWp2Y09vNDRLcWxkQ0V6bGQ0UVN3WndrMGlMNWQyeWdUS0VEM2RMR19WbDZkQi0xdE1qQ1gwc3ByR3QwNXlISU9pQ0QxdlZQRUlIYUg4U2gwM3VZazRSQ1hGUWw3X2RtREU5a0NZOFozaHY3OFY4QTZFZVltY2tMMXBZU1A2MDU1bUlfbXhNTXhFWkt0WTZ3TXpLeFdEOTlYel91bzhSQk5SdGVPNnBqUHJpdFZGQW1pbW50YnVYM1NXLWs0SmhmXzlIZkF3Uw?oc=5"
-  },
-  {
-   "lead": "1599b2121823",
-   "score": 2.83,
-   "count": 2,
-   "sources": [
-    "MLQ.ai",
-    "Wccftech"
-   ],
-   "related": [
-    "27eb11ba892f"
-   ],
-   "title": "Developer boots Qwen from a USB stick on an RTX 3090 at 105 tokens a second",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTFlQRFJNZWNxTmNIY3BHdWR0eFNMVk83Yk5HTUhyOHlsWWpBcTdmMVNNSElHaDhVVi1SRkZ4Vjg0Z1I1dFBGLVpZMUZHSGNJRUxXSndabzBCa1BjYW9MQTVZX2FKVV9BaU04VXFaWURmaTJLdUY2RkNVaXcwb2FERTY1WkZZZjYtNk1La0t3VDJkMFk4ZGRENVQ0T1Y?oc=5"
-  },
-  {
-   "lead": "62c70e7a0339",
-   "score": 2.71,
-   "count": 2,
-   "sources": [
-    "Oninvest",
-    "Silicon UK"
-   ],
-   "related": [
-    "0d5ecd7bbaa2"
-   ],
-   "title": "DeepSeek Seeks Shanghai IPO At $250bn Valuation",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YcExKN0ZMWlJYUGZORmdRNnJaVlBabjFOYkpDRk15Zk1DOVZSUWdSVFl3ZFA3WmlGRkRjVFVCMldkdVBxMWZ5aG1RSnA1YU9FSzM4X21jeWpvV0JoOEFR?oc=5"
-  },
-  {
-   "lead": "9b5140f983a4",
-   "score": 2.66,
-   "count": 1,
-   "sources": [
-    "Hacker News"
-   ],
-   "related": [],
-   "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-   "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
+   "title": "SciSparc jumps 60% on Israeli AI drone company acquisition plans",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWlpUQzlkMFVFQlBjZTFQZjJHUnU2cE5GVC1QMEVsRkVhcnc0WGo0eW5JUFBMSDVlMkRHWlpqZ1dVUTNrazkyNUhRd1dSYTd3WlkwT1VyV21BN1BjSDlXM0NQQlNYWTlOdi12QkdOUVdydi1ndEpQVmE1M0RhSXlYV01qenJpRWlfZTJBMWE1YUNfc01hRGdxcnBfYWt5T09xaFJJYlFOTXBWS0U3bi02WGNVNk4tbDl4bXhyTk9LaHQ2Vll5?oc=5"
   }
  ],
  "papers": [
@@ -140,31 +151,31 @@
    "id": "d0aba22eec9f",
    "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
    "url": "https://huggingface.co/papers/2612.17072",
-   "upvotes": 51
+   "upvotes": 60
   },
   {
    "id": "a9e5f10c064e",
    "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
    "url": "https://huggingface.co/papers/2612.18627",
-   "upvotes": 45
+   "upvotes": 50
   },
   {
    "id": "45d1369b7d70",
    "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
    "url": "https://huggingface.co/papers/2612.18985",
-   "upvotes": 30
+   "upvotes": 33
+  },
+  {
+   "id": "3a773297d4b8",
+   "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+   "url": "https://huggingface.co/papers/2612.18226",
+   "upvotes": 19
   },
   {
    "id": "8bb0ed783e21",
    "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
    "url": "https://huggingface.co/papers/2612.15683",
    "upvotes": 17
-  },
-  {
-   "id": "3a773297d4b8",
-   "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
-   "url": "https://huggingface.co/papers/2612.18226",
-   "upvotes": 16
   },
   {
    "id": "aa2648f46ace",
@@ -179,9 +190,9 @@
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "org": "Qwen",
    "task": "image-text-to-text",
-   "likes": 9426,
+   "likes": 9433,
    "downloads": 290818,
-   "trending": 2087,
+   "trending": 2017,
    "created": "2026-12-03T02:45:46.000Z",
    "license": "apache-2.0"
   },
@@ -190,9 +201,9 @@
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
    "org": "unsloth",
    "task": "image-text-to-text",
-   "likes": 3813,
+   "likes": 3803,
    "downloads": 28462711,
-   "trending": 996,
+   "trending": 970,
    "created": "2026-12-03T04:11:31.000Z",
    "license": "apache-2.0"
   },
@@ -201,9 +212,9 @@
    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
    "org": "ISTA-DASLab",
    "task": "image-text-to-text",
-   "likes": 2129,
+   "likes": 2125,
    "downloads": 4099129,
-   "trending": 986,
+   "trending": 952,
    "created": "2026-12-05T18:27:15.000Z",
    "license": "apache-2.0"
   },
@@ -212,33 +223,33 @@
    "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "org": "AtomicChat",
    "task": "image-text-to-text",
-   "likes": 3540,
+   "likes": 3528,
    "downloads": 10046735,
-   "trending": 967.4,
+   "trending": 945.6999999999999,
    "created": "2026-12-04T06:23:33.000Z",
    "license": "apache-2.0"
+  },
+  {
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "org": "deepseek-ai",
+   "task": "image-text-to-text",
+   "likes": 997,
+   "downloads": 0,
+   "trending": 939,
+   "created": "2026-12-12T15:40:56.000Z",
+   "license": "mit"
   },
   {
    "id": "ideogram-ai/Ideogram-4.6-dev",
    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
    "org": "ideogram-ai",
    "task": "image-to-image",
-   "likes": 1043,
+   "likes": 1053,
    "downloads": 6432,
-   "trending": 782,
+   "trending": 789,
    "created": "2026-12-01T19:10:20.000Z",
    "license": "other"
-  },
-  {
-   "id": "CohereLabs/cohere-transcribe-2.0",
-   "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-   "org": "CohereLabs",
-   "task": "automatic-speech-recognition",
-   "likes": 987,
-   "downloads": 26424,
-   "trending": 657,
-   "created": "2026-12-04T16:26:20.000Z",
-   "license": "apache-2.0"
   }
  ]
 }
