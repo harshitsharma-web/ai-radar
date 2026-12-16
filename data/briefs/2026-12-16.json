@@ -1,0 +1,322 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T11:50:16Z",
+ "stories": [
+  {
+   "lead": "0f14ce5d6915",
+   "score": 19.86,
+   "count": 12,
+   "sources": [
+    "CNBC",
+    "DW.com",
+    "Korea JoongAng Daily",
+    "Latin Times",
+    "Nasdaq",
+    "NewsCord",
+    "South China Morning Post",
+    "TechCrunch",
+    "The American Bazaar",
+    "The Information",
+    "The SOFX Report"
+   ],
+   "related": [
+    "5e59803ed0a5",
+    "69917c1e138c",
+    "7a6e1b5dc1bd",
+    "a6d161b20992",
+    "d5e2d9651a26",
+    "898b426a2382",
+    "87d73918b6a7",
+    "9dcb79cb395c"
+   ],
+   "title": "Nvidia reportedly pauses AI chip shipments to China",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+  },
+  {
+   "lead": "61b8a9179be1",
+   "score": 14.2,
+   "count": 9,
+   "sources": [
+    "36Kr",
+    "AI Weekly",
+    "China Daily",
+    "MacDailyNews",
+    "MacRumors",
+    "Tech Times",
+    "TechNode",
+    "The Mac Observer",
+    "The Standard (HK)"
+   ],
+   "related": [
+    "51a55cedca15",
+    "816a8bc79cb2",
+    "eda75f021792",
+    "2c197e0c21a0",
+    "e712c22f8aec",
+    "764782ee4bb0",
+    "25c1e1b4e96b",
+    "78ca0837028e"
+   ],
+   "title": "Apple's AI Officially Launches in China: What Exclusive Advantages Has Alibaba's Qwen Secured?",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nYl9oOEViN0xQbWNHc3NKUFNEazVybFdFeThYcUNNQnNBOVJoU3JyQTA4TGxVeUQ4cXhyYzd0OUhpckNaM3JXTThXRno3Y2dYTl9v?oc=5"
+  },
+  {
+   "lead": "4acdfc3a8015",
+   "score": 14.18,
+   "count": 8,
+   "sources": [
+    "AI Weekly",
+    "Bloomberg.com",
+    "CXOToday.com",
+    "GuruFocus",
+    "Moomoo",
+    "Stocktwits",
+    "The Information",
+    "TradingView"
+   ],
+   "related": [
+    "ee2265b39390",
+    "d0ddcbd07ece",
+    "10dc43912ad9",
+    "004523902b76",
+    "bb1db71c3e80",
+    "c62ea3e111ba",
+    "c61863872e5b"
+   ],
+   "title": "Microsoft (MSFT) Copilot Reaches 80 Million Weekly Users",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUlFNdEJCT0JUMkFPWDhiYVRGeml4VjFsM3I0bVJvcUI5NGQ0Sk5ZMm9EOXhBdVNmT2FfbVVjaEdQN1B6YVVjSmZoRVgzQnp1bEFDTUJhNm9DRFZMeUJENjZKSUlsaVJGeTZqNW9JajZGM1NyendLbjZEOEtFVFhyNlZDZmdjdmxhNzlyRWJDMWhua3AxMlJESA?oc=5"
+  },
+  {
+   "lead": "b4a7dbed6aa8",
+   "score": 12.74,
+   "count": 7,
+   "sources": [
+    "Fortune India",
+    "Investing.com",
+    "TRT World",
+    "TechCrunch",
+    "The Hindu",
+    "marketscreener.com"
+   ],
+   "related": [
+    "07d847dc7b5a",
+    "6c68d933356d",
+    "29e62b2834de",
+    "a958a2c5849d",
+    "a91105a1a67f",
+    "f2e351c3cf0e"
+   ],
+   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+  },
+  {
+   "lead": "eee6d97eea85",
+   "score": 11.64,
+   "count": 6,
+   "sources": [
+    "Arise News",
+    "BigGo Finance",
+    "Crypto Briefing",
+    "Global Competition Review",
+    "Yahoo Finance",
+    "marketscreener.com"
+   ],
+   "related": [
+    "1404335db5b7",
+    "e81bf87abf98",
+    "3a5d86946240",
+    "f095ea4088f5",
+    "146000f34269"
+   ],
+   "title": "EU General Court Rules in Nvidia’s Favour Over Antitrust Review of Run:ai Acquisition",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNazM4TU56MXdUZWxPMmMyZGxzYnIyZXI1TFpnMGdNcDNMRTNWNVo0N2VXc0NRbDlDLTdlZzRlaFJGbm1ESm45RG5OXzhEZkk5RHpidmt3NDZWbk1Oc1FzVmVWSktpTlpQbW42SUFIa3E0T1ZRektjOUdkUlNOREJvbGlPS2NUQlg2c2RpeVdRTzltMXloRzBKNQ?oc=5"
+  },
+  {
+   "lead": "5c9830d74f42",
+   "score": 9.31,
+   "count": 5,
+   "sources": [
+    "IO+",
+    "Reuters",
+    "Techzine Global",
+    "Unite.AI",
+    "WSJ"
+   ],
+   "related": [
+    "ee3c01498536",
+    "ff3b946f6035",
+    "8fc190121d3e",
+    "a27745206a32"
+   ],
+   "title": "STMicroelectronics acquires laser technology for AI data centers",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWkxuM0l4OVZaYW0tb0hmamxJS2E2RlJNOFFUcEdKZk5GZ3NmYU56UWY3aEkwVU1MLV91MUJHN1AzbFBNZ0JfS09ubW0xTWtBRkY2S2F2MUowVFRKQm5XR0tWMnktTExCdU9kTThxVm9uOEhHUzBSYTVQZjY5b2wwZXFHMjVUdnRKWWZoWGl3cHZmeXpSZEQ4cFJlbVVWY3Z6U19oYlI0R1RzSmVUN09GREhhX3VINzA?oc=5"
+  },
+  {
+   "lead": "4a027f04eea3",
+   "score": 6.63,
+   "count": 3,
+   "sources": [
+    "Google AI",
+    "Google DeepMind",
+    "blog.google"
+   ],
+   "related": [
+    "175c6ba53705",
+    "f7ad5ca6824b"
+   ],
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+  },
+  {
+   "lead": "116f61e384ea",
+   "score": 4.25,
+   "count": 2,
+   "sources": [
+    "Ars Technica",
+    "Google AI"
+   ],
+   "related": [
+    "734dbc9df24e"
+   ],
+   "title": "A more helpful creative agent in Google Flow",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+  },
+  {
+   "lead": "d9b40bfa8f78",
+   "score": 4.17,
+   "count": 3,
+   "sources": [
+    "OrcaRouter",
+    "Vals AI",
+    "Vercel"
+   ],
+   "related": [
+    "f7420ee00f1d",
+    "c248a4656478"
+   ],
+   "title": "DeepSeek V4.1 Flash 1214 is now available in Token Pass",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQmRqT0VZY3BOcXhhd3BpbUtJYnpfeXpYRkFPcG5GMzAzM2FzY3VVWU9qNnhfaXBZdlZ3Y0VSZUxmdFNCZVJnQjVJYURndzZldmx5aHFWR0tCTEpnOF9EcEZaLXRRYV9oZHA2YmQtZXktUC1Da2pfS29UdTBDckpjRzQ0MFJiTV9mZjJqVA?oc=5"
+  },
+  {
+   "lead": "940236a6ee9b",
+   "score": 4.08,
+   "count": 3,
+   "sources": [
+    "Engadget",
+    "The Verge"
+   ],
+   "related": [
+    "5c0088a4f15a",
+    "0e6597df9862"
+   ],
+   "title": "Gemini’s computer use is now free on Mac",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+  }
+ ],
+ "papers": [
+  {
+   "id": "8fe77cc20e5d",
+   "title": "360°-JEPA: Latent Prediction Is All You Need",
+   "url": "https://huggingface.co/papers/2612.22573",
+   "upvotes": 139
+  },
+  {
+   "id": "3f4189803277",
+   "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+   "url": "https://huggingface.co/papers/2612.22396",
+   "upvotes": 59
+  },
+  {
+   "id": "cfa5f4c85216",
+   "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+   "url": "https://huggingface.co/papers/2612.22951",
+   "upvotes": 54
+  },
+  {
+   "id": "e1aa29bc758b",
+   "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+   "url": "https://huggingface.co/papers/2612.21487",
+   "upvotes": 52
+  },
+  {
+   "id": "25b638e1104c",
+   "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+   "url": "https://huggingface.co/papers/2612.21728",
+   "upvotes": 46
+  },
+  {
+   "id": "c21225034e70",
+   "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+   "url": "https://huggingface.co/papers/2612.11004",
+   "upvotes": 34
+  }
+ ],
+ "models": [
+  {
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "org": "deepseek-ai",
+   "task": "image-text-to-text",
+   "likes": 3054,
+   "downloads": 22018,
+   "trending": 2620,
+   "created": "2026-12-12T15:40:56.000Z",
+   "license": "mit"
+  },
+  {
+   "id": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "org": "Qwen",
+   "task": "image-text-to-text",
+   "likes": 10039,
+   "downloads": 331870,
+   "trending": 1678,
+   "created": "2026-12-03T02:45:46.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "ideogram-ai/Ideogram-4.6-dev",
+   "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+   "org": "ideogram-ai",
+   "task": "image-to-image",
+   "likes": 1248,
+   "downloads": 7989,
+   "trending": 875,
+   "created": "2026-12-01T19:10:20.000Z",
+   "license": "other"
+  },
+  {
+   "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "org": "AtomicChat",
+   "task": "image-text-to-text",
+   "likes": 3926,
+   "downloads": 12116254,
+   "trending": 865.1999999999999,
+   "created": "2026-12-04T06:23:33.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "org": "ISTA-DASLab",
+   "task": "image-text-to-text",
+   "likes": 2310,
+   "downloads": 4766974,
+   "trending": 767,
+   "created": "2026-12-05T18:27:15.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "unsloth/Qwen4-35B-A3B-GGUF",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "org": "unsloth",
+   "task": "image-text-to-text",
+   "likes": 4073,
+   "downloads": 31858394,
+   "trending": 740,
+   "created": "2026-12-03T04:11:31.000Z",
+   "license": "apache-2.0"
+  }
+ ]
+}
