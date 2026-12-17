@@ -1,0 +1,324 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T06:17:53Z",
+ "stories": [
+  {
+   "lead": "6544aa98cd7c",
+   "score": 15.33,
+   "count": 10,
+   "sources": [
+    "AI Weekly",
+    "Bloomberg",
+    "CXOToday.com",
+    "GuruFocus",
+    "Moomoo",
+    "PYMNTS.com",
+    "Quartz",
+    "Stocktwits",
+    "The Information",
+    "TradingView"
+   ],
+   "related": [
+    "4acdfc3a8015",
+    "ee2265b39390",
+    "012d7aef5967",
+    "d0ddcbd07ece",
+    "10dc43912ad9",
+    "004523902b76",
+    "bb1db71c3e80",
+    "c62ea3e111ba"
+   ],
+   "title": "Microsoft's Copilot tops 80 million commercial weekly users, doubling",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sZVYwbkZzM3AxWFVWTGpVQ0t6SEVQVnVCdU9nQjhBUllMZjJRQU1VaktUWHphN3lGTE53bkN0aTd5TmNRdjZlTjFXOS1JQmp6NGN1cXFZWEtPbmRlTjdZb284RGphV052OF8xb3VISXg?oc=5"
+  },
+  {
+   "lead": "4374c3b08712",
+   "score": 14.87,
+   "count": 9,
+   "sources": [
+    "AI Weekly",
+    "Arise News",
+    "BigGo Finance",
+    "Crypto Briefing",
+    "Global Competition Review",
+    "Lawyer Monthly",
+    "PYMNTS.com",
+    "Yahoo Finance",
+    "marketscreener.com"
+   ],
+   "related": [
+    "6f15c3b6d54f",
+    "eee6d97eea85",
+    "8aed810a76ed",
+    "1404335db5b7",
+    "e81bf87abf98",
+    "3a5d86946240",
+    "f095ea4088f5",
+    "146000f34269"
+   ],
+   "title": "Nvidia Wins EU Court Challenge Over Scrutiny of Run:ai Acquisition",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeEszLWp3YXRuSUd2NzlocDlhSDFOdXNpNmVERXVjZF9FWTdiRmxyaGI1R21CV1dEOFBBSk1WN1VBZGhmS29ZdFB4WDYtMzhIWjZoa1JWa0JpdHo3elJESGhwY2NKcFJ6MXFyX21YdWlSZFh4RGJxUHFVRmVNZ0plSm1GT3NpZ1VnQVg5VGN3cFotTVRCUDdWSjhHUE1rNjFU?oc=5"
+  },
+  {
+   "lead": "b4a7dbed6aa8",
+   "score": 14.04,
+   "count": 9,
+   "sources": [
+    "Fortune India",
+    "Investing.com",
+    "Moneycontrol.com",
+    "Moomoo",
+    "TRT World",
+    "TechCrunch",
+    "The Hindu",
+    "marketscreener.com"
+   ],
+   "related": [
+    "b4af6999f434",
+    "4e36715c2df5",
+    "07d847dc7b5a",
+    "6c68d933356d",
+    "29e62b2834de",
+    "a958a2c5849d",
+    "a91105a1a67f",
+    "f2e351c3cf0e"
+   ],
+   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+  },
+  {
+   "lead": "7df2261b845a",
+   "score": 11.96,
+   "count": 5,
+   "sources": [
+    "Hacker News",
+    "Reuters",
+    "TechCrunch",
+    "Washington Examiner",
+    "Yahoo Finance"
+   ],
+   "related": [
+    "c2f2e4a360ab",
+    "7e9cdc8a611a",
+    "30966adc0110",
+    "15a807b9264a"
+   ],
+   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+  },
+  {
+   "lead": "23695ecd0b83",
+   "score": 10.66,
+   "count": 5,
+   "sources": [
+    "Google DeepMind",
+    "SiliconANGLE",
+    "TechCrunch",
+    "The Defiant",
+    "wiz.io"
+   ],
+   "related": [
+    "0e555d8606ec",
+    "a7bd117e1db4",
+    "c3dc3dacc0eb",
+    "05becca63c28"
+   ],
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+  },
+  {
+   "lead": "5c9830d74f42",
+   "score": 7.5,
+   "count": 5,
+   "sources": [
+    "IO+",
+    "Reuters",
+    "Techzine Global",
+    "Unite.AI",
+    "WSJ"
+   ],
+   "related": [
+    "ee3c01498536",
+    "ff3b946f6035",
+    "8fc190121d3e",
+    "a27745206a32"
+   ],
+   "title": "STMicroelectronics acquires laser technology for AI data centers",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWkxuM0l4OVZaYW0tb0hmamxJS2E2RlJNOFFUcEdKZk5GZ3NmYU56UWY3aEkwVU1MLV91MUJHN1AzbFBNZ0JfS09ubW0xTWtBRkY2S2F2MUowVFRKQm5XR0tWMnktTExCdU9kTThxVm9uOEhHUzBSYTVQZjY5b2wwZXFHMjVUdnRKWWZoWGl3cHZmeXpSZEQ4cFJlbVVWY3Z6U19oYlI0R1RzSmVUN09GREhhX3VINzA?oc=5"
+  },
+  {
+   "lead": "c08d0e268cda",
+   "score": 7.07,
+   "count": 4,
+   "sources": [
+    "Axios",
+    "BBC",
+    "NPR",
+    "The Verge"
+   ],
+   "related": [
+    "0c82aba41611",
+    "153dc1203ac8",
+    "ff8ecfddd2f8"
+   ],
+   "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+  },
+  {
+   "lead": "057414f2b5dc",
+   "score": 6.98,
+   "count": 2,
+   "sources": [
+    "Google DeepMind",
+    "Hacker News"
+   ],
+   "related": [
+    "46a107ca0988"
+   ],
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+  },
+  {
+   "lead": "3e457bc6400d",
+   "score": 6.28,
+   "count": 4,
+   "sources": [
+    "Barron's",
+    "Platformer",
+    "Reuters",
+    "The Verge"
+   ],
+   "related": [
+    "614ef976e225",
+    "b32943f429ca",
+    "a68b6f8b1989"
+   ],
+   "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
+  },
+  {
+   "lead": "c1fb0164b5ad",
+   "score": 5.67,
+   "count": 4,
+   "sources": [
+    "Nasdaq",
+    "NewsCord",
+    "The American Bazaar",
+    "The SOFX Report"
+   ],
+   "related": [
+    "69917c1e138c",
+    "7a6e1b5dc1bd",
+    "a6d161b20992"
+   ],
+   "title": "Nvidia Reportedly Pauses Shipments of Export-Permitted AI Chips to China: who 10 outlets blamed",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcWZlTmE4eE9FOXhKczhzSklCb1JBUDYybVZkYy1VMXZiVzJNVUdkNU1scUE1LWk3SWZFa3I5RzRvQ0NFMHotaTZ6UVdnamhnREtMQ2pxLXByNXhySTZQMTBqNzB5bkxVQVVIWUNWd0daXzhlRU1ISFVrUnJ5R3pxOFFOVEdneHJCQjhINUdNSWR5aXVxSGtiSEJSbG9wdXNWQ0EyRDVQcW1sSDR2aG5RUm1uaVZyeHZUckwtLVdqeXFCYVZ0?oc=5"
+  }
+ ],
+ "papers": [
+  {
+   "id": "8fe77cc20e5d",
+   "title": "360°-JEPA: Latent Prediction Is All You Need",
+   "url": "https://huggingface.co/papers/2612.22573",
+   "upvotes": 243
+  },
+  {
+   "id": "3f4189803277",
+   "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+   "url": "https://huggingface.co/papers/2612.22396",
+   "upvotes": 117
+  },
+  {
+   "id": "cfa5f4c85216",
+   "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+   "url": "https://huggingface.co/papers/2612.22951",
+   "upvotes": 72
+  },
+  {
+   "id": "e1aa29bc758b",
+   "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+   "url": "https://huggingface.co/papers/2612.21487",
+   "upvotes": 57
+  },
+  {
+   "id": "25b638e1104c",
+   "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+   "url": "https://huggingface.co/papers/2612.21728",
+   "upvotes": 49
+  },
+  {
+   "id": "c21225034e70",
+   "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+   "url": "https://huggingface.co/papers/2612.11004",
+   "upvotes": 41
+  }
+ ],
+ "models": [
+  {
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "org": "deepseek-ai",
+   "task": "image-text-to-text",
+   "likes": 3351,
+   "downloads": 44508,
+   "trending": 2817,
+   "created": "2026-12-12T15:40:56.000Z",
+   "license": "mit"
+  },
+  {
+   "id": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "org": "Qwen",
+   "task": "image-text-to-text",
+   "likes": 10220,
+   "downloads": 355962,
+   "trending": 1573,
+   "created": "2026-12-03T02:45:46.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "org": "AtomicChat",
+   "task": "image-text-to-text",
+   "likes": 4073,
+   "downloads": 13017502,
+   "trending": 828.8,
+   "created": "2026-12-04T06:23:33.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "ACE-Music/ACE-Music-V1-Flash",
+   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+   "org": "ACE-Music",
+   "task": "text-to-audio",
+   "likes": 1006,
+   "downloads": 7849,
+   "trending": 747,
+   "created": "2026-12-11T04:24:00.000Z",
+   "license": "other"
+  },
+  {
+   "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "org": "ISTA-DASLab",
+   "task": "image-text-to-text",
+   "likes": 2383,
+   "downloads": 5044120,
+   "trending": 728,
+   "created": "2026-12-05T18:27:15.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "unsloth/Qwen4-35B-A3B-GGUF",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "org": "unsloth",
+   "task": "image-text-to-text",
+   "likes": 4160,
+   "downloads": 33426285,
+   "trending": 659,
+   "created": "2026-12-03T04:11:31.000Z",
+   "license": "apache-2.0"
+  }
+ ]
+}
