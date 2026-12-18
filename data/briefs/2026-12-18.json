@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T05:42:05Z",
+ "stories": [
+  {
+   "lead": "34b854c69899",
+   "score": 9.3,
+   "count": 3,
+   "sources": [
+    "Hacker News",
+    "Startup Fortune"
+   ],
+   "related": [
+    "329aa057841b",
+    "4f282129605c"
+   ],
+   "title": "Mistral releases Nano and Flash 5 open models to take on DeepSeek and Kimi",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT1gxM2xKUlZYZU1pQ3ljSWI2dnVob0E4T1VnMUw5LXcyMlBkWXdvTm8waFRSeGMwZUd3OE5mVTNNZjIzbVNRNDh2Uk81QXQ4X0JiMFRmb19HUGlOXy00NmhvMENyWXVkZG1ZTW93LWRYaE9tMjc0Z0pfMkFUQTBjbHQxX1ByNkZJeElUMzhvbjFueUNxSzB2dndHMHBWSjliclA5Mw?oc=5"
+  },
+  {
+   "lead": "2537725d1405",
+   "score": 5.64,
+   "count": 4,
+   "sources": [
+    "Reuters",
+    "Washington Examiner",
+    "Yahoo Finance",
+    "news8000.com"
+   ],
+   "related": [
+    "c2f2e4a360ab",
+    "7e9cdc8a611a",
+    "30966adc0110"
+   ],
+   "title": "Google Lets Schools Opt Out of Gemini AI Tools",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNenRybFFiNXhKNHlpWENFX2hXYlBDRDNmRkNPNjdPTE14cHpRS1hqRm5TdXJMS2t1dkI1dDc1em5PTmFWUTUwbS1PVEdqYVZvRkVNY1RCekE1Yk9Za19DcjROVWptS3FldU12Ykp4Vmh3VUh0NnkxVFFkb2pha0p2d25Kald6VTRtV3dGSkNhWW9IM2UwR3lUdl9TdkxnUmw2SzBqbXFJdDBBOFh3cnBhRFNpaXhUV0gyd2p4R1EyME0ydw?oc=5"
+  },
+  {
+   "lead": "9c9a7a4a948b",
+   "score": 4.9,
+   "count": 4,
+   "sources": [
+    "India Today",
+    "TechCrunch",
+    "Українські Національні Новини (УНН)"
+   ],
+   "related": [
+    "5bd6cfc8d4bb",
+    "ac68fc7a0153",
+    "64ab35c5ce4f"
+   ],
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+  },
+  {
+   "lead": "9c00ff064acc",
+   "score": 4.89,
+   "count": 3,
+   "sources": [
+    "AOL.com",
+    "BusinessToday Malaysia",
+    "Quartz"
+   ],
+   "related": [
+    "13bbf35c7d18",
+    "9091aa0bc7ac"
+   ],
+   "title": "SpaceX Faces Wrongful Death Lawsuit Over Alleged Harmful Advice From Grok AI",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQUNfSm5GUWVDRnAyZ3h0Y0JRckJFM1ZlRDI0VWk5cnEzSV91SVRQd1ZmZGcxSHlILTQ5alRYQ1RYQmJsRDZVbnVfLU1zbjVQaU43cHJ1LUZORWI4UHJaa0xaRmhIMnFueFltMVcwS01uVWNLbDBPeC0zS2x1RnU2Nm1JNHc4ZEplVFlsc0o1LWlkV2xxdTEtVGVHdldORXNRRTk2X3NSSV9wa3dkZDdrOV9LNldvRGdNZ0NERVB3?oc=5"
+  },
+  {
+   "lead": "c25c0e5e4452",
+   "score": 4.63,
+   "count": 3,
+   "sources": [
+    "Latest news from Azerbaijan",
+    "Reuters",
+    "The Information"
+   ],
+   "related": [
+    "88ec149103af",
+    "9fc872774250"
+   ],
+   "title": "Microsoft Copilot subscriber growth slows sharply amid AI rivalry",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa2tiX3AtNlR6Y0RkX2E0eEhwS0F1WWxXU19EbU9Vd0luZ2tvRVE3T1RoTldoMGVFeVlaYzZpSnRwSGMzV2pPc3pwTVZfcU5VOGhZOE9Cc2tTT1lueTMycFFKc2hYSi0wSUhUZDNjelYyM0N4RDRLeUl4WmlCRHN5X3FIOFVNQXdMOHJWMl9hdw?oc=5"
+  },
+  {
+   "lead": "3df2963f802c",
+   "score": 4.46,
+   "count": 3,
+   "sources": [
+    "Ars Technica",
+    "SiliconANGLE"
+   ],
+   "related": [
+    "e6a158c8c072",
+    "b18dc68ea135"
+   ],
+   "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+   "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"
+  },
+  {
+   "lead": "ea7daf6e72e1",
+   "score": 4.46,
+   "count": 3,
+   "sources": [
+    "Livemint",
+    "TechCrunch",
+    "The Verge"
+   ],
+   "related": [
+    "5e3329be4c56",
+    "ecd37045012e"
+   ],
+   "title": "You can talk to Muse on Meta’s AI smart glasses now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+  },
+  {
+   "lead": "3e4d7e290dac",
+   "score": 4.35,
+   "count": 3,
+   "sources": [
+    "Gizmodo",
+    "IAPP",
+    "The Times of India"
+   ],
+   "related": [
+    "589f7cb18939",
+    "e85bbfeb6da7"
+   ],
+   "title": "House Democrats Unveil 10-Point AI Bill of Rights",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zRlZ4WlVXODYxNG5pWFJjV3RtaWVVSEFmeWdtNXNWbnFkWmJKQ1FRb1FzZ0JycElTTndva2p0dldwZ3pkWFpCSFZTN1NjT01jbFQ1VmpxNjFpcmNCMFlOU2FPV2wxaWlmUzdvVlY4U3VUWGtwa1h4VVpGRHNLUQ?oc=5"
+  },
+  {
+   "lead": "87195384de74",
+   "score": 4.29,
+   "count": 3,
+   "sources": [
+    "Al Jazeera",
+    "CFO Dive",
+    "조선일보"
+   ],
+   "related": [
+    "786b46cf60f0",
+    "ec8c6f87e97b"
+   ],
+   "title": "Lutnick shifts blame for failure to limit Nvidia AI chip exports to China",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORmJJOTN0WFF5em5zSVhVSVdNdkFFdl9lTlAtZU5hOFU3M3ExZVVhS19UWkpwY3R5LXIzOVQxU0RpY0R0dGxBNEllWTlXd2NoWnczYUM3VHl1WTBrcWhyb2prMlZZcUhzQ2ZlSnlLaW4yZnk5SThTQlh4eGdZQ1YxbXMwNDVseGw2ZnlMNjBPNi12R1NNVWIwUzBQR2pRTi13MzhLSWF5ZDRZdw?oc=5"
+  },
+  {
+   "lead": "057414f2b5dc",
+   "score": 4.28,
+   "count": 2,
+   "sources": [
+    "Google DeepMind",
+    "Hacker News"
+   ],
+   "related": [
+    "46a107ca0988"
+   ],
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+  }
+ ],
+ "papers": [
+  {
+   "id": "57fa64c29c2f",
+   "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+   "url": "https://huggingface.co/papers/2612.25958",
+   "upvotes": 56
+  },
+  {
+   "id": "e18d50b4bca9",
+   "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+   "url": "https://huggingface.co/papers/2612.26075",
+   "upvotes": 42
+  },
+  {
+   "id": "c21225034e70",
+   "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+   "url": "https://huggingface.co/papers/2612.11004",
+   "upvotes": 41
+  },
+  {
+   "id": "0f479f3146f9",
+   "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+   "url": "https://huggingface.co/papers/2612.21769",
+   "upvotes": 40
+  },
+  {
+   "id": "652e30043148",
+   "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+   "url": "https://huggingface.co/papers/2612.24800",
+   "upvotes": 38
+  },
+  {
+   "id": "15d0c101d2fb",
+   "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+   "url": "https://huggingface.co/papers/2612.23913",
+   "upvotes": 36
+  }
+ ],
+ "models": [
+  {
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "org": "deepseek-ai",
+   "task": "image-text-to-text",
+   "likes": 3655,
+   "downloads": 66827,
+   "trending": 3016,
+   "created": "2026-12-12T15:40:56.000Z",
+   "license": "mit"
+  },
+  {
+   "id": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "org": "Qwen",
+   "task": "image-text-to-text",
+   "likes": 10479,
+   "downloads": 378565,
+   "trending": 1441,
+   "created": "2026-12-03T02:45:46.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "org": "mistralai",
+   "task": null,
+   "likes": 960,
+   "downloads": 0,
+   "trending": 899,
+   "created": "2026-12-16T13:29:19.000Z",
+   "license": "other"
+  },
+  {
+   "id": "ACE-Music/ACE-Music-V1-Flash",
+   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+   "org": "ACE-Music",
+   "task": "text-to-audio",
+   "likes": 1101,
+   "downloads": 9008,
+   "trending": 813,
+   "created": "2026-12-11T04:24:00.000Z",
+   "license": "other"
+  },
+  {
+   "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "org": "ISTA-DASLab",
+   "task": "image-text-to-text",
+   "likes": 2473,
+   "downloads": 5480647,
+   "trending": 709,
+   "created": "2026-12-05T18:27:15.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "org": "AtomicChat",
+   "task": "image-text-to-text",
+   "likes": 4233,
+   "downloads": 13846172,
+   "trending": 688.0999999999999,
+   "created": "2026-12-04T06:23:33.000Z",
+   "license": "apache-2.0"
+  }
+ ]
+}
