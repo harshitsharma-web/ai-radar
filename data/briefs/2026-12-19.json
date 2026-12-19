@@ -1,0 +1,284 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T05:31:29Z",
+ "stories": [
+  {
+   "lead": "9de8721dccc2",
+   "score": 17.5,
+   "count": 11,
+   "sources": [
+    "AOL.com",
+    "BigGo Finance",
+    "Bloomberg",
+    "BusinessToday Malaysia",
+    "Dealroom",
+    "Gadget Review",
+    "Quartz",
+    "Social Samosa",
+    "Startup Fortune",
+    "Türkiye Today",
+    "Yahoo"
+   ],
+   "related": [
+    "2cf95d82d157",
+    "e77aeb14d97a",
+    "077d3faa021a",
+    "9c00ff064acc",
+    "d6d9e7fef10c",
+    "2aec09100e35",
+    "277c7da61bf8",
+    "0ac8d3ab5532"
+   ],
+   "title": "Family Sues xAI, SpaceX, Elon Musk, and Jimmy Ba in Texas Federal Court After Grok Allegedly Fueled Gambling Debt and Supplied Suicide Instructions",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQX19MYmgtXzJCZ2lUbDJXR1NqRy1Ka3BROWtPTnFVWVRBZkpDczkwVGJ1N2YtRU5nNDQ0LUFzVDBlQldCVERvaDl4Q3hwTXBzdWpOMlhDY3RfOXRWV040eUVreEd1U1c3T0lzWXRaZ2RMUWczXzZLUDdjSGVsd1c0UHlqSE00YjR2WHBfNDRya3k0TXN6RW5mZm01cktoTm1tQU9aR0dVRmZqSnBkSmE4UG02ZlVTb1dLMVoxMVVpNlJQN1B2NUJtb1BneVJ6dVVQOUFhblM4RTJ3M0VFcWE3UXJYNEFWdG9PdUFibWwweVZYQ0l6NUxreHdXWVZ3RGhFbWhR?oc=5"
+  },
+  {
+   "lead": "3250fad19720",
+   "score": 7.33,
+   "count": 4,
+   "sources": [
+    "Interesting Engineering",
+    "Investing.com",
+    "Reuters",
+    "Unite.AI"
+   ],
+   "related": [
+    "4cf71af6f78b",
+    "89c530e655d4",
+    "d4484ea7416c"
+   ],
+   "title": "Anthropic limits Claude's LLM research capabilities over safety risks",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcEtGWkZrcnBodmt4TURpTDRSNDAwYUpPMktZUXJPNmx1SmVHekFROWZPcG9TSkpwNVhDYmM2eS1JeWpWWHhuWGJKUTdZVkdBcWx5dHY0NWMxTHVzQk82dWJMTDA0MldRVk5yQ3c0cGFVRFhzY2E1aGRLYnIzMEJxcjJKd1JXT2ZtZkIzR0ZYZHl0NlZ2QlBXUHJOdTBzX0xq?oc=5"
+  },
+  {
+   "lead": "2d01740fb775",
+   "score": 6.95,
+   "count": 5,
+   "sources": [
+    "Mashable",
+    "Reuters",
+    "The Rundown AI",
+    "The Verge"
+   ],
+   "related": [
+    "e941a9f040d0",
+    "4b63be444cf4",
+    "2d059def9c23",
+    "c873a9be810c"
+   ],
+   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+  },
+  {
+   "lead": "0b5800378660",
+   "score": 6.82,
+   "count": 4,
+   "sources": [
+    "AppleInsider",
+    "BGR",
+    "PCMag",
+    "Yahoo Tech"
+   ],
+   "related": [
+    "229190ff9058",
+    "445af0e2debc",
+    "c683e89b9bee"
+   ],
+   "title": "You Have 4 Days Left to Claim Your Part of Apple's $250 Million Siri AI Settlement. Here's How",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWmZpQi0tWnRBdWxpUGQzLUdtNUVGT200LWViaEVMbGM3T2kwT3FvNGhtTlRxb25adjJvMFI4cFJCam9PeFUxLVlDMFRhdzNUVGk5RjI2dFFxM2VOb2ZqV0taSmo2cXV1aEtFOFhDTFdWQWhhZWU1a3Y3ZjVyTEJDS1JNcFF1MG5uUUtoeFdrOUdib2Zzd1N4QmY4Z0pFZExwUkszdw?oc=5"
+  },
+  {
+   "lead": "1e81f7a864f1",
+   "score": 6.24,
+   "count": 2,
+   "sources": [
+    "Anthropic",
+    "Hacker News"
+   ],
+   "related": [
+    "74e5f65b4bef"
+   ],
+   "title": "Expanding our safeguards on AI research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  },
+  {
+   "lead": "2b9177e7cdf6",
+   "score": 5.87,
+   "count": 4,
+   "sources": [
+    "BankInfoSecurity",
+    "Biometric Update",
+    "The Fast Mode",
+    "Yahoo Finance"
+   ],
+   "related": [
+    "4189d6d87262",
+    "cd25ba4a46b5",
+    "08567d9a48eb"
+   ],
+   "title": "Transmit Security, Palo Alto Networks expand AI agent security with acquisitions",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYzJHQnotMXVjbU1Bb1JuS0V2UnFGeVNfTkJhb0ZYTS1tZUJtQmtXMEgtTnUtS0dmSXU5S0JHTU1ZYmRmUlNONXZVci1Obi1JZkRrNGM5ZFJzMXN5TWxsWk16UVZpcjlaUVFGc2g4QkdsR3M0bDZRdjRrT2o4aV84bHBfbFhxMUphbHRYTmJoZVQtZVpyZlhZR0ZLaWROa2pPQW55aFlpY0loQXdEMnVNcGFVdFFFSEMtelE?oc=5"
+  },
+  {
+   "lead": "6b9cf53f7f9b",
+   "score": 4.55,
+   "count": 3,
+   "sources": [
+    "Search Engine Roundtable",
+    "Unite.AI",
+    "VentureBeat"
+   ],
+   "related": [
+    "e2eef23b9ddc",
+    "ce4c1239f0a4"
+   ],
+   "title": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYl9SRVprNkJNNFBObDd3cnF4T3dMZHlJUENrNUlRQUNfZFV3Z0VrSk5teE81YmdMRVoyTUZSTWRJR054M3hFenVKb0ZKMDlhWlBqMk9qUHdLSExXQmJmQ0p4ZkZlb2pUM2NVQkxZS1k3RTZLd21id2lzaVJIdW1vZDk2UkxFd2lFNVl6OTB0VE9BZmc2MU1HeTRYOEp1RXBuMW9JRk5ZUllxUkY4cTRNUlVwSWF1OG5BUXNocXZwV0tkNl9NM1FSODk0NXVGZFBZOGp6V3E5c3VLNE5k?oc=5"
+  },
+  {
+   "lead": "0aac0c93d4c4",
+   "score": 4.11,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Three bugs in Anthropic's verified Rattle parser",
+   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+  },
+  {
+   "lead": "6bce76f2428a",
+   "score": 3.97,
+   "count": 2,
+   "sources": [
+    "Google AI",
+    "Google Cloud"
+   ],
+   "related": [
+    "8762a8639f8b"
+   ],
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+  },
+  {
+   "lead": "34b854c69899",
+   "score": 3.8,
+   "count": 2,
+   "sources": [
+    "Hacker News",
+    "Startup Fortune"
+   ],
+   "related": [
+    "329aa057841b"
+   ],
+   "title": "Mistral releases Nano and Flash 5 open models to take on DeepSeek and Kimi",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT1gxM2xKUlZYZU1pQ3ljSWI2dnVob0E4T1VnMUw5LXcyMlBkWXdvTm8waFRSeGMwZUd3OE5mVTNNZjIzbVNRNDh2Uk81QXQ4X0JiMFRmb19HUGlOXy00NmhvMENyWXVkZG1ZTW93LWRYaE9tMjc0Z0pfMkFUQTBjbHQxX1ByNkZJeElUMzhvbjFueUNxSzB2dndHMHBWSjliclA5Mw?oc=5"
+  }
+ ],
+ "papers": [
+  {
+   "id": "331b4363070d",
+   "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+   "url": "https://huggingface.co/papers/2612.28817",
+   "upvotes": 73
+  },
+  {
+   "id": "2e42b90dc685",
+   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+   "url": "https://huggingface.co/papers/2612.29160",
+   "upvotes": 63
+  },
+  {
+   "id": "57fa64c29c2f",
+   "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+   "url": "https://huggingface.co/papers/2612.25958",
+   "upvotes": 58
+  },
+  {
+   "id": "2ca744f51f82",
+   "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+   "url": "https://huggingface.co/papers/2612.29238",
+   "upvotes": 56
+  },
+  {
+   "id": "b4321170094c",
+   "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+   "url": "https://huggingface.co/papers/2612.27404",
+   "upvotes": 48
+  },
+  {
+   "id": "f312c33febee",
+   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+   "url": "https://huggingface.co/papers/2612.29132",
+   "upvotes": 47
+  }
+ ],
+ "models": [
+  {
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "org": "deepseek-ai",
+   "task": "image-text-to-text",
+   "likes": 3872,
+   "downloads": 90338,
+   "trending": 3168,
+   "created": "2026-12-12T15:40:56.000Z",
+   "license": "mit"
+  },
+  {
+   "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "org": "mistralai",
+   "task": "image-text-to-text",
+   "likes": 1515,
+   "downloads": 6081,
+   "trending": 1386,
+   "created": "2026-12-16T13:29:19.000Z",
+   "license": "other"
+  },
+  {
+   "id": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "org": "Qwen",
+   "task": "image-text-to-text",
+   "likes": 10614,
+   "downloads": 403520,
+   "trending": 1231,
+   "created": "2026-12-03T02:45:46.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "ACE-Music/ACE-Music-V1-Flash",
+   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+   "org": "ACE-Music",
+   "task": "text-to-audio",
+   "likes": 1156,
+   "downloads": 9944,
+   "trending": 668,
+   "created": "2026-12-11T04:24:00.000Z",
+   "license": "other"
+  },
+  {
+   "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "org": "AtomicChat",
+   "task": "image-text-to-text",
+   "likes": 4290,
+   "downloads": 14535156,
+   "trending": 536.1999999999999,
+   "created": "2026-12-04T06:23:33.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "unsloth/Qwen4-35B-A3B-GGUF",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "org": "unsloth",
+   "task": "image-text-to-text",
+   "likes": 4338,
+   "downloads": 36286946,
+   "trending": 528,
+   "created": "2026-12-03T04:11:31.000Z",
+   "license": "apache-2.0"
+  }
+ ]
+}
