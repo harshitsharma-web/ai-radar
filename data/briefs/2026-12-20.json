@@ -1,0 +1,265 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T05:26:27Z",
+ "stories": [
+  {
+   "lead": "090a606abb12",
+   "score": 9.84,
+   "count": 4,
+   "sources": [
+    "BigGo Finance",
+    "Hacker News",
+    "The Defiant",
+    "Unite.AI"
+   ],
+   "related": [
+    "56b09aece04d",
+    "e7ba1a5b6156",
+    "1718d8664132"
+   ],
+   "title": "OpenAI Claims Proof of BSD Rank Conjecture; AI Has Now Touched Five Millennium Prize Problems This Year",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wVnVKVTBPaWZNQ0dQNXRnN1EzMTlEWHd0NndKSFA3cllGVWNkUVgwQ1lGTjNTS093b2hVS3VkNXZfczFnZC0ycWZrUWRQTXZ6M1Q0QkhDbmNwUUFSVzJsU203UFoxMmZUdWJ2TXZOZl9TT2hmSUE?oc=5"
+  },
+  {
+   "lead": "63cf05c9cb3f",
+   "score": 7.6,
+   "count": 3,
+   "sources": [
+    "Hacker News",
+    "remio",
+    "theoptimist.news"
+   ],
+   "related": [
+    "6257c8993cb4",
+    "c229a185e8fa"
+   ],
+   "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+   "url": "https://compute.cheap/models/deepseek-v4-1-flash"
+  },
+  {
+   "lead": "0b5800378660",
+   "score": 7.34,
+   "count": 5,
+   "sources": [
+    "AppleInsider",
+    "BGR",
+    "PCMag",
+    "Yahoo Tech",
+    "qz.com"
+   ],
+   "related": [
+    "229190ff9058",
+    "445af0e2debc",
+    "c683e89b9bee",
+    "79483d8802ac"
+   ],
+   "title": "You Have 4 Days Left to Claim Your Part of Apple's $250 Million Siri AI Settlement. Here's How",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWmZpQi0tWnRBdWxpUGQzLUdtNUVGT200LWViaEVMbGM3T2kwT3FvNGhtTlRxb25adjJvMFI4cFJCam9PeFUxLVlDMFRhdzNUVGk5RjI2dFFxM2VOb2ZqV0taSmo2cXV1aEtFOFhDTFdWQWhhZWU1a3Y3ZjVyTEJDS1JNcFF1MG5uUUtoeFdrOUdib2Zzd1N4QmY4Z0pFZExwUkszdw?oc=5"
+  },
+  {
+   "lead": "48e56ad5a7b9",
+   "score": 7.13,
+   "count": 5,
+   "sources": [
+    "BigGo Finance",
+    "MLQ.ai",
+    "Meta AI",
+    "TestingCatalog AI News",
+    "explainx.ai"
+   ],
+   "related": [
+    "c09ae09f3fed",
+    "76e4022c88d5",
+    "0fc97c1466d4",
+    "fd54416b20d7"
+   ],
+   "title": "Meta Open-Sources 30B Model Muse Glimmer 1.5, Runs on a Single RTX 5090, Intelligence Index Beats Qwen4",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LNTZDSnJSV0ZKb2VZbFpfS25LVm1PSTJqbE9wY3FLVDdyVVJhclZMSFI4NE1uTkMzQ3NzWHU4U1k2Q1N6WXUwczFGUmtTdEtjaGwtWnVES0xCdG54QkxnSG5nN0tteHh3c0d4bzBnQkF3Y3huaFE?oc=5"
+  },
+  {
+   "lead": "208ccac3afa6",
+   "score": 6.03,
+   "count": 4,
+   "sources": [
+    "Investing.com",
+    "Reuters",
+    "Seeking Alpha",
+    "The Information"
+   ],
+   "related": [
+    "580a3ae25822",
+    "4cf71af6f78b",
+    "89c530e655d4"
+   ],
+   "title": "Anthropic Hobbles Claude’s Research Skills, Frustrating Researchers",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQVhxSV9ObDFEa3F5My1Wa0NZYmdXa3FUZHJKRWtZY3lWWFp2YlJKUHhWc3dCakJyZ0ZGaVhkT05QMG5MUjA4azYxRHF5ZC1oR0lHTGl4d0NBY2FBV0FRUzRMelJ6Qzh1LUFFVUtPQlJvcGkyQVBtbkVjUGkyZjdvY3VXeGdhMGhSUlkzUEl0TDFlMGRNQ05fTUdhVkJ0d3Z5WTRRWnVDZUZXUQ?oc=5"
+  },
+  {
+   "lead": "4980d15ecb35",
+   "score": 4.86,
+   "count": 2,
+   "sources": [
+    "Hacker News",
+    "NPR"
+   ],
+   "related": [
+    "0fb038afb27d"
+   ],
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+  },
+  {
+   "lead": "7bbd39d1de25",
+   "score": 4.3,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Don't pay Claude API rates",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+  },
+  {
+   "lead": "1e81f7a864f1",
+   "score": 4.13,
+   "count": 2,
+   "sources": [
+    "Anthropic",
+    "Hacker News"
+   ],
+   "related": [
+    "74e5f65b4bef"
+   ],
+   "title": "Expanding our safeguards on AI research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  },
+  {
+   "lead": "ad133227789f",
+   "score": 4.09,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Claudnt: A chatbot that refuses every request",
+   "url": "https://www.daniellitt.com/research-preview/"
+  },
+  {
+   "lead": "d608a5b0482f",
+   "score": 4.07,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+   "url": "https://github.com/the-shop/mitnc"
+  }
+ ],
+ "papers": [
+  {
+   "id": "331b4363070d",
+   "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+   "url": "https://huggingface.co/papers/2612.28817",
+   "upvotes": 83
+  },
+  {
+   "id": "2e42b90dc685",
+   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+   "url": "https://huggingface.co/papers/2612.29160",
+   "upvotes": 67
+  },
+  {
+   "id": "2ca744f51f82",
+   "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+   "url": "https://huggingface.co/papers/2612.29238",
+   "upvotes": 58
+  },
+  {
+   "id": "f312c33febee",
+   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+   "url": "https://huggingface.co/papers/2612.29132",
+   "upvotes": 51
+  },
+  {
+   "id": "b4321170094c",
+   "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+   "url": "https://huggingface.co/papers/2612.27404",
+   "upvotes": 50
+  },
+  {
+   "id": "4a6123031230",
+   "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+   "url": "https://huggingface.co/papers/2612.29408",
+   "upvotes": 47
+  }
+ ],
+ "models": [
+  {
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "org": "deepseek-ai",
+   "task": "image-text-to-text",
+   "likes": 4118,
+   "downloads": 110420,
+   "trending": 3309,
+   "created": "2026-12-12T15:40:56.000Z",
+   "license": "mit"
+  },
+  {
+   "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "org": "mistralai",
+   "task": "image-text-to-text",
+   "likes": 1801,
+   "downloads": 15516,
+   "trending": 1632,
+   "created": "2026-12-16T13:29:19.000Z",
+   "license": "other"
+  },
+  {
+   "id": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "org": "Qwen",
+   "task": "image-text-to-text",
+   "likes": 10775,
+   "downloads": 423983,
+   "trending": 1146,
+   "created": "2026-12-03T02:45:46.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "meta-models/Muse-Glimmer-1.5-30B",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+   "org": "meta-models",
+   "task": "image-text-to-text",
+   "likes": 849,
+   "downloads": 4645,
+   "trending": 781,
+   "created": "2026-12-10T21:32:05.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "org": "mistralai",
+   "task": "image-text-to-text",
+   "likes": 669,
+   "downloads": 4434,
+   "trending": 555,
+   "created": "2026-12-16T13:27:53.000Z",
+   "license": "other"
+  },
+  {
+   "id": "ACE-Music/ACE-Music-V1-Flash",
+   "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+   "org": "ACE-Music",
+   "task": "text-to-audio",
+   "likes": 1228,
+   "downloads": 10868,
+   "trending": 501,
+   "created": "2026-12-11T04:24:00.000Z",
+   "license": "other"
+  }
+ ]
+}
