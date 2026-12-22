@@ -1,0 +1,313 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T06:53:34Z",
+ "stories": [
+  {
+   "lead": "73718ec6f837",
+   "score": 23.63,
+   "count": 14,
+   "sources": [
+    "AP News",
+    "Al Jazeera",
+    "BBC",
+    "Bloomberg.com",
+    "NOTUS",
+    "Nextgov/FCW",
+    "Open Magazine",
+    "Reuters",
+    "SiliconANGLE",
+    "The Guardian",
+    "The Japan Times",
+    "The Verge",
+    "kaohoon international"
+   ],
+   "related": [
+    "3135685211d6",
+    "25b170eddcae",
+    "aeff91855956",
+    "82743fbfad0f",
+    "d4eed4e1dc19",
+    "8bc4c0a7614b",
+    "5e44d2bec8fd",
+    "382ab5705831"
+   ],
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+  },
+  {
+   "lead": "02527b4db221",
+   "score": 21.29,
+   "count": 12,
+   "sources": [
+    "Axios",
+    "BBC",
+    "Bloomberg.com",
+    "Breaking News, Latest News and Videos",
+    "CNBC",
+    "Forbes",
+    "Hacker News",
+    "Reuters",
+    "The Guardian",
+    "The New York Times",
+    "USA Today",
+    "Yahoo Finance"
+   ],
+   "related": [
+    "06fc9f616014",
+    "0f766227f4d3",
+    "0ee39ebdd1c6",
+    "02515788f7c8",
+    "687d0ae3f9f6",
+    "fb6d6bf998ab",
+    "dee76ec8cc6b",
+    "1400506aa1b8"
+   ],
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94bG4takNDeEZCblZ0WGRXaG92Y2k4WndXWVlVRGFfWXVyN0d5Y1NKYWFIUmZUN3FwdFNLX3VkOWk2SFBCOWhiaVRGaElZN25WbzQ3a2o2Vk5GZE0?oc=5"
+  },
+  {
+   "lead": "b15385a48006",
+   "score": 19.05,
+   "count": 11,
+   "sources": [
+    "9to5Mac",
+    "CNET",
+    "Coinpaper",
+    "Fox Business",
+    "Macworld",
+    "Mashable",
+    "New York Post",
+    "PCMag",
+    "St. Augustine Record",
+    "The Providence Journal",
+    "Yahoo Finance"
+   ],
+   "related": [
+    "e809fe4af56a",
+    "9bd6efed6edc",
+    "89c4b68069ca",
+    "755be689efe3",
+    "a26b368b0b9c",
+    "5450250e7907",
+    "1704092ee4d5",
+    "f9bb105c7124"
+   ],
+   "title": "Last Day to Claim Your Part of Apple's $250 Million Siri AI Settlement. Here's How",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT1lYQUJTRTNEdFBSM3dkWk52aExhYWlvQTFEeEpibGhINlhQLTlJV2xsTTloZDRNNzVxZ3NTcnk1MERJV3BERTJFMjR2bnJFcjd2Qml5TXNBNFRRMmRxN3pIZGZDdEdHODNtWl96ZnlmcnMyUXdwSHdFVXhzb3BFZnc4QlI0ekxWYndmeGlHcjZuRXdIdXcyVVlDNWFkN0VxTmc?oc=5"
+  },
+  {
+   "lead": "945597f48594",
+   "score": 14.93,
+   "count": 7,
+   "sources": [
+    "AWS Machine Learning",
+    "Anthropic",
+    "Forbes",
+    "Hacker News",
+    "Latent Space",
+    "SiliconANGLE"
+   ],
+   "related": [
+    "47ee5c7a801b",
+    "f2651a362137",
+    "8bc6c311dea4",
+    "dd8070af335a",
+    "cd8a3e583269",
+    "81045733efc8"
+   ],
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "lead": "7f261ffd7950",
+   "score": 5.91,
+   "count": 2,
+   "sources": [
+    "Hacker News",
+    "Yahoo Finance"
+   ],
+   "related": [
+    "d692207e5fc2"
+   ],
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+  },
+  {
+   "lead": "b5bc40303c4e",
+   "score": 4.81,
+   "count": 4,
+   "sources": [
+    "TechCrunch",
+    "The Federal",
+    "Yahoo Finance"
+   ],
+   "related": [
+    "7e09dc924fc0",
+    "a7ffbf24aa4f",
+    "96c571b53d28"
+   ],
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+  },
+  {
+   "lead": "eace45f7526b",
+   "score": 4.69,
+   "count": 3,
+   "sources": [
+    "Fello AI",
+    "Yahoo Finance",
+    "theoptimist.news"
+   ],
+   "related": [
+    "0679078d5bdb",
+    "7371128f60c5"
+   ],
+   "title": "How to Turn Off Gemini on Android, Gmail & Chrome (2026)",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01N01VZTZtRlBtaW5vMzkwZlFjeHhNZWRwQ1JxeFgzeWRabmZRY2s3enhLZXMyZ0Y1OU9uTy03WEJxdjJaakgzTDNkdWlBM0pZRnVUYkxHNVYwa3lCcVo4?oc=5"
+  },
+  {
+   "lead": "87b67b72a8c8",
+   "score": 4.47,
+   "count": 3,
+   "sources": [
+    "Meteora Web",
+    "TechRepublic",
+    "Technology Org"
+   ],
+   "related": [
+    "1f53b597ae11",
+    "3ace5ac64e05"
+   ],
+   "title": "Can Windows Run Meta’s Muse Glimmer 1.5?",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4NTBuc2R2eTZHeHp1U2Q1Y3kwenk5d3BmVE1IcjVJVjY3eDI4dkFBY3Fod2kzX3FwMjNQalFyWVRqbmdOSlkwN0kwRS02Skp0YmNuZHp3eGU3d0QzcEV2cFVObXNGUjZXTXVYMEJkX0d4LWhoRGMwRHNIMGE?oc=5"
+  },
+  {
+   "lead": "73ecc1a3f729",
+   "score": 4.35,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
+  },
+  {
+   "lead": "dabee13d6878",
+   "score": 4.15,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Sitting Congress members have ties to Anthropic",
+   "url": "https://kevinnbass.github.io/anthropic-network-money-congress/"
+  }
+ ],
+ "papers": [
+  {
+   "id": "6ab65f98c4e5",
+   "title": "MiaodaBench: Benchmarking End-to-End Application Construction",
+   "url": "https://huggingface.co/papers/2612.32326",
+   "upvotes": 7
+  },
+  {
+   "id": "8f567e769550",
+   "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+   "url": "https://huggingface.co/papers/2612.32252",
+   "upvotes": 7
+  },
+  {
+   "id": "298001175bcb",
+   "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
+   "url": "https://huggingface.co/papers/2612.33569",
+   "upvotes": 3
+  },
+  {
+   "id": "3085b07b7c1b",
+   "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+   "url": "https://huggingface.co/papers/2612.33053",
+   "upvotes": 2
+  },
+  {
+   "id": "65b9b4c7e45b",
+   "title": "Ichnia: From General to Medical Deep Research",
+   "url": "https://huggingface.co/papers/2612.34550",
+   "upvotes": 1
+  },
+  {
+   "id": "c6c1bd403eeb",
+   "title": "Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators",
+   "url": "https://huggingface.co/papers/2612.32684",
+   "upvotes": 1
+  }
+ ],
+ "models": [
+  {
+   "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "org": "mistralai",
+   "task": "image-text-to-text",
+   "likes": 2263,
+   "downloads": 24547,
+   "trending": 1988,
+   "created": "2026-12-16T13:29:19.000Z",
+   "license": "other"
+  },
+  {
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "org": "deepseek-ai",
+   "task": "image-text-to-text",
+   "likes": 4580,
+   "downloads": 134345,
+   "trending": 1527,
+   "created": "2026-12-12T15:40:56.000Z",
+   "license": "mit"
+  },
+  {
+   "id": "meta-models/Muse-Glimmer-1.5-30B",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+   "org": "meta-models",
+   "task": "image-text-to-text",
+   "likes": 1360,
+   "downloads": 24309,
+   "trending": 1186,
+   "created": "2026-12-10T21:32:05.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "org": "Qwen",
+   "task": "image-text-to-text",
+   "likes": 11146,
+   "downloads": 455790,
+   "trending": 909,
+   "created": "2026-12-03T02:45:46.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "org": "mistralai",
+   "task": "image-text-to-text",
+   "likes": 829,
+   "downloads": 6537,
+   "trending": 630,
+   "created": "2026-12-16T13:27:53.000Z",
+   "license": "other"
+  },
+  {
+   "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "org": "nvidia",
+   "task": "text-generation",
+   "likes": 761,
+   "downloads": 7907,
+   "trending": 616,
+   "created": "2026-12-18T05:31:50.000Z",
+   "license": "other"
+  }
+ ]
+}
