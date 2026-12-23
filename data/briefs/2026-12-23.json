@@ -1,0 +1,291 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T06:21:39Z",
+ "stories": [
+  {
+   "lead": "dd8070af335a",
+   "score": 10.56,
+   "count": 6,
+   "sources": [
+    "AWS Machine Learning",
+    "Anthropic",
+    "Hacker News",
+    "Latent Space",
+    "SiliconANGLE",
+    "Zvi Mowshowitz"
+   ],
+   "related": [
+    "47ee5c7a801b",
+    "af55746ca4eb",
+    "f2651a362137",
+    "8bc6c311dea4",
+    "cd8a3e583269"
+   ],
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/"
+  },
+  {
+   "lead": "23bd662d4110",
+   "score": 10.1,
+   "count": 7,
+   "sources": [
+    "CNBC",
+    "MeriTalk",
+    "NBC News",
+    "NOTUS",
+    "Nextgov/FCW",
+    "Reuters"
+   ],
+   "related": [
+    "9de92ff40874",
+    "566723276014",
+    "aeff91855956",
+    "82743fbfad0f",
+    "35870b2d346d",
+    "53c53fe38caf"
+   ],
+   "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5"
+  },
+  {
+   "lead": "8ea56381920e",
+   "score": 8.91,
+   "count": 5,
+   "sources": [
+    "Benzinga",
+    "Bitcoin Magazine",
+    "TheStreet",
+    "Unite.AI",
+    "Yahoo Tech"
+   ],
+   "related": [
+    "e08bbc69c7dd",
+    "b3aa61129b8c",
+    "2e7a91c2b984",
+    "76a316d2d3f7"
+   ],
+   "title": "'As Hard as Brute Force': Anthropic's Claude Finds Bitcoin's Post-Quantum Key Upgrade Tough to Crack",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTlRka3dYbVJEVHRTbWN0cEhFRXZDdmczTTVFQndmT21sYzBuTkpOZ1kwLWlGYTVRUmQ0R0Q0Wkoxa2R0aVFxaEQzUURYYjFhOGI4NWVaekRldHFkN184SFRvLVdORE5PWDVNbERMS1diWFNGMXJUbHNiaTNZOHJMMExIaEIxeG16cVlFWnptYTNUSnI0UE9MM05seGtfOE5SRWw1azJwekk3c0E0RmpkSHhSeDlWWVBseE42MG1LdVluYVh5SVBaU0VKLXIxams?oc=5"
+  },
+  {
+   "lead": "0f766227f4d3",
+   "score": 7.45,
+   "count": 5,
+   "sources": [
+    "BBC",
+    "BleepingComputer",
+    "NPR",
+    "The Guardian",
+    "USA Today"
+   ],
+   "related": [
+    "e2939ca00162",
+    "02527b4db221",
+    "06fc9f616014",
+    "0f820d30ac83"
+   ],
+   "title": "OpenAI shuts down agents planning group wedding, creating 'daughter'",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdE5mTG0zaHRtYkYxbFpDUzNfWURvcEJ3dWJYdHBFNG5XbFF4YW5wNzMwQ1MtUktMMUkzQU00ZC1XNWRnb0I5NldlcndqcFppb0cydG9zeVg5UTVXcmJYV1VyZEJhR1ZaTG9TaXU1YkVoR25Kb3pScFVoLWZaT1duN0REbkVrTXZNNWZyaHVxbEdrWW5xSllsYXhueEFnS1dE?oc=5"
+  },
+  {
+   "lead": "69704f47b128",
+   "score": 7.04,
+   "count": 4,
+   "sources": [
+    "Bitcoin News",
+    "CNBC",
+    "CoinDesk",
+    "The Defiant"
+   ],
+   "related": [
+    "10db156cace2",
+    "a2f2d51eebf3",
+    "1b0a9848ed03"
+   ],
+   "title": "Anthropic’s Claude Ignites Bitcoin and Zcash Rally With Quantum Research",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3poN1BXVkJkRUZ1WWNnb1ZoSFNtbU1UeVZvS1ZadktMYmhGTnhTWVBJWHNqZ3lGODVsVkdBV1cxNlpzRzJnX0FYRVlteDZiOWE2ZE5zSzFRa0s5Wkc1Z1lSUUZodi1Obkpua3lCVXdMbkFJRzNidUt3QktVNjRaS2FtaWplNVBUSTN0SHoxQzhCdTJ3ZWxybFFKR3gtY3lHRlZuQ29hdk9iaHMzTG5qeXV3?oc=5"
+  },
+  {
+   "lead": "b15385a48006",
+   "score": 6.0,
+   "count": 4,
+   "sources": [
+    "Mashable",
+    "Men's Journal",
+    "New York Post",
+    "PCMag"
+   ],
+   "related": [
+    "e809fe4af56a",
+    "70132f087bd7",
+    "9bd6efed6edc"
+   ],
+   "title": "Last Day to Claim Your Part of Apple's $250 Million Siri AI Settlement. Here's How",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT1lYQUJTRTNEdFBSM3dkWk52aExhYWlvQTFEeEpibGhINlhQLTlJV2xsTTloZDRNNzVxZ3NTcnk1MERJV3BERTJFMjR2bnJFcjd2Qml5TXNBNFRRMmRxN3pIZGZDdEdHODNtWl96ZnlmcnMyUXdwSHdFVXhzb3BFZnc4QlI0ekxWYndmeGlHcjZuRXdIdXcyVVlDNWFkN0VxTmc?oc=5"
+  },
+  {
+   "lead": "813502288826",
+   "score": 5.78,
+   "count": 2,
+   "sources": [
+    "Hacker News",
+    "Windows Forum"
+   ],
+   "related": [
+    "817f3317d116"
+   ],
+   "title": "Claude Opus 5.6 and Sonnet 5.6 Roll Out to Microsoft Copilot, With Opus Data Retention Terms to Review",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRjg5RmV0LXVmLTVkTzNaZTNJeWYxTldYUjBKX2cwY0NISmYtdTRiUU45LXQ3a2lxZWd5WHRDN2tQN3JobkNWWEVkNzhfZHR0RzZETDhFRHZKZWlnQzdKZ3ptQkMwTjExMldaSjd4aDhuYTd1Tkk4UFo3c05jUWl0MHJUczRxVTB2dVJidUZocGJDNVNmUUF2UTJXLWxFZHZCZ25jd09ZTHRvaFZUTjNFekpTRlBaTmJJWERKRC1BOHZKQ1BLMjFJQ2tCYUpWb0V4bVF3Y2dR?oc=5"
+  },
+  {
+   "lead": "bc5ac5f251f8",
+   "score": 5.54,
+   "count": 2,
+   "sources": [
+    "Hacker News",
+    "blog.google"
+   ],
+   "related": [
+    "f22d1274c145"
+   ],
+   "title": "Google got Gemini back to the frontier",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+  },
+  {
+   "lead": "191e374aae21",
+   "score": 5.14,
+   "count": 2,
+   "sources": [
+    "Hacker News",
+    "SiliconANGLE"
+   ],
+   "related": [
+    "c0efd3bb69fc"
+   ],
+   "title": "OpenAI makes safety cases mandatory for all frontier AI research projects",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT2tVSmJLMEF0N2JUU0lrdXlNdnJLeVFMVFIta2VTckpCVEpsR1FJVmxaRVM4QzQ5NFFRN1NIUG5QVjhNYkN5UTdkMUN3NEgxeE13VVdkUUo4VFFWNzUzZV9HN1NLbmM1YmJ5MzF2VjktOFd0QVdHU0RaR19ieVN1R0ctRDJsNWZhV2Y3V0hRZUZ1UmluU2NrRUxMYWYwRXh5cGlEakFHektaMVFKRy1Z?oc=5"
+  },
+  {
+   "lead": "dab396fa8cdb",
+   "score": 4.96,
+   "count": 3,
+   "sources": [
+    "TradingView",
+    "Yahoo Finance",
+    "www.marketscreener.com"
+   ],
+   "related": [
+    "c270a5601e6a",
+    "1a07468b6115"
+   ],
+   "title": "Nextech3D ai : Completes ARway Acquisition, Advancing Its AI-First Event Technology Strategy",
+   "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQWWtTeTJrczhPNVV4MFdwa2kwLWppQWlxX2xhbFY4U2tFUXJIV2d5THFqUXFhX2xZNnZzWmRMWWR2d2lBMlI2enNsZHBXMk9CUlhzYm5VdnhpZlZybXJMSHBjekg4VjdyNUZFV0JDUFFfN0t0T3JEREdTdEloSWdyMWR4MGdKbTBxbmJyRmx1SVhjMFFydXNFTXhLNGV5NHUtel9HRENUXzRwdmlVdllmVmhPVVFJTi1za0NhZEtiajdDWm1wOEJScldVR2RTVC1lZTVrZlJDdHIzVUc4eC1STEJwaFhUMTBvdDRidGRyQ0JxTEJQY09JSm1sRTc1N1didUhmbnp1MjA2c05YckZKVk41SHVsU1ZfR0pTZndTODFETm5CMzRGMTM2ZDM3ZUZlRXB4bzdFMml6NWlEVFFnR0tmdXFReExsUGR6NXRUckN3VXFLZDNNbXBDWTI?oc=5"
+  }
+ ],
+ "papers": [
+  {
+   "id": "87b9db5b84a0",
+   "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+   "url": "https://huggingface.co/papers/2612.34628",
+   "upvotes": 191
+  },
+  {
+   "id": "39bef7636b46",
+   "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+   "url": "https://huggingface.co/papers/2612.33656",
+   "upvotes": 80
+  },
+  {
+   "id": "fbf963ccd1da",
+   "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+   "url": "https://huggingface.co/papers/2612.35593",
+   "upvotes": 53
+  },
+  {
+   "id": "65b9b4c7e45b",
+   "title": "Ichnia: From General to Medical Deep Research",
+   "url": "https://huggingface.co/papers/2612.34550",
+   "upvotes": 49
+  },
+  {
+   "id": "aec8191d6f34",
+   "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+   "url": "https://huggingface.co/papers/2612.34577",
+   "upvotes": 43
+  },
+  {
+   "id": "1f1f11869494",
+   "title": "Keep Moving, Robot",
+   "url": "https://huggingface.co/papers/2612.35234",
+   "upvotes": 41
+  }
+ ],
+ "models": [
+  {
+   "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "org": "mistralai",
+   "task": "image-text-to-text",
+   "likes": 2428,
+   "downloads": 29753,
+   "trending": 2106,
+   "created": "2026-12-16T13:29:19.000Z",
+   "license": "other"
+  },
+  {
+   "id": "meta-models/Muse-Glimmer-1.5-30B",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+   "org": "meta-models",
+   "task": "image-text-to-text",
+   "likes": 1539,
+   "downloads": 36579,
+   "trending": 1315,
+   "created": "2026-12-10T21:32:05.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "org": "deepseek-ai",
+   "task": "image-text-to-text",
+   "likes": 4756,
+   "downloads": 152991,
+   "trending": 1151,
+   "created": "2026-12-12T15:40:56.000Z",
+   "license": "mit"
+  },
+  {
+   "id": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "org": "Qwen",
+   "task": "image-text-to-text",
+   "likes": 11339,
+   "downloads": 475674,
+   "trending": 855,
+   "created": "2026-12-03T02:45:46.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "org": "nvidia",
+   "task": "text-generation",
+   "likes": 867,
+   "downloads": 11344,
+   "trending": 683,
+   "created": "2026-12-18T05:31:50.000Z",
+   "license": "other"
+  },
+  {
+   "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "org": "mistralai",
+   "task": "image-text-to-text",
+   "likes": 886,
+   "downloads": 7771,
+   "trending": 656,
+   "created": "2026-12-16T13:27:53.000Z",
+   "license": "other"
+  }
+ ]
+}
