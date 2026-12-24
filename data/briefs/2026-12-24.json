@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T06:30:43Z",
+ "stories": [
+  {
+   "lead": "c5422d67a938",
+   "score": 10.95,
+   "count": 6,
+   "sources": [
+    "CTech",
+    "CyberScoop",
+    "Investor's Business Daily",
+    "Palo Alto Networks",
+    "Security Boulevard",
+    "TechCrunch"
+   ],
+   "related": [
+    "115f3e1c3a8e",
+    "23f17e1390a6",
+    "af53648bc8f0",
+    "7a29114780dd",
+    "17c9f7ead7ac"
+   ],
+   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+  },
+  {
+   "lead": "8ea56381920e",
+   "score": 6.9,
+   "count": 5,
+   "sources": [
+    "Benzinga",
+    "Bitcoin Magazine",
+    "TheStreet",
+    "Unite.AI",
+    "Yahoo Tech"
+   ],
+   "related": [
+    "e08bbc69c7dd",
+    "b3aa61129b8c",
+    "2e7a91c2b984",
+    "76a316d2d3f7"
+   ],
+   "title": "'As Hard as Brute Force': Anthropic's Claude Finds Bitcoin's Post-Quantum Key Upgrade Tough to Crack",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTlRka3dYbVJEVHRTbWN0cEhFRXZDdmczTTVFQndmT21sYzBuTkpOZ1kwLWlGYTVRUmQ0R0Q0Wkoxa2R0aVFxaEQzUURYYjFhOGI4NWVaekRldHFkN184SFRvLVdORE5PWDVNbERMS1diWFNGMXJUbHNiaTNZOHJMMExIaEIxeG16cVlFWnptYTNUSnI0UE9MM05seGtfOE5SRWw1azJwekk3c0E0RmpkSHhSeDlWWVBseE42MG1LdVluYVh5SVBaU0VKLXIxams?oc=5"
+  },
+  {
+   "lead": "3cc95f36b50b",
+   "score": 5.62,
+   "count": 4,
+   "sources": [
+    "CNBC",
+    "Politico",
+    "Reuters",
+    "Santa Clarita Valley Signal"
+   ],
+   "related": [
+    "23bd662d4110",
+    "3807957904fd",
+    "9de92ff40874"
+   ],
+   "title": "Trump undecided on AI chip export control bill passed by Congress",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWkdCUDVJcEJpTDlrVndoclNFRDBCSDZrY05MSEN0eDBsVjZYZG1hdDlZdTBXb2dLQ0RsVTZTSnJONUJEdkZzTkFrdmxzMG5wR251a29pREtXVnZfQVBhRFFILUVjZUNxZmlaM2k4Wktad2wzSU9NYTdCbEtzeTgwTUNweEx5b0Jvd0RXQ1hUZTJfLUdtZEMyYlpIcWQ?oc=5"
+  },
+  {
+   "lead": "69704f47b128",
+   "score": 5.36,
+   "count": 4,
+   "sources": [
+    "Bitcoin News",
+    "CNBC",
+    "CoinDesk",
+    "The Defiant"
+   ],
+   "related": [
+    "10db156cace2",
+    "a2f2d51eebf3",
+    "1b0a9848ed03"
+   ],
+   "title": "Anthropic’s Claude Ignites Bitcoin and Zcash Rally With Quantum Research",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3poN1BXVkJkRUZ1WWNnb1ZoSFNtbU1UeVZvS1ZadktMYmhGTnhTWVBJWHNqZ3lGODVsVkdBV1cxNlpzRzJnX0FYRVlteDZiOWE2ZE5zSzFRa0s5Wkc1Z1lSUUZodi1Obkpua3lCVXdMbkFJRzNidUt3QktVNjRaS2FtaWplNVBUSTN0SHoxQzhCdTJ3ZWxybFFKR3gtY3lHRlZuQ29hdk9iaHMzTG5qeXV3?oc=5"
+  },
+  {
+   "lead": "64bd9eb5b353",
+   "score": 4.27,
+   "count": 3,
+   "sources": [
+    "Los Angeles Times",
+    "MS NOW",
+    "MeriTalk"
+   ],
+   "related": [
+    "3531a39d23c6",
+    "566723276014"
+   ],
+   "title": "Trump signals growing willingness to veto AI chip export controls to China",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVEROdi0zTUhVR3NkbU5ySjJvSGRDV2UtWkxkUnRhMFFXdGxwT09ZRjJHQmx6MEE5NEtRU3lZakNTY3U3Z3Y1YmdqUEVEOHNWbUN6ejd2TUFfZjQzcGVKYWtyMGZNV3RLM092ejhSZDlDLUNMWGpYbUEyRlVfWTRvWWI0bGVoTmphZE5LbUln?oc=5"
+  },
+  {
+   "lead": "23ca8d079740",
+   "score": 4.27,
+   "count": 3,
+   "sources": [
+    "Emergent",
+    "eWeek",
+    "remio"
+   ],
+   "related": [
+    "ea1c2276c6bd",
+    "bc1efcd8998f"
+   ],
+   "title": "Kimi K3.2 Flash vs DeepSeek V4.1 Flash: Which Can Developers Use Today?",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEOFI5S1dWcmNmSk9mVkFzaThyQkFvelBNaXVmLWFnRzBlZzhDbEVYdVpMeUdQQ2RKRUVZV0FWWHNLUG5fT0lQd1BhTXhYS0p0cXpYbFBoa0owNVlRTVB4R1dlWmFTeHQ2SkdRUnNCX201WGt2?oc=5"
+  },
+  {
+   "lead": "73a1428e1633",
+   "score": 4.05,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+   "url": "https://micjm.com/blog/opus-5.6-most-condescending/"
+  },
+  {
+   "lead": "870e7fb73238",
+   "score": 4.02,
+   "count": 3,
+   "sources": [
+    "KVII",
+    "PYMNTS.com",
+    "WGY"
+   ],
+   "related": [
+    "f07571046c43",
+    "4de402228fdb"
+   ],
+   "title": "White House stresses enforcement of existing laws as Congress seeks AI safeguards",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWS1sWG5KNnQ1b2ZhQ3ZpOURVQ2ttLVpWTmlVaG40R2huRTdFMGZoMXhVb204alVtVURyRWhXXzE3ZzVBakdjOU5ydVpSclJXLV9ITzNxOTNxOXBVQTNOZVlPUGZyaTN1eDN5ZEpwRHJ3RDZWTng2SXhiclRxOXoyZ09CNlFEblp6WWtmWERKeHpQaWIxM0lSVHgxdFdVOXpOaUxKWVZBX1otbjhlMlNOdy1UY1ZGWE45WmlMTkl0SS1uZw?oc=5"
+  },
+  {
+   "lead": "a2b4d40c2b16",
+   "score": 3.73,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "url": "https://news.ycombinator.com/item?id=51027707"
+  },
+  {
+   "lead": "dab396fa8cdb",
+   "score": 3.71,
+   "count": 3,
+   "sources": [
+    "TradingView",
+    "Yahoo Finance",
+    "www.marketscreener.com"
+   ],
+   "related": [
+    "c270a5601e6a",
+    "1a07468b6115"
+   ],
+   "title": "Nextech3D ai : Completes ARway Acquisition, Advancing Its AI-First Event Technology Strategy",
+   "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQWWtTeTJrczhPNVV4MFdwa2kwLWppQWlxX2xhbFY4U2tFUXJIV2d5THFqUXFhX2xZNnZzWmRMWWR2d2lBMlI2enNsZHBXMk9CUlhzYm5VdnhpZlZybXJMSHBjekg4VjdyNUZFV0JDUFFfN0t0T3JEREdTdEloSWdyMWR4MGdKbTBxbmJyRmx1SVhjMFFydXNFTXhLNGV5NHUtel9HRENUXzRwdmlVdllmVmhPVVFJTi1za0NhZEtiajdDWm1wOEJScldVR2RTVC1lZTVrZlJDdHIzVUc4eC1STEJwaFhUMTBvdDRidGRyQ0JxTEJQY09JSm1sRTc1N1didUhmbnp1MjA2c05YckZKVk41SHVsU1ZfR0pTZndTODFETm5CMzRGMTM2ZDM3ZUZlRXB4bzdFMml6NWlEVFFnR0tmdXFReExsUGR6NXRUckN3VXFLZDNNbXBDWTI?oc=5"
+  }
+ ],
+ "papers": [
+  {
+   "id": "87b9db5b84a0",
+   "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+   "url": "https://huggingface.co/papers/2612.34628",
+   "upvotes": 191
+  },
+  {
+   "id": "f81a521d2e68",
+   "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+   "url": "https://huggingface.co/papers/2612.36899",
+   "upvotes": 97
+  },
+  {
+   "id": "fbf963ccd1da",
+   "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+   "url": "https://huggingface.co/papers/2612.35593",
+   "upvotes": 87
+  },
+  {
+   "id": "0a0bd1888c46",
+   "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+   "url": "https://huggingface.co/papers/2612.35514",
+   "upvotes": 78
+  },
+  {
+   "id": "cfc614c15408",
+   "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+   "url": "https://huggingface.co/papers/2612.37536",
+   "upvotes": 61
+  },
+  {
+   "id": "65b9b4c7e45b",
+   "title": "Ichnia: From General to Medical Deep Research",
+   "url": "https://huggingface.co/papers/2612.34550",
+   "upvotes": 49
+  }
+ ],
+ "models": [
+  {
+   "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "org": "mistralai",
+   "task": "image-text-to-text",
+   "likes": 2572,
+   "downloads": 34632,
+   "trending": 2204,
+   "created": "2026-12-16T13:29:19.000Z",
+   "license": "other"
+  },
+  {
+   "id": "meta-models/Muse-Glimmer-1.5-30B",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+   "org": "meta-models",
+   "task": "image-text-to-text",
+   "likes": 1693,
+   "downloads": 45627,
+   "trending": 1422,
+   "created": "2026-12-10T21:32:05.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "org": "deepseek-ai",
+   "task": "image-text-to-text",
+   "likes": 4893,
+   "downloads": 175509,
+   "trending": 958,
+   "created": "2026-12-12T15:40:56.000Z",
+   "license": "mit"
+  },
+  {
+   "id": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "org": "Qwen",
+   "task": "image-text-to-text",
+   "likes": 11512,
+   "downloads": 496288,
+   "trending": 812,
+   "created": "2026-12-03T02:45:46.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "org": "nvidia",
+   "task": "text-generation",
+   "likes": 957,
+   "downloads": 14012,
+   "trending": 721,
+   "created": "2026-12-18T05:31:50.000Z",
+   "license": "other"
+  },
+  {
+   "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "org": "mistralai",
+   "task": "image-text-to-text",
+   "likes": 937,
+   "downloads": 8832,
+   "trending": 684,
+   "created": "2026-12-16T13:27:53.000Z",
+   "license": "other"
+  }
+ ]
+}
