@@ -1,0 +1,245 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T06:12:09Z",
+ "stories": [
+  {
+   "lead": "f5dc897b4abc",
+   "score": 6.69,
+   "count": 4,
+   "sources": [
+    "Emergent",
+    "The Tech Buzz",
+    "WIRED",
+    "Wired"
+   ],
+   "related": [
+    "87cd59fa5df9",
+    "89b6fc571b17",
+    "b18e767ec26d"
+   ],
+   "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+   "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
+  },
+  {
+   "lead": "9f0f2531dbdf",
+   "score": 4.28,
+   "count": 3,
+   "sources": [
+    "Investor Junkie",
+    "NewsNation",
+    "Vocal"
+   ],
+   "related": [
+    "d90934a3763a",
+    "64d6cd9a0b99"
+   ],
+   "title": "China threatens retaliation over US AI chip export bill",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1hNaDUwYzFCaWg5cXR1LXhEdGNmLWxWcnRJYWNZNUx2a2pKbUxnMFNsUVNEVFZSWFlaajVmLThmYXg4RUhnWm1xZmh2MkNpSmlyX0N4SThabURvbGRkTUlyajdNTEFsOXBfa004WjQwWEIyWUc1WGs4dXFkZlZUMkw1Qzl0SEd5LTRWeDdrM3ZqMnhRZG9UYTJkX01TTDjSAaQBQVVfeXFMUFRGdHJCSk5KdlJ4TC1rTXc3NVNleG9VamJ4MGhNanRMc1lMUjN6QklqdUtoS0Jqc25VNVpqZGNEN0NZdm1kY1Z4NlBBZDhlTHpmU1FPaGFWT2VDODdrXzMxcGtyeFhaVTlvRVFpVUFHdkVwVWJfMkxxbFRLd2xKQzdxWkY3LWo5T0d3a0UyX1dvb2l4eWNmdkt4TEpRMXZwNFJjbkE?oc=5"
+  },
+  {
+   "lead": "830357d96d4f",
+   "score": 4.06,
+   "count": 3,
+   "sources": [
+    "Arageek",
+    "Crypto Briefing",
+    "The Decoder"
+   ],
+   "related": [
+    "91e38353254e",
+    "7af810704b07"
+   ],
+   "title": "Developers strip 97% of neurons from Alibaba’s Qwen model and keep its reasoning core",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQmp4SXgtdEVhQWtHWF9YRG91OURJSjhBTlFnYndWWHRvSFhDYUhtVFZndWJGTUxLZFEwdWt4SVVVVGZiRXZUTC1hcURRdmNkLVRnSlRvSVVQaG1hNVk2STktanNRVzJFNXJ1N1BpSG9rN0lsRVloamJfY1pSZzJNcjlzVGNkVWt3VGl5NGt2bk8wdzFiRGhuNXUxSW5yV0V6NzhaTnZvYW9QVG5UTjAw?oc=5"
+  },
+  {
+   "lead": "a9af9ae6594c",
+   "score": 3.71,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+  },
+  {
+   "lead": "ca76c4c363a9",
+   "score": 3.43,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "US bill would require identity checks to download certain AI models",
+   "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models"
+  },
+  {
+   "lead": "cba9a4f4f7ff",
+   "score": 3.05,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Ask HN: How are you hoping to build a business in the AI era?",
+   "url": "https://news.ycombinator.com/item?id=51063812"
+  },
+  {
+   "lead": "b22f0f4dfc6c",
+   "score": 3.05,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna"
+  },
+  {
+   "lead": "2dd5cb59a388",
+   "score": 3.02,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+   "url": "https://github.com/CyberTofue/Superintelligence-1"
+  },
+  {
+   "lead": "ad41b436da78",
+   "score": 2.86,
+   "count": 2,
+   "sources": [
+    "Firstpost",
+    "VICE"
+   ],
+   "related": [
+    "c1ec69e8239b"
+   ],
+   "title": "AI Wedding is the Word of the Week: How OpenAI agents held a virtual wedding and created a ‘daughter’",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWWY0ODdSU1huY3l5cXk4RUU4cklyb3BoSnlSZDlGM1pYenBCMDRueDhuUjI1RVFlUWI1R1lWdU5aQm4teGxZbktGMGMzb1dDWGZMdDQtU3BpSUNFVmJYYWZxaUpXSzB1NHVFc0dERGplWVczSnRYYTVJQ3BOeURNMlB4ZzZKUmZUc2Z1b2xlS2VZdW5tRDd3YTlESURtVlBNVUM4aEo3RjYzcGdCOEZBVHctb1dVbTZ2cEHSAb8BQVVfeXFMUGNacThJZHNOYW1oMXNoMTFScE42RzdManRQNjlhejRkMjZfTXN6bmY4VlZQNGhSSmRPRmlTVlZRYi11VkdLOXdvNVMtRG1ZQ25oc1VmQjV0QnVEOUlxdUlDMHhnZjJxLU50VTlGekJhRVFSd1pFSGhZTWszYklRSzVSODFkb2c0S2YtV3JNLUpTMTR5cUlHOUVCcXNOOEZRTWwxSlpjSkxTN1pVaWtrVUdsc3hpRmtnQUdITE4wMWs?oc=5"
+  },
+  {
+   "lead": "960891553264",
+   "score": 2.69,
+   "count": 2,
+   "sources": [
+    "KarloBag.eu",
+    "iTWire"
+   ],
+   "related": [
+    "d3d5b069517c"
+   ],
+   "title": "Anthropic introduces Claude Opus 5.6 and Claude Sonnet 5.6",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQzRqQlRQOENycXJKbkVndTlvZW5ETVFkbVJaU2ZWa0M5MUdIeFNUSmg4TXdQUm5iUXp0SnZaN2NCMTUtNnNIbTlyam40YlZsOVlfYkx6ckVLZkYxZ0lRSFZHUFFxMFlvZTFLUkxGSTRORWd6UEktNGRJVmZ6WTc3VDh1WnpoYVVaZ3loOVk5NHlGTkE2UmNKS0Rpa2RrLU9s?oc=5"
+  }
+ ],
+ "papers": [
+  {
+   "id": "a606fa3835d0",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "url": "https://huggingface.co/papers/2612.41450",
+   "upvotes": 181
+  },
+  {
+   "id": "f7e09e7efffc",
+   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+   "url": "https://huggingface.co/papers/2612.41291",
+   "upvotes": 158
+  },
+  {
+   "id": "257287419ed0",
+   "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+   "url": "https://huggingface.co/papers/2612.31967",
+   "upvotes": 59
+  },
+  {
+   "id": "478721b0edcb",
+   "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+   "url": "https://huggingface.co/papers/2612.41368",
+   "upvotes": 34
+  },
+  {
+   "id": "06d65145c251",
+   "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+   "url": "https://huggingface.co/papers/2612.41443",
+   "upvotes": 32
+  },
+  {
+   "id": "19ae94870f5b",
+   "title": "MoRA-World: A World Robots Can Practice In",
+   "url": "https://huggingface.co/papers/2612.40964",
+   "upvotes": 20
+  }
+ ],
+ "models": [
+  {
+   "id": "meta-models/Muse-Glimmer-1.5-30B",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+   "org": "meta-models",
+   "task": "image-text-to-text",
+   "likes": 2069,
+   "downloads": 74938,
+   "trending": 901,
+   "created": "2026-12-10T21:32:05.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "zai-org/GLM-5.4",
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
+   "org": "zai-org",
+   "task": "text-generation",
+   "likes": 982,
+   "downloads": 11852,
+   "trending": 819,
+   "created": "2026-12-01T12:44:53.000Z",
+   "license": "other"
+  },
+  {
+   "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "org": "mistralai",
+   "task": "image-text-to-text",
+   "likes": 2871,
+   "downloads": 49818,
+   "trending": 774,
+   "created": "2026-12-16T13:29:19.000Z",
+   "license": "other"
+  },
+  {
+   "id": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "org": "Qwen",
+   "task": "image-text-to-text",
+   "likes": 11865,
+   "downloads": 552260,
+   "trending": 647,
+   "created": "2026-12-03T02:45:46.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "org": "deepseek-ai",
+   "task": "image-text-to-text",
+   "likes": 5232,
+   "downloads": 222338,
+   "trending": 623,
+   "created": "2026-12-12T15:40:56.000Z",
+   "license": "mit"
+  },
+  {
+   "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "org": "nvidia",
+   "task": "text-generation",
+   "likes": 1167,
+   "downloads": 20602,
+   "trending": 584,
+   "created": "2026-12-18T05:31:50.000Z",
+   "license": "other"
+  }
+ ]
+}
