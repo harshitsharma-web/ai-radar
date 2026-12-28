@@ -1,0 +1,229 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T07:07:32Z",
+ "stories": [
+  {
+   "lead": "ee7dbe586347",
+   "score": 14.25,
+   "count": 7,
+   "sources": [
+    "Gizmodo",
+    "Google DeepMind",
+    "Hacker News",
+    "Nasdaq",
+    "TechCrunch",
+    "gHacks"
+   ],
+   "related": [
+    "dc7e127c2b77",
+    "b2fd62d514d0",
+    "78e241ad8b3d",
+    "de2f20ac590c",
+    "0f1ee0be9447",
+    "e74b1e6103ec"
+   ],
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+  },
+  {
+   "lead": "5ab4428f7e21",
+   "score": 13.3,
+   "count": 7,
+   "sources": [
+    "BBC",
+    "Forbes",
+    "NewsNation",
+    "Open Magazine",
+    "PBS",
+    "Reuters",
+    "The Guardian"
+   ],
+   "related": [
+    "5f83e2337b23",
+    "680ec0159e43",
+    "030651ea27e7",
+    "0c326ebbca06",
+    "b6eb49da10d5",
+    "71216511ede5"
+   ],
+   "title": "Trump will not sign China AI chip bill but will let it become law",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5"
+  },
+  {
+   "lead": "73b3b05399e7",
+   "score": 9.23,
+   "count": 3,
+   "sources": [
+    "Hacker News",
+    "Kotaku"
+   ],
+   "related": [
+    "594b78570a58",
+    "258956c81345"
+   ],
+   "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934"
+  },
+  {
+   "lead": "d8e8d9067c21",
+   "score": 9.21,
+   "count": 5,
+   "sources": [
+    "Nation Thailand",
+    "NewsNation",
+    "Newsweek",
+    "TechCrunch",
+    "USA Today"
+   ],
+   "related": [
+    "7d56821c6eaf",
+    "f35544b21a1f",
+    "510f9ca2fe6e",
+    "9f0f2531dbdf"
+   ],
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+  },
+  {
+   "lead": "5837efec41d7",
+   "score": 6.83,
+   "count": 2,
+   "sources": [
+    "Hacker News",
+    "explainx.ai"
+   ],
+   "related": [
+    "aac2c881dc97"
+   ],
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657"
+  },
+  {
+   "lead": "522784e822cb",
+   "score": 4.14,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+   "url": "https://news.ycombinator.com/item?id=51080871"
+  },
+  {
+   "lead": "2004935c3fac",
+   "score": 3.52,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+   "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes"
+  },
+  {
+   "lead": "3ad82c17e831",
+   "score": 3.34,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "AI in 2050: Three obsessions and a utopia",
+   "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"
+  },
+  {
+   "lead": "1aaf3cbed4e5",
+   "score": 3.26,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "AI debt insurance cost surges to record level",
+   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+  },
+  {
+   "lead": "55656cc52d43",
+   "score": 3.14,
+   "count": 2,
+   "sources": [
+    "TradingView",
+    "www.marketscreener.com"
+   ],
+   "related": [
+    "b5185edb10a5"
+   ],
+   "title": "Centiel removes European AI data center order from order backlog; 2027 guidance unchanged",
+   "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOUkQ1VFpKUjRVWWZMYmZxLUJwYkN4bXZDTlRodDBLck9OXzNtc09LOWI4czFsRFh3eW9hSHI1TDBsVWFCUVJveVhDbmkza2hyUkdQTnBBMjBMWmZWR2RfcDF0OGNSU2kyWDhkVUN6Wld1bUtfVjB6WHFETS1rUXloQl9oMWdIMUk5LXhfM1dhZVVTZy1zOThNSllvX1M4TjBPZTNJU0trd0JhQ09zdHlIR1Y4ZDNjWURLb2hhVXIta3VkR19IRzN4Z3hydkNtUjFVYVdQb2tLMWxqWGUyeGhfd0wxVWdFWng0RlNPUlBHbUI5ZmxaaXJLNC15dVZKaHBuaGhXRThJakEtNnNfQUhOa25GdElIVThSSE1SNElNZzVsdGNxWTBxVTNQMTBlc2Y3S0JGdmh2bDNacHcwQTg2ZkpUR3NJUQ?oc=5"
+  }
+ ],
+ "papers": [],
+ "models": [
+  {
+   "id": "zai-org/GLM-5.4",
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
+   "org": "zai-org",
+   "task": "text-generation",
+   "likes": 1100,
+   "downloads": 14124,
+   "trending": 894,
+   "created": "2026-12-01T12:44:53.000Z",
+   "license": "other"
+  },
+  {
+   "id": "meta-models/Muse-Glimmer-1.5-30B",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+   "org": "meta-models",
+   "task": "image-text-to-text",
+   "likes": 2209,
+   "downloads": 83905,
+   "trending": 755,
+   "created": "2026-12-10T21:32:05.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "org": "mistralai",
+   "task": "image-text-to-text",
+   "likes": 2987,
+   "downloads": 52407,
+   "trending": 678,
+   "created": "2026-12-16T13:29:19.000Z",
+   "license": "other"
+  },
+  {
+   "id": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "org": "Qwen",
+   "task": "image-text-to-text",
+   "likes": 12014,
+   "downloads": 567520,
+   "trending": 611,
+   "created": "2026-12-03T02:45:46.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "TelegramMessenger/TinyASR",
+   "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+   "org": "TelegramMessenger",
+   "task": "automatic-speech-recognition",
+   "likes": 729,
+   "downloads": 0,
+   "trending": 550,
+   "created": "2026-12-17T03:48:21.000Z",
+   "license": "gpl-3.0"
+  },
+  {
+   "id": "FermionResearch/Neutrino-2",
+   "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+   "org": "FermionResearch",
+   "task": "text-generation",
+   "likes": 648,
+   "downloads": 12050,
+   "trending": 538,
+   "created": "2026-12-23T13:48:21.000Z",
+   "license": "other"
+  }
+ ]
+}
