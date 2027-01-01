@@ -1,0 +1,247 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T07:23:59Z",
+ "stories": [
+  {
+   "lead": "e97b72422188",
+   "score": 6.07,
+   "count": 3,
+   "sources": [
+    "BeInCrypto",
+    "Hacker News"
+   ],
+   "related": [
+    "5ab3ca65f669",
+    "489bf7d77d5f"
+   ],
+   "title": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3bzNISExtVFFiaGJhRGtnQXpkeHVncm1EeElpQWNXS3NydHh2eks5TzBXbEdJWUJLdDdSQUdNdUN0dl9BeGZzLWZ2OWFZX3RMclVCOXN2XzM4cFlMbFJuSlhlQkNYNE4xd3ZySko3eTJSVW0w?oc=5"
+  },
+  {
+   "lead": "c08e00fe8137",
+   "score": 4.66,
+   "count": 3,
+   "sources": [
+    "ClashReport",
+    "ET CIO",
+    "Reuters"
+   ],
+   "related": [
+    "a7ab92438c54",
+    "913a09bcd2c5"
+   ],
+   "title": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOU3JZa3hZSTBxdjRhbFBnanIzbUl1T0prdVhieWdpcUpVT0dJUThyS3dKSGhZaDhwWVZvck1JUEcxaUNyUmdDS1VEYl9mZ0lINm9sWmZnN1o3LWRvZzdHU0R6QnQwWkZBQkFMaFpYaDIwQTYxWFJ4U2JoOXdJN0NYWXk1a1VMQk0zdTdqOG9PZ0U4YXhFYjhwMklIVUM1SHFFVE5NaklqYWxXTkhhODE3NjFYUXpfWTFBU2tiVktoNmJfc2lkOGlDODVRYWo5N1loRGYtOUJyb1E3OWd4bmhIWkZIUGxCNTk3R21uWGxPUFdmMVZkR2dZclZ1RXowNHU1N0VGT1IwWG9neXVGYzVYVFRUZUxJVlhKNVd4a1ByeVU2Rml3Qjl2bDdn0gHnAUFVX3lxTE1nVWJ6V2JJc1d2Smo5ck83bUpzeWFJd3NlZGFWdVJ5ajViaVNzZFd1X2VvREJFdURNbjBPTDViOVhZeHlsNkhMTjlnZWlDSmNBQlI2Z25NT0pNVmVlbm95M1IwdEJ6UGs2TndrVVNZMmtnZE1ZampSMGhoSnFidnpLTGFoV1gxM0Rtd0VSaGI0SWNXcW04cl90S2VleGFBS1dpbGljQmJGcXUxMGY3bXpSck02X1dlRTI2U2V6RUh4RlFMemNDT1JvaFhXODVSS0FfNlZmSjNySVVXbUJ6OFlaeGYtbzhpdw?oc=5"
+  },
+  {
+   "lead": "4443a102516a",
+   "score": 4.65,
+   "count": 2,
+   "sources": [
+    "Hacker News",
+    "The Guardian"
+   ],
+   "related": [
+    "b1b34e9a2fd3"
+   ],
+   "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+   "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent"
+  },
+  {
+   "lead": "7d993ab202ea",
+   "score": 4.54,
+   "count": 3,
+   "sources": [
+    "BASENOR",
+    "SiliconANGLE",
+    "The Economic Times"
+   ],
+   "related": [
+    "9237b138809a",
+    "da70afb1793c"
+   ],
+   "title": "SpaceXSI launches Grok 5 in beta, says it beats rival models on SpaceX and Tesla engineering tests",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWF9mNGY1Z1doeG4tZmVhdmdHcXpuQ1N6cDROVmRSVjcyc0dGOWVzT3F3MTVyanZ1eUEtaXY3V1N4UEFLNVBtZHkzaHVrT2dZZHA2RlMyVWJTS0wxY3NJZlFYQlhjNzRnMFN6TkRZVU5URkYwemNhRmVNZGxxVEgtNUd0TEpEYmRqcnh0MWhhVjg0eURQM0o1RzVrQmVHWk1Zalg2WmVBV052TWtOclRSUk51a01lMTVsX3JGcHNsSVN5aHVqSnR0UmhUaUExcjVIU1I1aTJrUldHNEZmT3VoRHJIejJ4RlRqR1ZqNHVVeUdmQWlyUUZUSUZHUdIBgAJBVV95cUxON0xZajdxU2pDVXFUVlJIV1dkTlZUQm1VWGoyZWRKaVdVZVRMaldQaUVnZHhNdkZISGk5a0JiVW5IZ0FFbHdmaHBJZEZhbGtDbHltdmNONEs2S1ZlWm5JRVlZcXVNaHJSdHFzV29kb2Jkb1JhNHZ6Q1ExWVBDRnYzWllTTWRRelROajJERnUwb2hHTnVxdG43ZTNHajlHOTRXN0VhV05rQnlRc3lqQjZxNXRkeHJySmFLZV9PWUp1SWVIb2hwdTNtQUlaNzdjUVN5aEN3UlB6SDFvNDRPWGlwS2txdXN0TkNhY3NidW4tRjBDTllMVFloN21aUFdVQWZQ?oc=5"
+  },
+  {
+   "lead": "6d0a1a8e5ae8",
+   "score": 4.12,
+   "count": 2,
+   "sources": [
+    "Hacker News",
+    "Tom's Hardware"
+   ],
+   "related": [
+    "e65bed38376c"
+   ],
+   "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
+   "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxORU5ZUDkyYkprcjl6Z3FkdENpWUlnMm5Vb2FPUVJyeng2a2E3dkd2eVMwVW9kVG1Tc3dpRmJVU3lpdHFjRjJmZnpNSzFqVHNib256OTJZQmltdG5KR1FRZWotN1A3eUE0aGkyYVAzRmpLV1c5WkhQd0RSLUdOaUdCOUROdnZvYXZwb093YWt0enI0YVhUU3ByckxrWHNyNnNQeG5sZi04WFhTcDRHZHVrQTU2VlBhWnhra2lFTHFmUHZHaTNQbHFnVnRqRjBWcUVmOVFjOFR4Y0ZsMzN4U3E5NEtMamZfWnF6LWcxb25hNVNGNGkta0djUENOMGhheHR5WHhvTlRyX3Zzamk5Y2ZHME45cXNzclBYbFQwTHJaVnVIWTFZTkNDeVIwcFFGZXJZWmlXMjFmamYwSTVsbDJoZE9vQjJuaVlCeEd2OHYwVzR5RUN6QjhDLW5FN0dXTHpOblFSZWp1MERsTVN1?oc=5"
+  },
+  {
+   "lead": "cce09ed5f29d",
+   "score": 3.98,
+   "count": 3,
+   "sources": [
+    "Akron Beacon Journal",
+    "IndyStar",
+    "OrcaRouter"
+   ],
+   "related": [
+    "0663d72ae698",
+    "ccca59a75556"
+   ],
+   "title": "Xing4.1-Flash vs DeepSeek V4.1 Flash: The 1017 Problem",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE03dVIxYjZUOTdGT09lQnU3OEMtaUZvbVp5SGlwSjFSYTVneVBKN0tFUnpvU0QyVHktcjhrUS1rVFF4SGpIcGl6LXJfSzRTSk84M0wxSkJuSGJCQXJDZFJHUUxrMFlTZWFtaEhGb1hMRWpyYWJFWV94Q1RB?oc=5"
+  },
+  {
+   "lead": "90f724a692a3",
+   "score": 3.74,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "url": "https://river.ai/river-1-base"
+  },
+  {
+   "lead": "ba74a8e8f408",
+   "score": 3.67,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+   "url": "https://twitter.com/thdxr/status/2138493207973376212"
+  },
+  {
+   "lead": "fa35ced1d3e0",
+   "score": 3.63,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "AI isn't out of control. Its CEOs are",
+   "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are"
+  },
+  {
+   "lead": "a9aeabbf6af6",
+   "score": 3.62,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Ask HN: Good alternatives to Claude?",
+   "url": "https://news.ycombinator.com/item?id=51139409"
+  }
+ ],
+ "papers": [
+  {
+   "id": "b44df0c948bf",
+   "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+   "url": "https://huggingface.co/papers/2612.47164",
+   "upvotes": 108
+  },
+  {
+   "id": "6bde4231d722",
+   "title": "Omni Agents' Last Exam",
+   "url": "https://huggingface.co/papers/2612.48994",
+   "upvotes": 94
+  },
+  {
+   "id": "5b5d2259cbab",
+   "title": "Learning the dynamics of clinical trajectories during hospitalization",
+   "url": "https://huggingface.co/papers/2612.47620",
+   "upvotes": 68
+  },
+  {
+   "id": "bc28f0d12d73",
+   "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+   "url": "https://huggingface.co/papers/2612.48821",
+   "upvotes": 51
+  },
+  {
+   "id": "1bfc30435a7a",
+   "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+   "url": "https://huggingface.co/papers/2612.47191",
+   "upvotes": 46
+  },
+  {
+   "id": "6721465e5ec5",
+   "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+   "url": "https://huggingface.co/papers/2612.48633",
+   "upvotes": 45
+  }
+ ],
+ "models": [
+  {
+   "id": "TelegramMessenger/TinyASR",
+   "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+   "org": "TelegramMessenger",
+   "task": "automatic-speech-recognition",
+   "likes": 3821,
+   "downloads": 0,
+   "trending": 3132,
+   "created": "2026-12-17T03:48:21.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "openbmb/MiniCPM-o-5_5",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+   "org": "openbmb",
+   "task": "any-to-any",
+   "likes": 982,
+   "downloads": 3182,
+   "trending": 824,
+   "created": "2026-12-28T07:14:29.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "org": "Qwen",
+   "task": "image-text-to-text",
+   "likes": 12707,
+   "downloads": 639930,
+   "trending": 596,
+   "created": "2026-12-03T02:45:46.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "sand-ai/MAGI-2",
+   "url": "https://huggingface.co/sand-ai/MAGI-2",
+   "org": "sand-ai",
+   "task": "text-to-video",
+   "likes": 695,
+   "downloads": 1919,
+   "trending": 550,
+   "created": "2026-12-20T10:55:29.000Z",
+   "license": "other"
+  },
+  {
+   "id": "FermionResearch/Neutrino-2",
+   "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+   "org": "FermionResearch",
+   "task": "text-generation",
+   "likes": 1250,
+   "downloads": 21384,
+   "trending": 538,
+   "created": "2026-12-23T13:48:21.000Z",
+   "license": "other"
+  },
+  {
+   "id": "neuphonic/neutts-mini-1",
+   "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+   "org": "neuphonic",
+   "task": "text-to-speech",
+   "likes": 1024,
+   "downloads": 22587,
+   "trending": 501,
+   "created": "2026-12-15T14:57:55.000Z",
+   "license": "other"
+  }
+ ]
+}
