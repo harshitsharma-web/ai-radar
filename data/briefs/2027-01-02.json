@@ -1,0 +1,261 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T06:53:39Z",
+ "stories": [
+  {
+   "lead": "e4d6ea36721b",
+   "score": 24.84,
+   "count": 13,
+   "sources": [
+    "Bloomberg.com",
+    "Engadget",
+    "Gizmodo",
+    "Hacked.com",
+    "Hacker News",
+    "Interesting Engineering",
+    "Investing.com",
+    "The Decoder",
+    "The Defiant",
+    "The Hacker News",
+    "The Verge",
+    "Unite.AI",
+    "XDA"
+   ],
+   "related": [
+    "0c1f552f3b26",
+    "8265ab7d6488",
+    "fe7e67bf1fe2",
+    "7556d15f4780",
+    "96fde2354436",
+    "953292800cf8",
+    "0389023695ea",
+    "c2424227db36"
+   ],
+   "title": "Anthropic admits sharing Claude chat titles, other details with fraud vendor, apologizes",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdUdUbGp5RnZKd1k4Tlk1eVJBWkNBNUpDVWctSHp3VndWOUtWRENfWEo2R2pqT2FyQzJyNlRPNGkxOW56cVNXczJxbkFKb196bXdUOU5KdXFFbDF2elNtdWRiaUFaN255SG5faUk3WV95RnhzX3FBVjdNb3hKNWdjMndkSTFZWkZSbTlucnRaMHFwNk1aT09nT3JR?oc=5"
+  },
+  {
+   "lead": "6a2cca9d9d38",
+   "score": 4.96,
+   "count": 3,
+   "sources": [
+    "BankInfoSecurity",
+    "Forbes",
+    "Yahoo Tech"
+   ],
+   "related": [
+    "057a70172f84",
+    "0ce00372767e"
+   ],
+   "title": "OpenAI Takes a Dig at Anthropic Over 'Spyware' Backlash After Claude Secretly Collects Users' Device Data: 'We Thought About...'",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNFY4WGFwTExBSmRKaDZmZncxMTgycUp3VGV4WVJYNzZzNGFSYVhIWEN2aXFDQzdsNHpyOE9vcjJlQ2c5dWtaRk01dWtfVkxxeGxmUmZlZ3Z4TGlYMEQzYzlsS2x5cEF0Mm9wdGgtR0pyUjR3enZWU29oZDlpdWxtTjA1SFdFUGEtRWt1OFFfX1Vqdw?oc=5"
+  },
+  {
+   "lead": "51ba59b697f3",
+   "score": 4.84,
+   "count": 3,
+   "sources": [
+    "AI Weekly",
+    "Arageek",
+    "The Next Web"
+   ],
+   "related": [
+    "fe04e03c28c4",
+    "3de2ecb734ef"
+   ],
+   "title": "US startups raised a record $618.5bn in 2026, with AI taking 80% of the money",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVmF2czhhcVczU2xDWDVxd3JqOF9uLUdabmpYSEF1NFB1U0ZxYVJ3UkZEQmNTR1NnOE9wS0ZVUm5rR3dwSHc5YnBHOFVfQS12ODdnNVNOSFZ1VXRlVlRrYXEzSGlVdVRuMHlpS090eDJOWm44b0RaNGE0ekhPdlVVTGkyYTBDXzY2NDZKSERfTW1YSllNa011TjdHcW1lSktlTWFn?oc=5"
+  },
+  {
+   "lead": "08992945ea57",
+   "score": 3.94,
+   "count": 3,
+   "sources": [
+    "SiliconANGLE",
+    "The Decoder",
+    "The Economic Times"
+   ],
+   "related": [
+    "7d993ab202ea",
+    "9237b138809a"
+   ],
+   "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZTJGM3FXOG1YTWVKTGl2LXE3NnplbTdRMnFMTnFpMXA1blJyN0ZRV19KLUFoaWprcWd4cjhrZmpTb00xal9QT25Xemloa1k5X2Z1V2JZaEZVN0E1MldYTjRFd1RLSXFiRkxET0ItelZSV0pfUksyVXZFV0tKeloyX1pMT2FkSjFVRC1ha1JVc1MtX1p2TzZGbVEwZWlUN3VfTlNV?oc=5"
+  },
+  {
+   "lead": "ca07ed9e350d",
+   "score": 3.72,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+  },
+  {
+   "lead": "16424d3f7c68",
+   "score": 3.37,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Detecting speech without AI in just 18 KiB of C",
+   "url": "https://arxiv.org/abs/2612.49265"
+  },
+  {
+   "lead": "ade22c93c6bf",
+   "score": 3.22,
+   "count": 2,
+   "sources": [
+    "PCWorld",
+    "TechCrunch"
+   ],
+   "related": [
+    "62be8a84d8f6"
+   ],
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+  },
+  {
+   "lead": "c988cf4f6af0",
+   "score": 3.21,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/"
+  },
+  {
+   "lead": "511a81fa11bc",
+   "score": 3.16,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+  },
+  {
+   "lead": "0d418c92aa20",
+   "score": 3.16,
+   "count": 1,
+   "sources": [
+    "Hacker News"
+   ],
+   "related": [],
+   "title": "The frustrations of Show HN in the AI age",
+   "url": "https://timjansen.id/p/feed/post/21"
+  }
+ ],
+ "papers": [
+  {
+   "id": "6bde4231d722",
+   "title": "Omni Agents' Last Exam",
+   "url": "https://huggingface.co/papers/2612.48994",
+   "upvotes": 107
+  },
+  {
+   "id": "bc28f0d12d73",
+   "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+   "url": "https://huggingface.co/papers/2612.48821",
+   "upvotes": 96
+  },
+  {
+   "id": "5b5d2259cbab",
+   "title": "Learning the dynamics of clinical trajectories during hospitalization",
+   "url": "https://huggingface.co/papers/2612.47620",
+   "upvotes": 71
+  },
+  {
+   "id": "6721465e5ec5",
+   "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+   "url": "https://huggingface.co/papers/2612.48633",
+   "upvotes": 46
+  },
+  {
+   "id": "943c3227d96c",
+   "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+   "url": "https://huggingface.co/papers/2612.51192",
+   "upvotes": 37
+  },
+  {
+   "id": "52f4079584b4",
+   "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+   "url": "https://huggingface.co/papers/2612.48539",
+   "upvotes": 32
+  }
+ ],
+ "models": [
+  {
+   "id": "TelegramMessenger/TinyASR",
+   "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+   "org": "TelegramMessenger",
+   "task": "automatic-speech-recognition",
+   "likes": 4310,
+   "downloads": 284439,
+   "trending": 3508,
+   "created": "2026-12-17T03:48:21.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "openbmb/MiniCPM-o-5_5",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+   "org": "openbmb",
+   "task": "any-to-any",
+   "likes": 1115,
+   "downloads": 6204,
+   "trending": 917,
+   "created": "2026-12-28T07:14:29.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "org": "Qwen",
+   "task": "image-text-to-text",
+   "likes": 12890,
+   "downloads": 657885,
+   "trending": 630,
+   "created": "2026-12-03T02:45:46.000Z",
+   "license": "apache-2.0"
+  },
+  {
+   "id": "sand-ai/MAGI-2",
+   "url": "https://huggingface.co/sand-ai/MAGI-2",
+   "org": "sand-ai",
+   "task": "text-to-video",
+   "likes": 770,
+   "downloads": 3198,
+   "trending": 592,
+   "created": "2026-12-20T10:55:29.000Z",
+   "license": "other"
+  },
+  {
+   "id": "neuphonic/neutts-mini-1",
+   "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+   "org": "neuphonic",
+   "task": "text-to-speech",
+   "likes": 1119,
+   "downloads": 24637,
+   "trending": 501,
+   "created": "2026-12-15T14:57:55.000Z",
+   "license": "other"
+  },
+  {
+   "id": "unsloth/Qwen4-35B-A3B-GGUF",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "org": "unsloth",
+   "task": "image-text-to-text",
+   "likes": 5568,
+   "downloads": 53237403,
+   "trending": 463,
+   "created": "2026-12-03T04:11:31.000Z",
+   "license": "apache-2.0"
+  }
+ ]
+}
